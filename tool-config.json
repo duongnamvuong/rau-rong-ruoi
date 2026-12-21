@@ -1,0 +1,41 @@
+{
+  "contactPhone": "0936806488",
+  "contactPhoneDisplay": "0936 806 488",
+  "zaloUrl": "https://zalo.me/0936806488",
+  "zaloLabelName": "Du lịch",
+  "targetGroupKeywords": [
+    "TOUR GIỜ CHÓT",
+    "NỘI ĐỊA - CTV",
+    "ĐỐI TÁC EM KHÁNH",
+    "VÂN NAM TOUR"
+  ],
+  "pollIntervalSeconds": 300,
+  "autoGitPush": true,
+  "defaultExpireDays": 7,
+  "maxTours": 30,
+  "closedKeywords": [
+    "hết chỗ",
+    "full chỗ",
+    "đã full",
+    "đóng tour",
+    "ngừng nhận",
+    "ngưng nhận",
+    "đã đủ khách",
+    "hủy tour",
+    "hết vé",
+    "hết phòng"
+  ],
+  "tourKeywords": [
+    "tour",
+    "combo",
+    "khởi hành",
+    "n2đ",
+    "n3đ",
+    "n4đ",
+    "ngày",
+    "resort",
+    "vé máy bay",
+    "giá chỉ",
+    "ưu đãi"
+  ]
+}

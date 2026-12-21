@@ -1,0 +1,6 @@
+node_modules/
+zalo-session/
+tour-log.json
+tour-tracking.csv
+tour-tracking.doc
+.test-reports/

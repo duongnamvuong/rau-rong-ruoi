@@ -1,0 +1,13 @@
+{
+  "name": "tool-auto-travel",
+  "version": "1.0.0",
+  "description": "Mobile Travel Bio Web + Auto Zalo Group Monitor (Label: Du lịch)",
+  "scripts": {
+    "start": "node zalo-monitor.js",
+    "cleanup": "node zalo-monitor.js --cleanup-only",
+    "test": "node parser.test.js"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}

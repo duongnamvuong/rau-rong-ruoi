@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>Râu Rong Ruổi — Bio Du Lịch & Ưu Đãi</title>
+  <meta name="description" content="Trang Bio Du Lịch tổng hợp combo nghỉ dưỡng, tour hot, vé máy bay giá tốt và ưu đãi độc quyền." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-backdrop">
+    <main class="bio-shell" id="app">
+      <!-- Top Cover & Header -->
+      <header class="hero">
+        <div class="hero-cover" id="heroCover">
+          <div class="hero-top-actions">
+            <span class="live-pill"><span class="live-dot"></span> Đang có ưu đãi</span>
+            <button class="icon-pill" id="shareTopBtn" aria-label="Chia sẻ trang">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="avatar-wrap">
+            <img id="brandAvatar" src="" alt="Avatar thương hiệu" />
+          </div>
+          <div class="brand-title-row">
+            <h1 id="brandName">Râu Rong Ruổi</h1>
+            <span class="verified-badge" id="verifiedBadge" title="Tài khoản xác thực">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+              </svg>
+            </span>
+          </div>
+          <p class="brand-handle" id="brandHandle"></p>
+          <p class="brand-tagline" id="brandTagline"></p>
+          <p class="brand-location" id="brandLocation"></p>
+
+          <!-- Stats -->
+          <div class="stats-row" id="statsRow"></div>
+
+          <!-- Socials -->
+          <div class="socials-row" id="socialsRow"></div>
+        </div>
+      </header>
+
+      <!-- Flash Sale Promo Banner -->
+      <section class="section">
+        <div class="promo-card" id="promoCard">
+          <div class="promo-left">
+            <span class="promo-badge" id="promoBadge">FLASH SALE</span>
+            <h2 class="promo-title" id="promoTitle"></h2>
+            <p class="promo-sub" id="promoSubtitle"></p>
+          </div>
+          <button class="voucher-btn" id="copyVoucherBtn" type="button">
+            <span class="voucher-label">Mã ưu đãi</span>
+            <strong id="voucherCode">DULICH500K</strong>
+            <span class="voucher-hint">Chạm để copy</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Quick Bio Links -->
+      <section class="section">
+        <div class="section-head">
+          <h3>Liên kết nổi bật</h3>
+        </div>
+        <div class="quick-links" id="quickLinks"></div>
+      </section>
+
+      <!-- Featured Tours & Deals -->
+      <section class="section" id="tours">
+        <div class="section-head">
+          <h3>Tour & Combo Quảng Cáo Hot</h3>
+          <span class="section-count" id="tourCount"></span>
+        </div>
+
+        <div class="category-pills" id="categoryPills"></div>
+        <div class="tour-list" id="tourList"></div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="bio-footer">
+        <p>© <span id="yearNow"></span> <span id="footerBrand"></span>. Hỗ trợ 24/7.</p>
+      </footer>
+
+      <!-- Floating Zalo Chat Bubble -->
+      <a
+        id="zaloBubble"
+        class="zalo-bubble"
+        href="https://zalo.me/0936806488"
+        target="_blank"
+        rel="noopener"
+        aria-label="Chat Zalo 0936 806 488"
+        title="Chat Zalo: 0936 806 488"
+      >
+        <span class="zalo-bubble-ping"></span>
+        <span class="zalo-bubble-badge">Zalo</span>
+      </a>
+
+      <!-- Sticky Bottom CTA Bar -->
+      <nav class="sticky-bar" aria-label="Liên hệ nhanh">
+        <a id="stickyZalo" class="cta-btn cta-zalo" href="#" target="_blank" rel="noopener">
+          <span>💬</span> Chat Zalo
+        </a>
+        <a id="stickyCall" class="cta-btn cta-call" href="#">
+          <span>📞</span> Gọi Ngay
+        </a>
+        <button id="stickyConsult" class="cta-btn cta-primary" type="button">
+          ✨ Nhận Báo Giá
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Bottom Sheet: Tour Detail -->
+  <div class="modal-overlay" id="tourModal" aria-hidden="true">
+    <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="sheet-handle"></div>
+      <button class="sheet-close" id="closeTourModal" aria-label="Đóng">✕</button>
+      <div class="sheet-hero">
+        <img id="modalImg" src="" alt="" />
+        <span class="sheet-tag" id="modalTag"></span>
+      </div>
+      <div class="sheet-body">
+        <div class="sheet-meta">
+          <span id="modalLocation"></span>
+          <span>•</span>
+          <span id="modalDuration"></span>
+          <span>•</span>
+          <span id="modalRating"></span>
+        </div>
+        <h3 id="modalTitle"></h3>
+        <p class="sheet-desc" id="modalDesc"></p>
+
+        <div class="sheet-price-box">
+          <div>
+            <span class="old-price" id="modalOldPrice"></span>
+            <strong class="new-price" id="modalPrice"></strong>
+          </div>
+          <span class="per-person">/ khách</span>
+        </div>
+
+        <h4 class="sheet-subhead">Điểm nổi bật & Bao gồm</h4>
+        <ul class="highlight-list" id="modalHighlights"></ul>
+
+        <div class="media-block" id="modalGalleryWrap" style="display: none;">
+          <h4 class="sheet-subhead">Hình ảnh điểm đến</h4>
+          <div class="gallery-strip" id="modalGallery"></div>
+        </div>
+
+        <div class="media-block" id="modalVideoWrap" style="display: none;">
+          <h4 class="sheet-subhead">Video review hành trình</h4>
+          <div class="video-frame-wrap">
+            <iframe
+              id="modalVideoFrame"
+              src=""
+              title="Video giới thiệu tour"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="sheet-actions">
+          <a id="modalZaloBtn" class="btn-full btn-zalo" href="#" target="_blank" rel="noopener">
+            Nhắn Zalo giữ ưu đãi
+          </a>
+          <button id="modalConsultBtn" class="btn-full btn-primary" type="button">
+            Đăng ký tư vấn ngay
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Sheet: Consultation Form -->
+  <div class="modal-overlay" id="consultModal" aria-hidden="true">
+    <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="consultTitle">
+      <div class="sheet-handle"></div>
+      <button class="sheet-close" id="closeConsultModal" aria-label="Đóng">✕</button>
+      <div class="sheet-body">
+        <h3 id="consultTitle">Nhận tư vấn & Báo giá nhanh</h3>
+        <p class="sheet-desc">Để lại thông tin, nhân viên sẽ liên hệ qua Zalo/SĐT trong vòng 5 phút.</p>
+        <form id="consultForm" class="consult-form">
+          <label>
+            Họ và tên *
+            <input type="text" name="name" required placeholder="VD: Nguyễn Minh Anh" />
+          </label>
+          <label>
+            Số điện thoại / Zalo *
+            <input type="tel" name="phone" required placeholder="VD: 0936 806 488" />
+          </label>
+          <label>
+            Tour hoặc điểm đến quan tâm
+            <input type="text" name="destination" id="consultDestination" placeholder="VD: Combo Phú Quốc 3N2Đ" />
+          </label>
+          <label>
+            Số lượng khách dự kiến
+            <select name="guests">
+              <option value="2 khách">2 khách (Cặp đôi / Bạn bè)</option>
+              <option value="3-5 khách">3 - 5 khách (Gia đình nhỏ)</option>
+              <option value="6-10 khách">6 - 10 khách (Nhóm bạn)</option>
+              <option value="Trên 10 khách">Trên 10 khách (Tour đoàn)</option>
+            </select>
+          </label>
+          <button type="submit" class="btn-full btn-primary">Gửi yêu cầu miễn phí</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="tours-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+const assert = require("assert");
+const fs = require("fs");
+const path = require("path");
+const {
+  replaceContacts,
+  isClosedMessage,
+  isTourPost,
+  parseTourMessage,
+  pruneExpiredTours,
+  removeClosedToursByMessage,
+} = require("./parser");
+const { updateRealTimeReports } = require("./report-logger");
+const { enrichTourMedia } = require("./media-enricher");
+
+const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, "tool-config.json"), "utf8"));
+
+// 1. Test đổi SĐT & link Zalo sang 0936 806 488
+const sampleMsg = `
+COMBO PHÚ QUỐC 3N2Đ RESORT 5 SAO GIÁ CHỈ 3.590.000đ
+Khởi hành: 28/12/2026
+- Vé máy bay khứ hồi + 2 đêm resort sát biển
+- Liên hệ đặt tour: 0912.345.678 hoặc +84 988-777-666
+- Zalo tư vấn: https://zalo.me/0912345678
+`;
+
+const rewritten = replaceContacts(sampleMsg, cfg);
+assert(!rewritten.includes("0912.345.678"), "SĐT cũ phải bị thay thế");
+assert(!rewritten.includes("988-777-666"), "SĐT +84 cũ phải bị thay thế");
+assert(!rewritten.includes("0912345678"), "Link Zalo cũ phải bị thay thế");
+assert(rewritten.includes("0936 806 488"), "Phải chứa SĐT mới 0936 806 488");
+assert(rewritten.includes("https://zalo.me/0936806488"), "Phải chứa link Zalo mới");
+
+// 2. Test nhận diện bài tour & trích xuất ngày hết hạn
+assert.strictEqual(isTourPost(sampleMsg, cfg), true);
+const now = new Date("2026-12-21T10:00:00Z");
+const parsed = parseTourMessage(
+  {
+    text: sampleMsg,
+    groupName: "Hội Săn Tour Du Lịch",
+    senderName: "Nguyễn Lan Anh",
+    postedTime: "22:15",
+  },
+  cfg,
+  now
+);
+assert.strictEqual(parsed.location, "Phú Quốc");
+assert.strictEqual(parsed.duration, "3N2Đ");
+assert.strictEqual(parsed.contactPhone, "0936 806 488");
+assert.strictEqual(parsed.senderName, "Nguyễn Lan Anh");
+assert.strictEqual(parsed.postedTime, "22:15");
+assert(parsed.expiresAt.startsWith("2026-12-28"), "Phải nhận diện ngày khởi hành 28/12/2026");
+
+// 3. Test tự động xóa tour hết hạn
+const expiredTour = {
+  ...parsed,
+  id: "expired-1",
+  expiresAt: "2026-12-20T23:59:59.000Z",
+};
+const activeTours = pruneExpiredTours([parsed, expiredTour], now.getTime());
+assert.strictEqual(activeTours.length, 1);
+assert.strictEqual(activeTours[0].id, parsed.id);
+
+// 4. Test tự động xóa tour khi nhóm báo hết chỗ / đóng tour
+const closeMsg = "Thông báo: Combo Phú Quốc 3N2Đ đã full chỗ, ngừng nhận khách nhé cả nhà!";
+assert.strictEqual(isClosedMessage(closeMsg, cfg), true);
+const afterClose = removeClosedToursByMessage(activeTours, closeMsg);
+assert.strictEqual(afterClose.length, 0);
+
+// 5. Test xuất báo cáo Excel (.csv) & Word (.doc) theo thời gian thực
+const tmpDir = path.join(__dirname, ".test-reports");
+fs.mkdirSync(tmpDir, { recursive: true });
+updateRealTimeReports(
+  [parsed],
+  [{ ...expiredTour, reason: "Đã tự động xóa (Qua ngày khởi hành)" }],
+  tmpDir
+);
+const csvContent = fs.readFileSync(path.join(tmpDir, "tour-tracking.csv"), "utf8");
+const docContent = fs.readFileSync(path.join(tmpDir, "tour-tracking.doc"), "utf8");
+assert(csvContent.includes("Hội Săn Tour Du Lịch"), "File Excel CSV phải có tên nhóm chat");
+assert(csvContent.includes("Nguyễn Lan Anh"), "File Excel CSV phải có tên người đăng");
+assert(csvContent.includes("22:15"), "File Excel CSV phải có giờ đăng");
+assert(docContent.includes("Hội Săn Tour Du Lịch"), "File Word DOC phải có tên nhóm chat");
+assert(docContent.includes("Nguyễn Lan Anh"), "File Word DOC phải có tên người đăng");
+fs.rmSync(tmpDir, { recursive: true, force: true });
+
+// 6. Test phân loại 3 nhóm: Trong nước, Trung Quốc, Châu Âu + tự động bổ sung ảnh & video
+const cnTour = parseTourMessage(
+  { text: "TOUR VÂN NAM LỆ GIANG SHANGRILA 6N5Đ GIÁ 13.490.000đ khởi hành 30/12/2026", groupName: "VÂN NAM TOUR" },
+  cfg,
+  now
+);
+const euTour = parseTourMessage(
+  { text: "TOUR CHÂU ÂU PHÁP THỤY SĨ Ý 10N9Đ GIÁ 59.900.000đ khởi hành 15/01/2027", groupName: "ĐỐI TÁC EM KHÁNH" },
+  cfg,
+  now
+);
+assert(parsed.category.includes("domestic"), "Phú Quốc phải thuộc Tour Trong Nước");
+assert(cnTour.category.includes("china"), "Vân Nam phải thuộc Tour Trung Quốc");
+assert(euTour.category.includes("europe"), "Pháp Thụy Sĩ Ý phải thuộc Tour Châu Âu");
+
+enrichTourMedia(euTour, false).then((enriched) => {
+  assert(Array.isArray(enriched.gallery) && enriched.gallery.length >= 2, "Phải tự động có bộ sưu tập ảnh");
+  assert(enriched.videoUrl && enriched.videoUrl.includes("youtube.com/embed"), "Phải tự động có video review");
+  console.log("✅ Tất cả test đổi SĐT/Zalo, phân loại VN/TQ/Châu Âu, tự động xóa, Excel/Word & bổ sung ảnh/video đều PASS!");
+});
