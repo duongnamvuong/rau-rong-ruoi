@@ -4,11 +4,11 @@
 const BIO_CONFIG = {
   brand: {
     name: "Rose Rong Ruổi",
-    handle: "@roserongruoi",
+    handle: "@rose.rongruoi",
     verified: true,
     tagline: "Combo Du Lịch Giá Tốt • Vé Máy Bay • Resort 4-5★",
     location: "TP. Hồ Chí Minh & Toàn Quốc",
-    avatar: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&q=80",
+    avatar: "logo.jpg",
     cover: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
     hotline: "0936 806 488",
     zaloUrl: "https://zalo.me/0936806488",
@@ -22,7 +22,7 @@ const BIO_CONFIG = {
   ],
 
   socials: [
-    { name: "TikTok", icon: "tiktok", url: "https://tiktok.com" },
+    { name: "TikTok", icon: "tiktok", url: "https://www.tiktok.com/@rose.rongruoi" },
     { name: "Facebook", icon: "facebook", url: "https://facebook.com" },
     { name: "Instagram", icon: "instagram", url: "https://instagram.com" },
     { name: "YouTube", icon: "youtube", url: "https://youtube.com" },
