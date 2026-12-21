@@ -3,8 +3,8 @@
 // ==========================================================
 const BIO_CONFIG = {
   brand: {
-    name: "Râu Rong Ruổi",
-    handle: "@raurongruoi",
+    name: "Rose Rong Ruổi",
+    handle: "@roserongruoi",
     verified: true,
     tagline: "Combo Du Lịch Giá Tốt • Vé Máy Bay • Resort 4-5★",
     location: "TP. Hồ Chí Minh & Toàn Quốc",
