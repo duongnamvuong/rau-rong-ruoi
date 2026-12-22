@@ -1,5 +1,49 @@
-// Tự động đồng bộ lúc 16:58:19 22/12/2026
+// Tự động đồng bộ lúc 17:03:19 22/12/2026
 window.AUTO_TOURS = [
+  {
+    "id": "zalo-550652feeb",
+    "rawTitle": "Còn ít slots đón năm mới 2027 tại Giang Nam",
+    "title": "Tour Thượng Hải Trọn Gói (6N5Đ)",
+    "location": "Thượng Hải",
+    "duration": "6N5Đ",
+    "transport": "🏨 Combo Nghỉ dưỡng",
+    "category": [
+      "china"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "14.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg",
+    "highlights": [
+      "Phương tiện: 🏨 Combo Nghỉ dưỡng • Thời gian: 6N5Đ",
+      "Thượng Hải – Ô Trấn – Hàng Châu – 6 Ngày 5 Đêm - Noshop - bay SPA",
+      "📅 Khởi hành: 30/12 👉 14.990.000đ",
+      "Tặng mặc Hán Phục tại Ô Trấn",
+      "Tặng 1 đêm khách sạn 5 sao"
+    ],
+    "description": "Tour Thượng Hải Trọn Gói (6N5Đ) — di chuyển: Combo Nghỉ dưỡng, cam kết No Shopping, lưu trú khách sạn 4–5★. Giá ưu đãi từ 14.990.000đ/khách.",
+    "fullText": "Còn ít slots đón năm mới 2027 tại Giang Nam\n✨ Thượng Hải – Ô Trấn – Hàng Châu – 6 Ngày 5 Đêm - Noshop - bay SPA\n📅 Khởi hành: 30/12 👉 14.990.000đ\n🎁 Tặng mặc Hán Phục tại Ô Trấn\n🎁 Tặng 1 đêm khách sạn 5 sao\n🎁 Tặng 1 bữa lẩu đặc sắc\nCt: https://docs.google.com/document/d/1rli1totnh1YKgVDmSXHLOT3p7N2ayLCn/edit?usp=drive_link&ouid=105596256627585030718&rtpof=true&sd=true",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Loan Thiên Thanh Travel",
+    "postedDate": "22/12/2026",
+    "postedTime": "17:02:51",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-22T10:02:51.348Z",
+    "expiresAt": "2026-12-30T16:59:59.999Z",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Shanghai_skyline_from_the_bund.jpg/960px-Shanghai_skyline_from_the_bund.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1_wuzhen_aerial_2023.jpg/960px-1_wuzhen_aerial_2023.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+  },
   {
     "id": "zalo-40acc3e8cf",
     "rawTitle": "Có những nơi đẹp như một giấc mơ và Cửu Trại Câu chính là giấc mơ được đánh thức giữa nhân gian",
