@@ -201,7 +201,7 @@
           <img src="${tour.image}" alt="${escapeHtml(tour.title)}" ${imgAttrs} />
           <span class="tour-tag">${escapeHtml(tour.tag)}</span>
           <span class="tour-rating">★ ${tour.rating}</span>
-          <span class="tour-departure">📅 KH: ${escapeHtml(depLabel)}</span>
+          <span class="tour-departure">📅 Khởi hành: ${escapeHtml(depLabel)}</span>
         </div>
         <div class="tour-body">
           <div class="tour-meta">
@@ -338,7 +338,7 @@
     $("modalTransport").textContent = tour.transport || "🚌 Du lịch trọn gói";
     const depEl = $("modalDeparture");
     if (depEl) {
-      depEl.textContent = `📅 KH: ${getDepartureLabel(tour)}`;
+      depEl.textContent = `📅 Khởi hành: ${getDepartureLabel(tour)}`;
     }
     $("modalTitle").textContent = tour.title;
     $("modalDesc").textContent = tour.description;
@@ -622,7 +622,7 @@
       const optPart = selectedOption
         ? ` | Gói: ${selectedOption.name} (${selectedOption.price})`
         : ` | Giá: ${selectedTour.price}`;
-      const quickMsg = `Chào ${brand.name}, mình quan tâm: ${selectedTour.title} (KH: ${dep}${optPart}). Tư vấn giúp mình nhé!`;
+      const quickMsg = `Chào ${brand.name}, mình quan tâm: ${selectedTour.title} (Khởi hành: ${dep}${optPart}). Tư vấn giúp mình nhé!`;
       copyToClipboard(quickMsg).then((ok) => {
         if (ok) showToast("Đã copy tên tour! Dán vào Zalo để gửi nhanh nhé.");
       });
