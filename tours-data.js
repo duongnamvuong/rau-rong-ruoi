@@ -2009,7 +2009,7 @@ window.AUTO_TOURS = [
     "tag": "MỚI CẬP NHẬT",
     "rating": "4.9",
     "oldPrice": "",
-    "price": "Từ 17.xxx.000đ",
+    "price": "Từ 1.7xx.000đ",
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],

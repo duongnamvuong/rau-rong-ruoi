@@ -241,9 +241,9 @@ function extractPrice(text) {
   if (xxx) {
     return `Từ ${xxx[1]}.xxx.000đ`;
   }
-  const room = norm.match(/#?(\d{1,2})xx\s*\/?\s*phòng/i);
+  const room = norm.match(/#?(\d)(\d)xx\s*\/?\s*(?:phòng|khách|người|đêm)/i);
   if (room) {
-    return `Từ ${room[1]}.xxx.000đ`;
+    return `Từ ${room[1]}.${room[2]}xx.000đ`;
   }
   return "Liên hệ giá tốt";
 }
