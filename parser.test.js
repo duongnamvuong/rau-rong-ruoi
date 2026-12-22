@@ -77,7 +77,7 @@ const reportPromise = updateRealTimeReports(
   [codedTour],
   [{ ...expiredTour, reason: "Đã tự động xóa (Qua ngày khởi hành)" }],
   tmpDir,
-  { googleSheetWebhookUrl: "" }
+  { googleSheetWebhookUrl: "", googleSheetId: "" }
 ).then((reportRes) => {
   const csvContent = fs.readFileSync(path.join(tmpDir, "tour-tracking.csv"), "utf8");
   assert(csvContent.includes("RR-001"), "File CSV phải có Mã Tour RR-001");

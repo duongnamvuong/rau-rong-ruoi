@@ -1,6 +1,8 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
+const os = require("os");
+const { execFileSync } = require("child_process");
 
 const ROOT_DIR = __dirname;
 const ENV_PATH = path.join(ROOT_DIR, ".env");
@@ -89,7 +91,9 @@ function assignTourCodes(activeTours, outputDir) {
 }
 
 function loadSheetWebhookUrl(cfg = null) {
-  if (cfg && cfg.googleSheetWebhookUrl) return String(cfg.googleSheetWebhookUrl).trim();
+  if (cfg && Object.prototype.hasOwnProperty.call(cfg, "googleSheetWebhookUrl")) {
+    return String(cfg.googleSheetWebhookUrl || "").trim();
+  }
   if (process.env.GOOGLE_SHEET_WEBHOOK_URL) return String(process.env.GOOGLE_SHEET_WEBHOOK_URL).trim();
 
   // Đọc từ tool-config.json nếu không truyền cfg
@@ -133,22 +137,115 @@ function computeRowsHash(rows) {
   return crypto.createHash("md5").update(JSON.stringify(stable)).digest("hex");
 }
 
+function loadSheetId(cfg = null) {
+  if (cfg && Object.prototype.hasOwnProperty.call(cfg, "googleSheetId")) {
+    return String(cfg.googleSheetId || "").trim();
+  }
+  if (process.env.GOOGLE_SHEET_ID) return String(process.env.GOOGLE_SHEET_ID).trim();
+  const cfgPath = path.join(ROOT_DIR, "tool-config.json");
+  if (fs.existsSync(cfgPath)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(cfgPath, "utf8"));
+      if (parsed && parsed.googleSheetId) return String(parsed.googleSheetId).trim();
+    } catch {
+      // ignore
+    }
+  }
+  return "";
+}
+
+function buildSheetMatrix(rows, updatedAt) {
+  const headers = [
+    "Mã Tour",
+    "Chuyến đi / Tên Tour",
+    "Địa điểm",
+    "Ngày khởi hành",
+    "Giá",
+    "Nhóm chat Zalo",
+    "Người đăng (Đối tác)",
+    "Ngày đăng",
+    "Giờ đăng",
+    "Hết hạn",
+    "Trạng thái trên Web",
+    "Cập nhật lúc",
+    "ID Hệ thống",
+  ];
+  const sorted = [...(rows || [])].sort((a, b) => {
+    const aActive = !String(a.status || "").toLowerCase().includes("xóa");
+    const bActive = !String(b.status || "").toLowerCase().includes("xóa");
+    if (aActive !== bActive) return aActive ? -1 : 1;
+    return parseCodeNumber(a.tourCode) - parseCodeNumber(b.tourCode);
+  });
+  return [
+    headers,
+    ...sorted.map((r, i) => [
+      r.tourCode || formatTourCode(i + 1),
+      r.title || "",
+      r.location || "",
+      r.departureDate || "",
+      r.price || "",
+      r.sourceGroup || "",
+      r.senderName || "",
+      r.postedDate || "",
+      r.postedTime || "",
+      r.expiresDate || "",
+      r.status || "",
+      r.updatedAt || updatedAt,
+      r.id || "",
+    ]),
+  ];
+}
+
+function trySyncViaGsheetsCli(rows, sheetId, updatedAt) {
+  if (!sheetId) return { synced: false, reason: "missing_sheet_id" };
+  const tmpFile = path.join(os.tmpdir(), `rrr-sheet-batch-${Date.now()}.json`);
+  try {
+    const data = buildSheetMatrix(rows, updatedAt);
+    const batch = [{ op: "write", range: "'Theo Dõi Tour'!A1", data }];
+    fs.writeFileSync(tmpFile, JSON.stringify(batch), "utf8");
+    const cmd = process.platform === "win32" ? "cmd.exe" : "gsheets";
+    const args =
+      process.platform === "win32"
+        ? ["/c", "gsheets", "mutate", "batch", sheetId, "-f", tmpFile]
+        : ["mutate", "batch", sheetId, "-f", tmpFile];
+    execFileSync(cmd, args, { encoding: "utf8", timeout: 25000, stdio: "pipe" });
+    return {
+      synced: true,
+      via: "gsheets-cli",
+      count: rows.length,
+      sheetUrl: `https://docs.google.com/spreadsheets/d/${sheetId}/edit`,
+    };
+  } catch (err) {
+    return { synced: false, via: "gsheets-cli", error: err.message };
+  } finally {
+    try {
+      if (fs.existsSync(tmpFile)) fs.unlinkSync(tmpFile);
+    } catch {
+      // ignore
+    }
+  }
+}
+
 /**
- * Đẩy toàn bộ bảng theo dõi tour lên Google Trang tính online thông qua Google Apps Script Web App.
+ * Đẩy toàn bộ bảng theo dõi tour lên Google Trang tính online.
+ * Ưu tiên Google Apps Script Webhook (chạy độc lập 24/7 trên start-bot.bat),
+ * và tự động dự phòng bằng gsheets CLI khi chạy trong môi trường Antigravity.
  */
 async function syncReportToGoogleSheet(rows, { outputDir = ROOT_DIR, cfg = null, force = false } = {}) {
   const webhookUrl = loadSheetWebhookUrl(cfg);
-  if (!webhookUrl) {
+  const sheetId = loadSheetId(cfg);
+  if (!webhookUrl && !sheetId) {
     return { synced: false, reason: "missing_webhook_url" };
   }
 
   const statePath = path.join(outputDir, ".sheet-sync-state.json");
   const nextHash = computeRowsHash(rows);
+  const targetKey = webhookUrl || `gsheets:${sheetId}`;
 
   if (!force && fs.existsSync(statePath)) {
     try {
       const prev = JSON.parse(fs.readFileSync(statePath, "utf8"));
-      if (prev && prev.hash === nextHash && prev.webhookUrl === webhookUrl) {
+      if (prev && prev.hash === nextHash && prev.targetKey === targetKey) {
         return { synced: true, skipped: true, reason: "unchanged" };
       }
     } catch {
@@ -156,48 +253,65 @@ async function syncReportToGoogleSheet(rows, { outputDir = ROOT_DIR, cfg = null,
     }
   }
 
-  try {
-    const nowStr = `${formatDateVN(new Date())} ${formatTimeVN(new Date())}`;
-    const res = await fetch(webhookUrl, {
-      method: "POST",
-      redirect: "follow",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        action: "syncTours",
-        updatedAt: nowStr,
-        rows,
-      }),
-      signal: AbortSignal.timeout(20000),
-    });
+  const nowStr = `${formatDateVN(new Date())} ${formatTimeVN(new Date())}`;
 
-    const text = await res.text();
-    let parsed = null;
+  // Kênh 1: Google Apps Script Web App (chạy độc lập 24/7 trên máy tính người dùng)
+  if (webhookUrl) {
     try {
-      parsed = JSON.parse(text);
-    } catch {
-      // Google Apps Script đôi khi trả HTML khi chưa cấp quyền Anyone
-    }
+      const res = await fetch(webhookUrl, {
+        method: "POST",
+        redirect: "follow",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "syncTours",
+          updatedAt: nowStr,
+          rows,
+        }),
+        signal: AbortSignal.timeout(20000),
+      });
 
-    if (!res.ok || (parsed && parsed.ok === false)) {
-      const errMsg = (parsed && parsed.error) || `HTTP ${res.status}`;
-      console.warn(`[Google Sheets] Đồng bộ thất bại: ${errMsg}`);
-      return { synced: false, error: errMsg };
-    }
+      const text = await res.text();
+      let parsed = null;
+      try {
+        parsed = JSON.parse(text);
+      } catch {
+        // ignore non-JSON response
+      }
 
+      if (!res.ok || (parsed && parsed.ok === false)) {
+        const errMsg = (parsed && parsed.error) || `HTTP ${res.status}`;
+        console.warn(`[Google Sheets] Đồng bộ Webhook thất bại: ${errMsg}`);
+        return { synced: false, error: errMsg };
+      }
+
+      safeWrite(
+        statePath,
+        JSON.stringify({ hash: nextHash, targetKey, syncedAt: new Date().toISOString() }, null, 2)
+      );
+      console.log(
+        `[Google Sheets] Đã đồng bộ ${rows.length} tour lên Google Trang tính online!${
+          parsed && parsed.sheetUrl ? ` (${parsed.sheetUrl})` : ""
+        }`
+      );
+      return { synced: true, via: "webhook", count: rows.length, sheetUrl: parsed?.sheetUrl || "" };
+    } catch (err) {
+      console.warn(`[Google Sheets] Không thể kết nối Google Trang tính: ${err.message}`);
+      return { synced: false, error: err.message };
+    }
+  }
+
+  // Kênh 2: Dự phòng gsheets CLI (khi chạy trong môi trường Antigravity)
+  const cliRes = trySyncViaGsheetsCli(rows, sheetId, nowStr);
+  if (cliRes.synced) {
     safeWrite(
       statePath,
-      JSON.stringify({ hash: nextHash, webhookUrl, syncedAt: new Date().toISOString() }, null, 2)
+      JSON.stringify({ hash: nextHash, targetKey, syncedAt: new Date().toISOString() }, null, 2)
     );
     console.log(
-      `[Google Sheets] Đã đồng bộ ${rows.length} tour lên Google Trang tính online!${
-        parsed && parsed.sheetUrl ? ` (${parsed.sheetUrl})` : ""
-      }`
+      `[Google Sheets] Đã đồng bộ ${rows.length} tour lên Google Trang tính online (${cliRes.sheetUrl})!`
     );
-    return { synced: true, count: rows.length, sheetUrl: parsed?.sheetUrl || "" };
-  } catch (err) {
-    console.warn(`[Google Sheets] Không thể kết nối Google Trang tính: ${err.message}`);
-    return { synced: false, error: err.message };
   }
+  return cliRes;
 }
 
 /**

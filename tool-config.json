@@ -11,8 +11,9 @@
   ],
   "pollIntervalSeconds": 300,
   "autoGitPush": true,
+  "googleSheetId": "1E4nK4yS537l7NpVU2Ac1V-kF06_yricFZwfsH_XVkEU",
   "googleSheetWebhookUrl": "",
-  "googleSheetViewUrl": "",
+  "googleSheetViewUrl": "https://docs.google.com/spreadsheets/d/1E4nK4yS537l7NpVU2Ac1V-kF06_yricFZwfsH_XVkEU/edit",
   "defaultExpireDays": 7,
   "maxTours": 40,
   "ignoreKeywords": [
