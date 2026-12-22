@@ -20,6 +20,11 @@
   let activeCategory = "all";
   let selectedTour = null;
   let selectedOption = null;
+  let filteredTours = [];
+  let renderedCount = 0;
+  let loadMoreObserver = null;
+  let pendingVideoUrl = "";
+  const PAGE_SIZE = 10;
 
   function escapeHtml(s) {
     return String(s || "")
@@ -161,53 +166,40 @@
       .join("");
   }
 
-  function renderTours() {
-    const filtered =
-      activeCategory === "all"
-        ? tours
-        : tours.filter((t) => t.category.includes(activeCategory));
+  function buildTourCardHtml(tour, idx) {
+    const opts = Array.isArray(tour.options) ? tour.options : [];
+    const isMulti = opts.length >= 2;
+    const transportHtml = tour.transport
+      ? `<span class="card-transport-badge">${escapeHtml(tour.transport)}</span>`
+      : "";
+    const optionsPreviewHtml = isMulti
+      ? `<div class="card-options-preview">
+           <span class="card-options-label">🔀 Có ${opts.length} lựa chọn lộ trình / phương tiện:</span>
+           <div class="card-options-chips">
+             ${opts
+               .slice(0, 2)
+               .map(
+                 (o, oIdx) =>
+                   `<span class="mini-opt-chip">${oIdx + 1}. ${escapeHtml(o.name.slice(0, 36))}${
+                     o.name.length > 36 ? "…" : ""
+                   }</span>`
+               )
+               .join("")}
+             ${opts.length > 2 ? `<span class="mini-opt-chip">+${opts.length - 2} gói khác</span>` : ""}
+           </div>
+         </div>`
+      : "";
 
-    $("tourCount").textContent = `${filtered.length} ưu đãi`;
-    if (filtered.length === 0) {
-      $("tourList").innerHTML = `
-        <div class="empty-state">
-          <p>Hiện chưa có tour mới ở mục này.</p>
-          <button class="tour-cta" type="button" id="emptyConsultBtn">Nhận báo giá theo yêu cầu</button>
-        </div>`;
-      const btn = $("emptyConsultBtn");
-      if (btn) btn.addEventListener("click", () => openConsultModal(""));
-      return;
-    }
-    $("tourList").innerHTML = filtered
-      .map((tour) => {
-        const opts = Array.isArray(tour.options) ? tour.options : [];
-        const isMulti = opts.length >= 2;
-        const transportHtml = tour.transport
-          ? `<span class="card-transport-badge">${escapeHtml(tour.transport)}</span>`
-          : "";
-        const optionsPreviewHtml = isMulti
-          ? `<div class="card-options-preview">
-               <span class="card-options-label">🔀 Có ${opts.length} lựa chọn lộ trình / phương tiện:</span>
-               <div class="card-options-chips">
-                 ${opts
-                   .slice(0, 2)
-                   .map(
-                     (o, idx) =>
-                       `<span class="mini-opt-chip">${idx + 1}. ${escapeHtml(o.name.slice(0, 36))}${
-                         o.name.length > 36 ? "…" : ""
-                       }</span>`
-                   )
-                   .join("")}
-                 ${opts.length > 2 ? `<span class="mini-opt-chip">+${opts.length - 2} gói khác</span>` : ""}
-               </div>
-             </div>`
-          : "";
+    const depLabel = getDepartureLabel(tour);
+    const imgAttrs =
+      idx < 2
+        ? `fetchpriority="high" decoding="async"`
+        : `loading="lazy" decoding="async"`;
 
-        const depLabel = getDepartureLabel(tour);
-        return `
+    return `
       <article class="tour-card" data-tour-id="${tour.id}">
         <div class="tour-media">
-          <img src="${tour.image}" alt="${escapeHtml(tour.title)}" loading="lazy" />
+          <img src="${tour.image}" alt="${escapeHtml(tour.title)}" ${imgAttrs} />
           <span class="tour-tag">${escapeHtml(tour.tag)}</span>
           <span class="tour-rating">★ ${tour.rating}</span>
           <span class="tour-departure">📅 KH: ${escapeHtml(depLabel)}</span>
@@ -233,8 +225,73 @@
           </div>
         </div>
       </article>`;
-      })
-      .join("");
+  }
+
+  function updateLoadMoreControl() {
+    const wrap = $("tourLoadMoreWrap");
+    if (!wrap) return;
+    const remaining = filteredTours.length - renderedCount;
+    if (remaining <= 0) {
+      wrap.style.display = "none";
+      wrap.innerHTML = "";
+      if (loadMoreObserver) loadMoreObserver.disconnect();
+      return;
+    }
+    wrap.style.display = "block";
+    wrap.innerHTML = `<button type="button" class="load-more-btn" id="tourLoadMoreBtn">Xem thêm ${Math.min(
+      PAGE_SIZE,
+      remaining
+    )} ưu đãi (còn ${remaining})</button>`;
+    const btn = $("tourLoadMoreBtn");
+    if (btn) btn.addEventListener("click", renderNextBatch);
+
+    if ("IntersectionObserver" in window) {
+      if (loadMoreObserver) loadMoreObserver.disconnect();
+      loadMoreObserver = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((en) => en.isIntersecting)) {
+            renderNextBatch();
+          }
+        },
+        { rootMargin: "360px 0px" }
+      );
+      loadMoreObserver.observe(wrap);
+    }
+  }
+
+  function renderNextBatch() {
+    if (renderedCount >= filteredTours.length) return;
+    const slice = filteredTours.slice(renderedCount, renderedCount + PAGE_SIZE);
+    const startIdx = renderedCount;
+    renderedCount += slice.length;
+    const html = slice.map((tour, i) => buildTourCardHtml(tour, startIdx + i)).join("");
+    $("tourList").insertAdjacentHTML("beforeend", html);
+    updateLoadMoreControl();
+  }
+
+  function renderTours() {
+    filteredTours =
+      activeCategory === "all"
+        ? tours
+        : tours.filter((t) => Array.isArray(t.category) && t.category.includes(activeCategory));
+
+    $("tourCount").textContent = `${filteredTours.length} ưu đãi`;
+    renderedCount = 0;
+
+    if (filteredTours.length === 0) {
+      $("tourList").innerHTML = `
+        <div class="empty-state">
+          <p>Hiện chưa có tour mới ở mục này.</p>
+          <button class="tour-cta" type="button" id="emptyConsultBtn">Nhận báo giá theo yêu cầu</button>
+        </div>`;
+      updateLoadMoreControl();
+      const btn = $("emptyConsultBtn");
+      if (btn) btn.addEventListener("click", () => openConsultModal(""));
+      return;
+    }
+
+    $("tourList").innerHTML = "";
+    renderNextBatch();
   }
 
   function applySelectedOption(tour, optIndex) {
@@ -341,12 +398,12 @@
       $("modalFullTextWrap").style.display = "none";
     }
 
-    // Hiển thị thư viện ảnh bổ sung
+    // Hiển thị thư viện ảnh bổ sung (tải lười để mở modal tức thì)
     const gallery = Array.isArray(tour.gallery) && tour.gallery.length > 1 ? tour.gallery : [];
     if (gallery.length > 0) {
       $("modalGalleryWrap").style.display = "block";
       $("modalGallery").innerHTML = gallery
-        .map((src) => `<img class="gallery-thumb" src="${src}" alt="${tour.location}" />`)
+        .map((src) => `<img class="gallery-thumb" src="${src}" loading="lazy" decoding="async" alt="${escapeHtml(tour.location)}" />`)
         .join("");
       $("modalGallery").onclick = (ev) => {
         const img = ev.target.closest(".gallery-thumb");
@@ -356,13 +413,15 @@
       $("modalGalleryWrap").style.display = "none";
     }
 
-    // Hiển thị video du lịch nhúng
-    if (tour.videoUrl) {
+    // Video du lịch chỉ nạp iframe khi khách bấm phát (tránh tải nặng YouTube ngay khi mở modal)
+    pendingVideoUrl = tour.videoUrl || "";
+    $("modalVideoFrame").src = "";
+    $("modalVideoFrameWrap").style.display = "none";
+    if (pendingVideoUrl) {
       $("modalVideoWrap").style.display = "block";
-      $("modalVideoFrame").src = tour.videoUrl;
+      $("modalVideoLoadBtn").style.display = "block";
     } else {
       $("modalVideoWrap").style.display = "none";
-      $("modalVideoFrame").src = "";
     }
 
     $("tourModal").classList.add("open");
@@ -416,11 +475,15 @@
       ta.value = text;
       ta.setAttribute("readonly", "");
       ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      ta.style.top = "0";
+      ta.style.fontSize = "16px";
       ta.style.opacity = "0";
       document.body.appendChild(ta);
-      ta.focus();
+      ta.focus({ preventScroll: true });
       ta.select();
       const ok = document.execCommand("copy");
+      ta.blur();
       document.body.removeChild(ta);
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).catch(() => {});
@@ -509,6 +572,13 @@
     $("closeTourModal").addEventListener("click", () => closeModal("tourModal"));
     $("closeConsultModal").addEventListener("click", () => closeModal("consultModal"));
 
+    $("modalVideoLoadBtn").addEventListener("click", () => {
+      if (!pendingVideoUrl) return;
+      $("modalVideoLoadBtn").style.display = "none";
+      $("modalVideoFrameWrap").style.display = "block";
+      $("modalVideoFrame").src = pendingVideoUrl;
+    });
+
     ["tourModal", "consultModal"].forEach((id) => {
       $(id).addEventListener("click", (e) => {
         if (e.target.id === id) closeModal(id);
@@ -568,9 +638,13 @@
       const smsHref = buildSmsHref(brand.hotline, formattedMsg);
       lastQuoteText = formattedMsg;
 
-      // Copy đồng bộ ngay trong user gesture để điện thoại không chặn và gửi ngầm dự phòng qua Email/Webhook
-      copyTextSync(formattedMsg);
+      // Copy & gửi ngầm dự phòng không chặn chuyển hướng tức thì
       sendLeadToSellerBackground(payload, formattedMsg);
+      if (channel === "zalo") {
+        copyTextSync(formattedMsg);
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(formattedMsg).catch(() => {});
+      }
 
       const statusEl = $("consultDeliveryStatus");
       statusEl.className = "consult-status";

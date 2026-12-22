@@ -7,9 +7,20 @@
   <title>Rose Rong Ruổi — Bio Du Lịch & Ưu Đãi</title>
   <link rel="icon" type="image/jpeg" href="logo.jpg" />
   <meta name="description" content="Trang Bio Du Lịch tổng hợp combo nghỉ dưỡng, tour hot, vé máy bay giá tốt và ưu đãi độc quyền." />
+  <link rel="preload" as="image" href="assets/covers/hero-rose-rong-ruoi.jpg" />
+  <link rel="preload" as="image" href="logo.jpg" />
+  <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'"
+  />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  </noscript>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -34,7 +45,7 @@
 
         <div class="profile-card">
           <div class="avatar-wrap">
-            <img id="brandAvatar" src="" alt="Avatar thương hiệu" />
+            <img id="brandAvatar" src="logo.jpg" width="88" height="88" fetchpriority="high" decoding="async" alt="Avatar thương hiệu" />
           </div>
           <div class="brand-title-row">
             <h1 id="brandName">Rose Rong Ruổi</h1>
@@ -69,6 +80,7 @@
 
         <div class="category-pills" id="categoryPills"></div>
         <div class="tour-list" id="tourList"></div>
+        <div class="load-more-wrap" id="tourLoadMoreWrap" style="display: none;"></div>
       </section>
 
       <!-- Footer -->
@@ -163,10 +175,14 @@
 
         <div class="media-block" id="modalVideoWrap" style="display: none;">
           <h4 class="sheet-subhead">Video review hành trình</h4>
-          <div class="video-frame-wrap">
+          <button type="button" id="modalVideoLoadBtn" class="video-load-btn">
+            ▶ Bấm để phát video review điểm đến
+          </button>
+          <div class="video-frame-wrap" id="modalVideoFrameWrap" style="display: none;">
             <iframe
               id="modalVideoFrame"
               src=""
+              loading="lazy"
               title="Video giới thiệu tour"
               frameborder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -254,8 +270,8 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="config.js"></script>
-  <script src="tours-data.js"></script>
-  <script src="app.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="tours-data.js"></script>
+  <script defer src="app.js"></script>
 </body>
 </html>

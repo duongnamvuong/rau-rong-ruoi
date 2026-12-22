@@ -1189,19 +1189,67 @@ function removeClosedToursByMessage(tours, closedText) {
 }
 
 /**
- * Ghi danh sách tour ra tours-data.json và tours-data.js cho Web Bio.
+ * Rút gọn bản ghi tour cho phía trình duyệt (bỏ các trường nội bộ chỉ dùng cho bot & báo cáo Excel/Word)
+ * để file tours-data.js nhẹ nhất có thể khi tải trên di động.
+ */
+function toWebTourPayload(t) {
+  const out = {
+    id: t.id,
+    title: t.title,
+    location: t.location,
+    duration: t.duration,
+    departureDate: t.departureDate || "",
+    transport: t.transport || "",
+    category: t.category || ["domestic"],
+    tag: t.tag || "",
+    rating: t.rating || "4.9",
+    price: t.price || "",
+    image: t.image || "",
+    highlights: t.highlights || [],
+    description: t.description || "",
+    expiresAt: t.expiresAt || "",
+  };
+  if (t.oldPrice) out.oldPrice = t.oldPrice;
+  if (t.fullText) out.fullText = t.fullText;
+  if (Array.isArray(t.gallery) && t.gallery.length > 1) out.gallery = t.gallery;
+  if (t.videoUrl) out.videoUrl = t.videoUrl;
+  if (Array.isArray(t.options) && t.options.length >= 2) {
+    out.options = t.options.map((o) => ({
+      name: o.name,
+      route: o.route,
+      location: o.location,
+      duration: o.duration,
+      transport: o.transport,
+      price: o.price,
+      schedule: o.schedule,
+      details: o.details,
+      image: o.image,
+    }));
+  }
+  return out;
+}
+
+/**
+ * Ghi danh sách tour ra tours-data.json (đầy đủ cho bot/báo cáo) và tours-data.js (rút gọn & nén cho Web Bio).
+ * Chỉ ghi lại file khi nội dung thực sự thay đổi để tránh đẩy commit thừa làm gián đoạn cache GitHub Pages.
  */
 function syncToursToWeb(tours, outputDir) {
   const jsonPath = path.join(outputDir, "tours-data.json");
   const jsPath = path.join(outputDir, "tours-data.js");
 
-  fs.writeFileSync(jsonPath, JSON.stringify(tours, null, 2), "utf8");
-  const jsContent = `// Tự động đồng bộ lúc ${new Date().toLocaleString("vi-VN")}\nwindow.AUTO_TOURS = ${JSON.stringify(
-    tours,
-    null,
-    2
-  )};\n`;
-  fs.writeFileSync(jsPath, jsContent, "utf8");
+  const nextJson = JSON.stringify(tours, null, 2);
+  const webTours = (tours || []).map(toWebTourPayload);
+  const nextJs = `window.AUTO_TOURS=${JSON.stringify(webTours)};\n`;
+
+  const prevJson = fs.existsSync(jsonPath) ? fs.readFileSync(jsonPath, "utf8") : "";
+  const prevJs = fs.existsSync(jsPath) ? fs.readFileSync(jsPath, "utf8") : "";
+
+  if (prevJson !== nextJson) {
+    fs.writeFileSync(jsonPath, nextJson, "utf8");
+  }
+  if (prevJs !== nextJs) {
+    fs.writeFileSync(jsPath, nextJs, "utf8");
+  }
 }
 
 function loadExistingTours(outputDir) {
