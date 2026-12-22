@@ -36,12 +36,11 @@
 
   const $ = (id) => document.getElementById(id);
 
-  const SOCIAL_LABELS = {
-    tiktok: "TT",
-    facebook: "FB",
-    instagram: "IG",
-    youtube: "YT",
-    zalo: "Zalo",
+  const SOCIAL_ICONS = {
+    tiktok: `<svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="#25F4EE" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" transform="translate(-0.7 -0.6)"/><path fill="#FE2C55" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" transform="translate(0.7 0.6)"/><path fill="#FFFFFF" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>`,
+    facebook: `<svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="#FFFFFF" d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V6.65c0-1.05.29-1.73 1.76-1.73z"/></svg>`,
+    youtube: `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#FFFFFF" d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 0 0 2.42 7.2 26.2 26.2 0 0 0 2 12a26.2 26.2 0 0 0 .42 4.81 2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77A26.2 26.2 0 0 0 22 12a26.2 26.2 0 0 0-.42-4.81zM10 15V9l5.2 3-5.2 3z"/></svg>`,
+    zalo: `<svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><path fill="#FFFFFF" d="M24 6C13.5 6 5 13.4 5 22.6c0 5.1 2.6 9.6 6.7 12.6-.3 2.3-1.4 4.4-2.5 5.8-.3.4 0 1 .5.9 2.7-.4 6-1.6 8-2.9 2 .6 4.1.9 6.3.9 10.5 0 19-7.4 19-16.6S34.5 6 24 6z"/><text x="24" y="27.5" text-anchor="middle" fill="#0068FF" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="900" letter-spacing="-0.4">Zalo</text></svg>`,
   };
 
   function showToast(msg) {
@@ -92,8 +91,8 @@
     $("socialsRow").innerHTML = socials
       .map(
         (s) => `
-      <a class="social-btn" href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name}" title="${s.name}">
-        ${SOCIAL_LABELS[s.icon] || s.name.slice(0, 2)}
+      <a class="social-btn social-${escapeHtml(s.icon)}" href="${s.url}" target="_blank" rel="noopener" aria-label="${escapeHtml(s.name)}" title="${escapeHtml(s.name)}">
+        ${SOCIAL_ICONS[s.icon] || escapeHtml(s.name.slice(0, 2))}
       </a>`
       )
       .join("");

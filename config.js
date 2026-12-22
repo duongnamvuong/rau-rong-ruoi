@@ -23,7 +23,6 @@ const BIO_CONFIG = {
   socials: [
     { name: "TikTok", icon: "tiktok", url: "https://www.tiktok.com/@rose.rongruoi" },
     { name: "Facebook", icon: "facebook", url: "https://facebook.com" },
-    { name: "Instagram", icon: "instagram", url: "https://instagram.com" },
     { name: "YouTube", icon: "youtube", url: "https://youtube.com" },
     { name: "Zalo", icon: "zalo", url: "https://zalo.me/0936806488" },
   ],
