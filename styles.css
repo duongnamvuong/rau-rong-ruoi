@@ -721,7 +721,8 @@ body {
   align-items: flex-end;
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.2s ease;
+  transition: opacity 0.12s ease;
+  will-change: opacity;
   z-index: 100;
 }
 
@@ -738,8 +739,9 @@ body {
   background: var(--surface);
   border-radius: 24px 24px 0 0;
   position: relative;
-  transform: translateY(32px);
-  transition: transform 0.25s ease;
+  transform: translateY(20px);
+  transition: transform 0.14s ease-out;
+  will-change: transform;
   padding-bottom: 24px;
 }
 
@@ -1152,6 +1154,35 @@ body {
 }
 
 /* Form */
+.consult-quick-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.quick-direct-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.quick-zalo {
+  background: #e0f2fe;
+  color: var(--zalo);
+}
+
+.quick-call {
+  background: #f1f5f9;
+  color: var(--text-main);
+}
+
 .consult-form {
   display: flex;
   flex-direction: column;

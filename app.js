@@ -442,6 +442,21 @@
     $("consultForm").style.display = "flex";
     $("consultSuccess").style.display = "none";
     $("consultDestination").value = defaultDest;
+    // Tự điền lại tên & SĐT nếu khách đã từng nhập trước đó để bấm gửi siêu nhanh
+    try {
+      const savedName = localStorage.getItem("rrr_lead_name");
+      const savedPhone = localStorage.getItem("rrr_lead_phone");
+      const nameInput = $("consultForm").elements.namedItem("name");
+      const phoneInput = $("consultForm").elements.namedItem("phone");
+      if (savedName && nameInput && !nameInput.value) nameInput.value = savedName;
+      if (savedPhone && phoneInput && !phoneInput.value) phoneInput.value = savedPhone;
+    } catch {
+      // ignore storage restrictions
+    }
+    const qZalo = $("consultQuickZalo");
+    const qCall = $("consultQuickCall");
+    if (qZalo) qZalo.href = brand.zaloUrl;
+    if (qCall) qCall.href = `tel:${brand.hotline.replace(/\s+/g, "")}`;
     $("consultModal").classList.add("open");
     $("consultModal").setAttribute("aria-hidden", "false");
   }
@@ -500,6 +515,44 @@
   function sendLeadToSellerBackground(payload, formattedMsg) {
     const notifyCfg = leadNotification || {};
 
+    // 1. Kênh ưu tiên siêu tốc: ntfy.sh (1 HTTP request không preflight -> nổ thông báo về máy người bán trong < 1 giây)
+    if (notifyCfg.ntfyTopic) {
+      const ntfyTitle = `Báo giá mới: ${payload.name} (${payload.phone})`;
+      const ntfyUrl = `https://ntfy.sh/${encodeURIComponent(
+        notifyCfg.ntfyTopic
+      )}?title=${encodeURIComponent(ntfyTitle)}&priority=4&tags=airplane,bell`;
+      fetch(ntfyUrl, {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+        body: formattedMsg,
+      }).catch(() => {});
+    }
+
+    // 2. Telegram Bot (< 0.5 giây nếu đã điền token & chatId)
+    if (notifyCfg.telegramBotToken && notifyCfg.telegramChatId) {
+      fetch(`https://api.telegram.org/bot${notifyCfg.telegramBotToken}/sendMessage`, {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          chat_id: notifyCfg.telegramChatId,
+          text: formattedMsg,
+        }),
+      }).catch(() => {});
+    }
+
+    // 3. Webhook tùy chọn (Google Sheets / Zapier / Make)
+    if (notifyCfg.webhookUrl) {
+      fetch(notifyCfg.webhookUrl, {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, message: formattedMsg, brand: brand.name }),
+      }).catch(() => {});
+    }
+
+    // 4. Lưu bản sao dự phòng qua Email FormSubmit (chạy ngầm không làm chậm thao tác của khách)
     if (notifyCfg.email) {
       fetch(`https://formsubmit.co/ajax/${encodeURIComponent(notifyCfg.email)}`, {
         method: "POST",
@@ -518,27 +571,6 @@
           "Số lượng khách": payload.guests,
           "Ngày đi / Ghi chú": payload.note || "Không có",
           "Thời gian gửi": new Date().toLocaleString("vi-VN"),
-        }),
-      }).catch(() => {});
-    }
-
-    if (notifyCfg.webhookUrl) {
-      fetch(notifyCfg.webhookUrl, {
-        method: "POST",
-        keepalive: true,
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...payload, message: formattedMsg, brand: brand.name }),
-      }).catch(() => {});
-    }
-
-    if (notifyCfg.telegramBotToken && notifyCfg.telegramChatId) {
-      fetch(`https://api.telegram.org/bot${notifyCfg.telegramBotToken}/sendMessage`, {
-        method: "POST",
-        keepalive: true,
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          chat_id: notifyCfg.telegramChatId,
-          text: formattedMsg,
         }),
       }).catch(() => {});
     }
@@ -638,7 +670,15 @@
       const smsHref = buildSmsHref(brand.hotline, formattedMsg);
       lastQuoteText = formattedMsg;
 
-      // Copy & gửi ngầm dự phòng không chặn chuyển hướng tức thì
+      // Lưu tên & SĐT để khách mở lại form không phải gõ lại
+      try {
+        if (payload.name) localStorage.setItem("rrr_lead_name", payload.name);
+        if (payload.phone) localStorage.setItem("rrr_lead_phone", payload.phone);
+      } catch {
+        // ignore storage errors
+      }
+
+      // Copy & gửi ngầm tức thì (< 1s qua ntfy/Telegram + backup Email) không chặn chuyển hướng
       sendLeadToSellerBackground(payload, formattedMsg);
       if (channel === "zalo") {
         copyTextSync(formattedMsg);

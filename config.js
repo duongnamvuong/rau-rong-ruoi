@@ -30,12 +30,15 @@ const BIO_CONFIG = {
 
   // Cấu hình nhận thông báo khi khách gửi form Báo giá Tour Đoàn / Nhận Báo Giá
   leadNotification: {
-    // Email nhận báo giá tự động qua FormSubmit (chỉ cần bấm nút Activate ở email xác nhận lần đầu tiên)
+    // Kênh đẩy thông báo siêu tốc (< 1 giây về điện thoại qua app ntfy miễn phí trên iOS/Android)
+    // Cài app "ntfy" -> bấm dấu + -> nhập đúng tên kênh dưới đây để nhận báo giá nổ máy tức thì:
+    ntfyTopic: "roserongruoi-baogia-936806488",
+    // Email nhận báo giá dự phòng qua FormSubmit (có thể chậm 1-3 phút do hàng đợi SMTP miễn phí)
     email: "banambay636@gmail.com",
-    // Tùy chọn: dán link Webhook (Google Apps Script / Zapier / Make) hoặc Telegram Bot nếu muốn nhận thêm
-    webhookUrl: "",
+    // Tùy chọn: Telegram Bot (< 0.5 giây) hoặc Webhook (Google Apps Script / Make / Zapier)
     telegramBotToken: "",
     telegramChatId: "",
+    webhookUrl: "",
   },
 
   quickLinks: [

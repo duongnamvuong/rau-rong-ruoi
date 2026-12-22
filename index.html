@@ -10,6 +10,8 @@
   <link rel="preload" as="image" href="assets/covers/hero-rose-rong-ruoi.jpg" />
   <link rel="preload" as="image" href="logo.jpg" />
   <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin />
+  <link rel="preconnect" href="https://ntfy.sh" crossorigin />
+  <link rel="preconnect" href="https://formsubmit.co" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -210,7 +212,15 @@
       <button class="sheet-close" id="closeConsultModal" aria-label="Đóng">✕</button>
       <div class="sheet-body">
         <h3 id="consultTitle">Nhận tư vấn & Báo giá nhanh</h3>
-        <p class="sheet-desc">Điền thông tin rồi bấm gửi SMS hoặc mở Zalo — yêu cầu sẽ chuyển thẳng tới 0936 806 488.</p>
+        <p class="sheet-desc">Điền nhanh để gửi thẳng về máy người bán trong 1 giây, hoặc liên hệ trực tiếp:</p>
+        <div class="consult-quick-row">
+          <a id="consultQuickZalo" class="quick-direct-btn quick-zalo" href="https://zalo.me/0936806488" target="_blank" rel="noopener">
+            💬 Chat Zalo ngay
+          </a>
+          <a id="consultQuickCall" class="quick-direct-btn quick-call" href="tel:0936806488">
+            📞 Gọi 0936 806 488
+          </a>
+        </div>
         <form id="consultForm" class="consult-form">
           <label>
             Họ và tên *
