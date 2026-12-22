@@ -16,6 +16,7 @@
  *    dán vào trường "googleSheetWebhookUrl" trong file tool-config.json trên máy tính.
  */
 
+const SPREADSHEET_ID = "1E4nK4yS537l7NpVU2Ac1V-kF06_yricFZwfsH_XVkEU";
 const SHEET_NAME = "Theo Dõi Tour";
 
 function doGet() {
@@ -23,6 +24,7 @@ function doGet() {
     JSON.stringify({
       ok: true,
       service: "Rose Rong Ruoi - Google Sheets Tour Sync",
+      spreadsheetId: SPREADSHEET_ID,
       time: new Date().toISOString(),
     })
   ).setMimeType(ContentService.MimeType.JSON);
@@ -35,7 +37,7 @@ function doPost(e) {
     const rows = Array.isArray(payload.rows) ? payload.rows : [];
     const updatedAt = payload.updatedAt || Utilities.formatDate(new Date(), "Asia/Ho_Chi_Minh", "dd/MM/yyyy HH:mm:ss");
 
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const ss = SPREADSHEET_ID ? SpreadsheetApp.openById(SPREADSHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
     let sheet = ss.getSheetByName(SHEET_NAME);
     if (!sheet) {
       sheet = ss.insertSheet(SHEET_NAME);

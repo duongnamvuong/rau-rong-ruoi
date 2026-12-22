@@ -91,8 +91,9 @@ function assignTourCodes(activeTours, outputDir) {
 }
 
 function loadSheetWebhookUrl(cfg = null) {
-  if (cfg && Object.prototype.hasOwnProperty.call(cfg, "googleSheetWebhookUrl")) {
-    return String(cfg.googleSheetWebhookUrl || "").trim();
+  if (cfg && cfg.disableSheetSync) return "";
+  if (cfg && cfg.googleSheetWebhookUrl) {
+    return String(cfg.googleSheetWebhookUrl).trim();
   }
   if (process.env.GOOGLE_SHEET_WEBHOOK_URL) return String(process.env.GOOGLE_SHEET_WEBHOOK_URL).trim();
 
@@ -138,8 +139,9 @@ function computeRowsHash(rows) {
 }
 
 function loadSheetId(cfg = null) {
-  if (cfg && Object.prototype.hasOwnProperty.call(cfg, "googleSheetId")) {
-    return String(cfg.googleSheetId || "").trim();
+  if (cfg && cfg.disableSheetSync) return "";
+  if (cfg && cfg.googleSheetId) {
+    return String(cfg.googleSheetId).trim();
   }
   if (process.env.GOOGLE_SHEET_ID) return String(process.env.GOOGLE_SHEET_ID).trim();
   const cfgPath = path.join(ROOT_DIR, "tool-config.json");
