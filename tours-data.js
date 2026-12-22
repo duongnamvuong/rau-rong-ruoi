@@ -1,5 +1,200 @@
-// Tự động đồng bộ lúc 16:08:19 22/12/2026
+// Tự động đồng bộ lúc 16:13:19 22/12/2026
 window.AUTO_TOURS = [
+  {
+    "id": "zalo-ffc12b20ae",
+    "rawTitle": "❄️ TRÙNG KHÁNH 4N3Đ – HAI NGÀY KHỞI HÀNH, NHIỀU TRẢI NGHIỆM HẤP DẪN! 🇨🇳",
+    "title": "Tour Khởi Hành 27 12 – Trải Nghiệm Chơi Tuyết (4N3Đ)",
+    "location": "Cửu Trại Câu",
+    "duration": "4N3Đ",
+    "transport": "✈️ Máy bay",
+    "category": [
+      "china"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "8.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
+    "highlights": [
+      "Phương tiện: ✈️ Máy bay • Thời gian: 4N3Đ",
+      "Bay West Air – Khám phá thành phố Trùng Khánh với những trải nghiệm thú vị, từ vui chơi tuyết trắng đến khám phá văn hóa Trung Hoa.",
+      "KHỞI HÀNH 27/12 – TRẢI NGHIỆM CHƠI TUYẾT",
+      "❄️ Khám phá khung cảnh tuyết trắng, tận hưởng không khí mùa đông và lưu lại những bức hình check-in tuyệt đẹp.",
+      "Giá chỉ từ 9.990.000Đ/KHÁCH"
+    ],
+    "description": "Lộ trình Khởi Hành 27 12 – Trải Nghiệm Chơi Tuyết — di chuyển: Máy bay. Giá ưu đãi từ 8.990.000đ/khách.",
+    "fullText": "❄️ TRÙNG KHÁNH 4N3Đ – HAI NGÀY KHỞI HÀNH, NHIỀU TRẢI NGHIỆM HẤP DẪN! 🇨🇳\n\n✈️ Bay West Air – Khám phá thành phố Trùng Khánh với những trải nghiệm thú vị, từ vui chơi tuyết trắng đến khám phá văn hóa Trung Hoa.\n\n🏔️ KHỞI HÀNH 27/12 – TRẢI NGHIỆM CHƠI TUYẾT\n❄️ Khám phá khung cảnh tuyết trắng, tận hưởng không khí mùa đông và lưu lại những bức hình check-in tuyệt đẹp.\n🔥 Giá chỉ từ 9.990.000Đ/KHÁCH\n\n🐼 KHỞI HÀNH 28/12 – 3 LỰA CHỌN CHƯƠNG TRÌNH:\n- Sở thú Trùng Khánh.\n- Sở thú + trải nghiệm hóa trang cổ trang.\n- Sở thú + hóa trang cổ trang + tham quan Cung Yến.\n✨ Tùy chọn hành trình phù hợp với nhu cầu của khách, kết hợp khám phá thế giới gấu trúc và trải nghiệm văn hóa Trung Hoa độc đáo.\n🔥 Giá chỉ từ 8.990.000Đ/KHÁCH\n\n📩 Hai ngày khởi hành với những trải nghiệm khác biệt, mức giá cực hấp dẫn! Đại lý nhanh tay liên hệ để nhận chương trình chi tiết và tư vấn giữ chỗ cho khách nhé!",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Loan Thiên Thanh Travel",
+    "postedDate": "22/12/2026",
+    "postedTime": "16:12:51",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-22T09:12:51.263Z",
+    "expiresAt": "2026-12-28T16:59:59.999Z",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+  },
+  {
+    "id": "zalo-6e1a31423c",
+    "rawTitle": "🎉 TẾT DƯƠNG LỊCH ĐƯỢC NGHỈ – BẠN ĐÃ CÓ KẾ HOẠCH ĐI ĐÂU CHƯA?",
+    "title": "Chùm 6 Tour Vân Nam Tết Dương Lịch – Kiệu Tử Sơn • Đại Lý • Lệ Giang",
+    "location": "Vân Nam",
+    "duration": "3N3Đ / 4N4Đ",
+    "transport": "🚌 Xe du lịch trọn gói",
+    "category": [
+      "china"
+    ],
+    "tag": "6 LỘ TRÌNH",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "3.699.000đ",
+    "hasMultipleOptions": true,
+    "optionCount": 6,
+    "options": [
+      {
+        "id": "opt-1",
+        "name": "Bình Biên – Kiến Thủy – Khai Viễn – Mông Tự • 3N3Đ",
+        "route": "Bình Biên- Kiến Thủy- Khai Viễn- Mông Tự 3N3D",
+        "location": "Vân Nam",
+        "category": [
+          "china"
+        ],
+        "duration": "3N3Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "3.799.000đ",
+        "schedule": "KH: 1/1  👉 Giá chỉ 3.799k",
+        "details": [
+          "KH: 1/1  👉 Giá chỉ 3.799k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
+      },
+      {
+        "id": "opt-2",
+        "name": "Di Lặc – Bình Biên – Kiến Thủy – Mông Tự Cttk • 3N3Đ",
+        "route": "Di Lặc- Bình Biên- Kiến Thủy-Mông Tự 3n3D (CTTK)",
+        "location": "Vân Nam",
+        "category": [
+          "china"
+        ],
+        "duration": "3N3Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "3.699.000đ",
+        "schedule": "KH: 1/1 👉 Giá chỉ 3.699k",
+        "details": [
+          "KH: 1/1 👉 Giá chỉ 3.699k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg"
+      },
+      {
+        "id": "opt-3",
+        "name": "Di Lặc – Bình Biên – Kiến Thủy – Khai Viễn • 4N4Đ",
+        "route": "Di Lặc- Bình Biên- Kiến Thủy- Khai Viễn- Mông Tự 4N4D",
+        "location": "Vân Nam",
+        "category": [
+          "china"
+        ],
+        "duration": "4N4Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "5.299.000đ",
+        "schedule": "KH: 31/12 👉 Giá chỉ 5.299k",
+        "details": [
+          "KH: 31/12 👉 Giá chỉ 5.299k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg"
+      },
+      {
+        "id": "opt-4",
+        "name": "Côn Minh – Núi Tuyết Kiệu Tử – Chợ Hoa Đấu Nam – Lao Ngư Hà • 4N4Đ",
+        "route": "Côn Minh- Núi Tuyết Kiệu Tử- Chợ Hoa Đấu Nam- Lao Ngư Hà 4N4D",
+        "location": "Côn Minh",
+        "category": [
+          "china"
+        ],
+        "duration": "4N4Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "7.199.000đ",
+        "schedule": "Kh: 31/12  👉 Giá chỉ 7.199k ( Tặng Trải nghiệm Yến Tiệc Cung Đình)",
+        "details": [
+          "Kh: 31/12  👉 Giá chỉ 7.199k ( Tặng Trải nghiệm Yến Tiệc Cung Đình)"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
+      },
+      {
+        "id": "opt-5",
+        "name": "Đại Lý – Lệ Giang – Côn Minh Yến Tiệc Cung Đình • 5N5Đ",
+        "route": "Đại Lý- Lệ Giang- Côn Minh 5N5D (Yến Tiệc Cung Đình)",
+        "location": "Đại Lý",
+        "category": [
+          "china"
+        ],
+        "duration": "5N5Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "10.699.000đ",
+        "schedule": "KH: 30/12 👉 Giá chỉ: 10.699k",
+        "details": [
+          "KH: 30/12 👉 Giá chỉ: 10.699k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg"
+      },
+      {
+        "id": "opt-6",
+        "name": "Nam Ninh – Thái Bình Cổ Trấn – Nam Ninh Chi Dạ – Tương Tư Hồ Trấn • 3N2Đ",
+        "route": "Nam Ninh- Thái Bình Cổ Trấn- Nam Ninh Chi Dạ- Tương Tư Hồ Trấn 3N2D",
+        "location": "Nam Ninh",
+        "category": [
+          "china"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "4.090.000đ",
+        "schedule": "KH: 1/1  👉 Giá chỉ: 4.090k",
+        "details": [
+          "KH: 1/1  👉 Giá chỉ: 4.090k",
+          "💎💎💎THIÊN THANH TRAVEL 💎💎💎",
+          "☎️ Hotiline - 0936 806 488 (Ms. Loan)"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
+    "highlights": [
+      "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 3N3Đ / 4N4Đ",
+      "Đừng để kỳ nghỉ trôi qua nhàm chán, xách vali lên và đi thôi cả nhà ơi! ❤️✈️",
+      "1/ Bình Biên- Kiến Thủy- Khai Viễn- Mông Tự 3N3D",
+      "KH: 1/1  👉 Giá chỉ 3.799k",
+      "2/ Di Lặc- Bình Biên- Kiến Thủy-Mông Tự 3n3D (CTTK)"
+    ],
+    "description": "Gồm 6 lựa chọn hành trình (Bình Biên – Kiến Thủy – Khai Viễn – Mông Tự; Di Lặc – Bình Biên – Kiến Thủy – Mông Tự Cttk; Di Lặc – Bình Biên – Kiến Thủy – Khai Viễn...), di chuyển bằng Xe du lịch trọn gói. Điểm nhấn: tặng Yến Tiệc Cung Đình & Hán phục.",
+    "fullText": "🎉 TẾT DƯƠNG LỊCH ĐƯỢC NGHỈ – BẠN ĐÃ CÓ KẾ HOẠCH ĐI ĐÂU CHƯA?\nĐừng để kỳ nghỉ trôi qua nhàm chán, xách vali lên và đi thôi cả nhà ơi! ❤️✈️\n1/ Bình Biên- Kiến Thủy- Khai Viễn- Mông Tự 3N3D\nKH: 1/1  👉 Giá chỉ 3.799k\n\n2/ Di Lặc- Bình Biên- Kiến Thủy-Mông Tự 3n3D (CTTK)\nKH: 1/1 👉 Giá chỉ 3.699k\n\n3/ Di Lặc- Bình Biên- Kiến Thủy- Khai Viễn- Mông Tự 4N4D\nKH: 31/12 👉 Giá chỉ 5.299k\n\n4/ Côn Minh- Núi Tuyết Kiệu Tử- Chợ Hoa Đấu Nam- Lao Ngư Hà 4N4D\nKh: 31/12  👉 Giá chỉ 7.199k ( Tặng Trải nghiệm Yến Tiệc Cung Đình)\n\n5/ Đại Lý- Lệ Giang- Côn Minh 5N5D (Yến Tiệc Cung Đình)\nKH: 30/12 👉 Giá chỉ: 10.699k\n\n6/ Nam Ninh- Thái Bình Cổ Trấn- Nam Ninh Chi Dạ- Tương Tư Hồ Trấn 3N2D\nKH: 1/1  👉 Giá chỉ: 4.090k\n\n💎💎💎THIÊN THANH TRAVEL 💎💎💎\n☎️ Hotiline - 0936 806 488 (Ms. Loan)",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Loan Thiên Thanh Travel",
+    "postedDate": "22/12/2026",
+    "postedTime": "16:12:51",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-22T09:12:51.263Z",
+    "expiresAt": "2027-01-01T16:59:59.999Z",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+  },
   {
     "id": "zalo-95f686657b",
     "rawTitle": "📍 Năm 2027, bên em tiếp tục cung cấp đa dạng các dòng tour chất lượng, với nhiều chương trình ",
