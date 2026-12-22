@@ -880,6 +880,19 @@ body {
   border-radius: 999px;
 }
 
+.code-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #e2e8f0;
+  color: #0f172a;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
 .departure-pill {
   display: inline-flex;
   align-items: center;

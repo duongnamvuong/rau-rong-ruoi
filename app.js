@@ -293,6 +293,15 @@
     renderNextBatch();
   }
 
+  function getTourCode(tour) {
+    if (tour && tour.tourCode && String(tour.tourCode).trim()) {
+      return String(tour.tourCode).trim();
+    }
+    const idx = tours.findIndex((t) => t.id === (tour && tour.id));
+    if (idx >= 0) return `RR-${String(idx + 1).padStart(3, "0")}`;
+    return tour && tour.id ? String(tour.id).toUpperCase() : "RR-000";
+  }
+
   function cleanScheduleText(raw) {
     return String(raw || "")
       .replace(/^(?:khởi\s*hành|kh)\s*:?\s*/i, "")
@@ -302,12 +311,14 @@
 
   function buildTourZaloMessage(tour, opt) {
     if (!tour) return "";
+    const code = getTourCode(tour);
     const rawSched =
       opt && opt.schedule && opt.schedule !== "Liên hệ lịch gần nhất"
         ? cleanScheduleText(opt.schedule)
         : "";
     const dep = rawSched || getDepartureLabel(tour);
     const lines = [`Chào ${brand.name}, mình muốn giữ ưu đãi tour này:`];
+    lines.push(`• Mã tour: ${code}`);
     lines.push(`• Tour: ${tour.title}`);
     if (opt) {
       lines.push(`• Lộ trình đã chọn: ${opt.name || opt.route}`);
@@ -379,6 +390,8 @@
     $("modalLocation").textContent = `📍 ${tour.location}`;
     $("modalDuration").textContent = `🕒 ${tour.duration}`;
     $("modalRating").textContent = `★ ${tour.rating}`;
+    const codeEl = $("modalTourCode");
+    if (codeEl) codeEl.textContent = `Mã: ${getTourCode(tour)}`;
     $("modalTransport").textContent = tour.transport || "🚌 Du lịch trọn gói";
     const depEl = $("modalDeparture");
     if (depEl) {
@@ -677,12 +690,13 @@
 
     $("modalConsultBtn").addEventListener("click", () => {
       closeModal("tourModal");
+      const codePrefix = selectedTour ? `[${getTourCode(selectedTour)}] ` : "";
       if (selectedTour && selectedOption) {
         openConsultModal(
-          `${selectedTour.title} — [${selectedOption.name} | ${selectedOption.transport} | ${selectedOption.price}]`
+          `${codePrefix}${selectedTour.title} — [${selectedOption.name} | ${selectedOption.transport} | ${selectedOption.price}]`
         );
       } else {
-        openConsultModal(selectedTour ? selectedTour.title : "");
+        openConsultModal(selectedTour ? `${codePrefix}${selectedTour.title}` : "");
       }
     });
 

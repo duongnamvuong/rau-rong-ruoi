@@ -8,6 +8,7 @@
     "scan:once": "node zalo-monitor.js --once --headless",
     "sync-pc": "node sync-zalo-pc.js",
     "cleanup": "node zalo-monitor.js --cleanup-only",
+    "sync:sheet": "node report-logger.js --sync-sheet",
     "ai:lookup": "node ai-assistant.js lookup",
     "ai:cover": "node ai-assistant.js cover",
     "ai:rewrite": "node ai-assistant.js rewrite-all",

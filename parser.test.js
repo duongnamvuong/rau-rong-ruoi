@@ -11,7 +11,7 @@ const {
   pruneExpiredTours,
   removeClosedToursByMessage,
 } = require("./parser");
-const { updateRealTimeReports } = require("./report-logger");
+const { assignTourCodes, updateRealTimeReports } = require("./report-logger");
 const { enrichTourMedia } = require("./media-enricher");
 
 const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, "tool-config.json"), "utf8"));
@@ -68,22 +68,30 @@ assert.strictEqual(isClosedMessage(closeMsg, cfg), true);
 const afterClose = removeClosedToursByMessage(activeTours, closeMsg);
 assert.strictEqual(afterClose.length, 0);
 
-// 5. Test xuất báo cáo Excel (.csv) & Word (.doc) theo thời gian thực
+// 5. Test cấp Mã Tour cố định (RR-001...) + xuất CSV + không còn tạo tour-tracking.doc
 const tmpDir = path.join(__dirname, ".test-reports");
 fs.mkdirSync(tmpDir, { recursive: true });
-updateRealTimeReports(
-  [parsed],
+const [codedTour] = assignTourCodes([parsed], tmpDir);
+assert.strictEqual(codedTour.tourCode, "RR-001", "Tour đầu tiên phải được cấp mã RR-001");
+const reportPromise = updateRealTimeReports(
+  [codedTour],
   [{ ...expiredTour, reason: "Đã tự động xóa (Qua ngày khởi hành)" }],
-  tmpDir
-);
-const csvContent = fs.readFileSync(path.join(tmpDir, "tour-tracking.csv"), "utf8");
-const docContent = fs.readFileSync(path.join(tmpDir, "tour-tracking.doc"), "utf8");
-assert(csvContent.includes("Hội Săn Tour Du Lịch"), "File Excel CSV phải có tên nhóm chat");
-assert(csvContent.includes("Nguyễn Lan Anh"), "File Excel CSV phải có tên người đăng");
-assert(csvContent.includes("22:15"), "File Excel CSV phải có giờ đăng");
-assert(docContent.includes("Hội Săn Tour Du Lịch"), "File Word DOC phải có tên nhóm chat");
-assert(docContent.includes("Nguyễn Lan Anh"), "File Word DOC phải có tên người đăng");
-fs.rmSync(tmpDir, { recursive: true, force: true });
+  tmpDir,
+  { googleSheetWebhookUrl: "" }
+).then((reportRes) => {
+  const csvContent = fs.readFileSync(path.join(tmpDir, "tour-tracking.csv"), "utf8");
+  assert(csvContent.includes("RR-001"), "File CSV phải có Mã Tour RR-001");
+  assert(csvContent.includes("Hội Săn Tour Du Lịch"), "File Excel CSV phải có tên nhóm chat");
+  assert(csvContent.includes("Nguyễn Lan Anh"), "File Excel CSV phải có tên người đăng");
+  assert(csvContent.includes("22:15"), "File Excel CSV phải có giờ đăng");
+  assert.strictEqual(
+    fs.existsSync(path.join(tmpDir, "tour-tracking.doc")),
+    false,
+    "Không được tạo lại file tour-tracking.doc cũ (đã chuyển sang Google Trang tính online)"
+  );
+  assert(reportRes.rows.some((r) => r.tourCode === "RR-001"), "Danh sách đồng bộ Google Sheets phải có Mã Tour RR-001");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+});
 
 // 6. Test phân loại 3 nhóm: Trong nước, Trung Quốc, Châu Âu + tự động bổ sung ảnh & video + suy luận năm mới
 const cnTour = parseTourMessage(
@@ -156,8 +164,8 @@ assert.strictEqual(
   "Tour trọn gói thông thường không được nhận nhầm thành thanh lý phòng/vé"
 );
 
-enrichTourMedia(euTour, false).then((enriched) => {
+Promise.all([reportPromise, enrichTourMedia(euTour, false)]).then(([, enriched]) => {
   assert(Array.isArray(enriched.gallery) && enriched.gallery.length >= 2, "Phải tự động có bộ sưu tập ảnh");
   assert(enriched.videoUrl && enriched.videoUrl.includes("youtube.com/embed"), "Phải tự động có video review");
-  console.log("✅ Tất cả test đổi SĐT/Zalo, phân loại VN/TQ/Châu Âu, tự động xóa, Excel/Word & bổ sung ảnh/video đều PASS!");
+  console.log("✅ Tất cả test đổi SĐT/Zalo, Mã Tour RR-001, Google Sheets/CSV, phân loại VN/TQ/Châu Âu/Combo đều PASS!");
 });

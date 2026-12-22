@@ -367,7 +367,7 @@ async function runCli() {
       }
     }
     syncToursToWeb(tours, ROOT_DIR);
-    updateRealTimeReports(tours, [], ROOT_DIR);
+    await updateRealTimeReports(tours, [], ROOT_DIR);
     console.log("Hoàn tất biên tập AI cho toàn bộ danh sách tour!");
     return;
   }

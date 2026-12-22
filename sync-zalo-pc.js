@@ -10,7 +10,7 @@ const {
   syncToursToWeb,
   loadExistingTours,
 } = require("./parser");
-const { updateRealTimeReports } = require("./report-logger");
+const { assignTourCodes, updateRealTimeReports } = require("./report-logger");
 const { enrichTourMedia } = require("./media-enricher");
 
 const ROOT_DIR = __dirname;
@@ -155,11 +155,11 @@ async function main() {
     }
   }
 
-  tours = pruneExpiredTours(tours).slice(0, cfg.maxTours || 30);
+  tours = assignTourCodes(pruneExpiredTours(tours).slice(0, cfg.maxTours || 30), ROOT_DIR);
   syncToursToWeb(tours, ROOT_DIR);
-  updateRealTimeReports(tours, deletedEvents, ROOT_DIR);
+  await updateRealTimeReports(tours, deletedEvents, ROOT_DIR, cfg);
   console.log(
-    `[Done] Thêm mới: ${addedCount} tour | Tổng đang hiển thị: ${tours.length} tour | Đã xuất Excel & Word.`
+    `[Done] Thêm mới: ${addedCount} tour | Tổng đang hiển thị: ${tours.length} tour | Đã đồng bộ Google Trang tính & CSV.`
   );
 
   if (cfg.autoGitPush && addedCount > 0) {

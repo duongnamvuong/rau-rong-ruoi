@@ -11,6 +11,8 @@
   ],
   "pollIntervalSeconds": 300,
   "autoGitPush": true,
+  "googleSheetWebhookUrl": "",
+  "googleSheetViewUrl": "",
   "defaultExpireDays": 7,
   "maxTours": 40,
   "ignoreKeywords": [

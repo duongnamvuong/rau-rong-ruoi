@@ -71,6 +71,7 @@ const BIO_CONFIG = {
   tours: [
     {
       id: "phu-quoc-3n2d",
+      tourCode: "RR-001",
       title: "Combo Phú Quốc 3N2Đ – Resort 5★ Biển Riêng",
       location: "Phú Quốc",
       duration: "3 Ngày 2 Đêm",
@@ -98,6 +99,7 @@ const BIO_CONFIG = {
     },
     {
       id: "van-nam-le-giang-6n5d",
+      tourCode: "RR-002",
       title: "Tour Trung Quốc 6N5Đ – Côn Minh • Đại Lý • Lệ Giang • Shangrila",
       location: "Vân Nam",
       duration: "6 Ngày 5 Đêm",
@@ -125,6 +127,7 @@ const BIO_CONFIG = {
     },
     {
       id: "chau-au-phap-thuy-si-y",
+      tourCode: "RR-003",
       title: "Tour Châu Âu 10N9Đ – Pháp • Thụy Sĩ • Ý (Mùa Đẹp Nhất)",
       location: "Châu Âu",
       duration: "10 Ngày 9 Đêm",
@@ -152,6 +155,7 @@ const BIO_CONFIG = {
     },
     {
       id: "sapa-san-may",
+      tourCode: "RR-004",
       title: "Tour Sapa 2N1Đ – Săn Mây Đỉnh Fansipan",
       location: "Sapa",
       duration: "2 Ngày 1 Đêm",

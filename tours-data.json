@@ -42,7 +42,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "31/12/2026",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-001"
   },
   {
     "id": "zalo-550652feeb",
@@ -88,7 +89,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "30/12/2026",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-002"
   },
   {
     "id": "zalo-40acc3e8cf",
@@ -133,7 +135,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "05/01/2027",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-003"
   },
   {
     "id": "zalo-ffc12b20ae",
@@ -178,7 +181,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "27/12, 28/12",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-004"
   },
   {
     "id": "zalo-6e1a31423c",
@@ -333,7 +337,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "30/12, 31/12, 01/01",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-005"
   },
   {
     "id": "zalo-95f686657b",
@@ -378,7 +383,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "departureDate": "Linh hoạt",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-006"
   },
   {
     "id": "zalo-f61a9aeb22",
@@ -423,7 +429,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "departureDate": "03/02 – 13/02/2027",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-007"
   },
   {
     "id": "zalo-9c9360c6dc",
@@ -509,7 +516,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
     "departureDate": "01/01/2027",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-008"
   },
   {
     "id": "zalo-b52ad02272",
@@ -596,7 +604,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "30/12, 31/12, 01/01",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-009"
   },
   {
     "id": "zalo-7a0d93f316",
@@ -710,7 +719,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "31/12/2026",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-010"
   },
   {
     "id": "zalo-cdc0f4684a",
@@ -756,7 +766,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "31/12/2026",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-011"
   },
   {
     "id": "zalo-f294dc05cb",
@@ -802,7 +813,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "31/12/2026",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-012"
   },
   {
     "id": "zalo-ee9cc61369",
@@ -981,7 +993,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "Mùng 2, 3, 4 Tết",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-013"
   },
   {
     "id": "zalo-ff7a1b0d71",
@@ -1102,7 +1115,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "departureDate": "05/01, 13/01 (+18 ngày)",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-014"
   },
   {
     "id": "zalo-ca2a53956c",
@@ -1201,7 +1215,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "departureDate": "06/02, 07/02",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-015"
   },
   {
     "id": "zalo-d64d402f26",
@@ -1287,7 +1302,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "departureDate": "03/02, 06/02, 08/02",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-016"
   },
   {
     "id": "zalo-3d16f8914f",
@@ -1367,7 +1383,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "26/12, 30/12",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-017"
   },
   {
     "id": "zalo-8b7f2f9c13",
@@ -1413,7 +1430,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "05/01, 09/01 (+39 ngày)",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-018"
   },
   {
     "id": "zalo-b7684dfb2e",
@@ -1458,7 +1476,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "17/02, 31/03",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-019"
   },
   {
     "id": "zalo-ef9a9ba74a",
@@ -1502,7 +1521,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "31/12, 01/01, 08/02",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-020"
   },
   {
     "id": "zalo-51c04c0f4d",
@@ -1637,7 +1657,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "30/12/2026",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-021"
   },
   {
     "id": "zalo-22899b77ed",
@@ -1682,7 +1703,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "Linh hoạt",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-022"
   },
   {
     "id": "zalo-95468ea1dd",
@@ -1729,7 +1751,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "departureDate": "24/12, 25/12 (+13 ngày)",
-    "dealType": "flight"
+    "dealType": "flight",
+    "tourCode": "RR-023"
   },
   {
     "id": "zalo-3cef5fa8b4",
@@ -1829,7 +1852,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "01/01/2027",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-024"
   },
   {
     "id": "zalo-9d72a42b70",
@@ -1872,7 +1896,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
     "departureDate": "02/01/2027",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-025"
   },
   {
     "id": "zalo-a78b64c414",
@@ -1918,7 +1943,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "23/12/2026",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-026"
   },
   {
     "id": "zalo-95fb166928",
@@ -1964,7 +1990,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "departureDate": "06/02, 07/02 (+2 ngày)",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-027"
   },
   {
     "id": "zalo-a047f1d6c9",
@@ -2048,7 +2075,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "22/12, 27/12, 29/12",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-028"
   },
   {
     "id": "zalo-a5c9d9391f",
@@ -2092,7 +2120,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
     "departureDate": "Nhận phòng linh hoạt",
-    "dealType": "hotel"
+    "dealType": "hotel",
+    "tourCode": "RR-029"
   },
   {
     "id": "zalo-27d2f0b2d4",
@@ -2137,7 +2166,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "departureDate": "Nhận phòng linh hoạt",
-    "dealType": "hotel"
+    "dealType": "hotel",
+    "tourCode": "RR-030"
   },
   {
     "id": "zalo-5ce7cff01a",
@@ -2181,7 +2211,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "departureDate": "Hằng ngày",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-031"
   },
   {
     "id": "zalo-121be0baed",
@@ -2374,7 +2405,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
     "departureDate": "25/12, 26/12 (+4 ngày)",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-032"
   },
   {
     "id": "zalo-c4f829696d",
@@ -2419,7 +2451,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "26/12, 30/12",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-033"
   },
   {
     "id": "zalo-0c34eb660f",
@@ -2501,7 +2534,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "departureDate": "06/02, 07/02",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-034"
   },
   {
     "id": "zalo-b6c84017a7",
@@ -2547,7 +2581,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "departureDate": "Nhận phòng linh hoạt",
-    "dealType": "hotel"
+    "dealType": "hotel",
+    "tourCode": "RR-035"
   },
   {
     "id": "zalo-44f4ab3177",
@@ -2592,7 +2627,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "departureDate": "09/01, 16/01 (+3 ngày)",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-036"
   },
   {
     "id": "zalo-32c492f238",
@@ -2675,7 +2711,8 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "departureDate": "04/01, 08/01 (+2 ngày)",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-037"
   },
   {
     "id": "zalo-5d805936d4",
@@ -2720,6 +2757,7 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
     "departureDate": "02/01/2027",
-    "dealType": ""
+    "dealType": "",
+    "tourCode": "RR-038"
   }
 ]

@@ -12,7 +12,7 @@ const {
   syncToursToWeb,
   loadExistingTours,
 } = require("./parser");
-const { updateRealTimeReports } = require("./report-logger");
+const { assignTourCodes, updateRealTimeReports } = require("./report-logger");
 const { enrichTourMedia, loadCatalog } = require("./media-enricher");
 const { loadApiKey, aiRewriteTour, generateAICover } = require("./ai-assistant");
 
@@ -24,15 +24,16 @@ function loadConfig() {
   return JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
 }
 
-function runCleanupOnly() {
+async function runCleanupOnly() {
+  const cfg = loadConfig();
   const before = loadExistingTours(ROOT_DIR);
-  const after = pruneExpiredTours(before);
+  const after = assignTourCodes(pruneExpiredTours(before), ROOT_DIR);
   const removed = before
     .filter((b) => !after.some((a) => a.id === b.id))
     .map((t) => ({ ...t, reason: "Đã tự động xóa (Qua ngày khởi hành)" }));
 
   syncToursToWeb(after, ROOT_DIR);
-  updateRealTimeReports(after, removed, ROOT_DIR);
+  await updateRealTimeReports(after, removed, ROOT_DIR, cfg);
   console.log(
     `[Cleanup] Đã kiểm tra ${before.length} tour -> xóa ${removed.length} tour hết hạn. Còn lại: ${after.length}.`
   );
@@ -364,11 +365,16 @@ async function scanLabelGroups(page, cfg) {
     }
   }
 
-  tours = pruneExpiredTours(tours, now.getTime()).slice(0, cfg.maxTours || 40);
+  tours = assignTourCodes(pruneExpiredTours(tours, now.getTime()).slice(0, cfg.maxTours || 40), ROOT_DIR);
   syncToursToWeb(tours, ROOT_DIR);
-  updateRealTimeReports(tours, deletedEvents, ROOT_DIR);
+  const reportRes = await updateRealTimeReports(tours, deletedEvents, ROOT_DIR, cfg);
+  const sheetNote = reportRes.sheet?.synced
+    ? reportRes.sheet.skipped
+      ? "Google Sheets (đã đồng bộ)"
+      : "đã cập nhật Google Sheets online"
+    : "chưa cấu hình Google Sheets";
   console.log(
-    `[Sync] Hoàn tất! Trước: ${initialCount} -> Hiện có: ${tours.length} tour hoạt động (thêm mới ${newAdded}) & đã xuất Excel/Word.`
+    `[Sync] Hoàn tất! Trước: ${initialCount} -> Hiện có: ${tours.length} tour hoạt động (thêm mới ${newAdded}) | ${sheetNote}.`
   );
 
   if (cfg.autoGitPush) {
@@ -394,7 +400,7 @@ async function scanLabelGroups(page, cfg) {
 
 async function main() {
   if (process.argv.includes("--cleanup-only")) {
-    runCleanupOnly();
+    await runCleanupOnly();
     return;
   }
 

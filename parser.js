@@ -1195,6 +1195,7 @@ function removeClosedToursByMessage(tours, closedText) {
 function toWebTourPayload(t) {
   const out = {
     id: t.id,
+    tourCode: t.tourCode || "",
     title: t.title,
     location: t.location,
     duration: t.duration,
