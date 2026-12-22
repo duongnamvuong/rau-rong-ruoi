@@ -27,6 +27,41 @@ const MEDIA_LIBRARY = {
     ],
     videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
   },
+  "Hạ Long": {
+    images: [
+      "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1573270689103-d7a4e42b609a?auto=format&fit=crop&w=900&q=80",
+    ],
+    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
+  },
+  "Nha Trang": {
+    images: [
+      "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    ],
+    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
+  },
+  "Đà Lạt": {
+    images: [
+      "https://images.unsplash.com/photo-1558005530-a7958896ec60?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+    ],
+    videoUrl: "https://www.youtube.com/embed/5qap5aO4i9A",
+  },
+  "Hà Giang": {
+    images: [
+      "https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570366583862-f91883984fde?auto=format&fit=crop&w=900&q=80",
+    ],
+    videoUrl: "https://www.youtube.com/embed/5qap5aO4i9A",
+  },
+  "Ninh Bình": {
+    images: [
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
+    ],
+    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
+  },
   "Vân Nam": {
     images: [
       "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80",

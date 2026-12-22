@@ -2,7 +2,7 @@
   "contactPhone": "0936806488",
   "contactPhoneDisplay": "0936 806 488",
   "zaloUrl": "https://zalo.me/0936806488",
-  "zaloLabelName": "Du lịch",
+  "zaloLabelName": "du lịch",
   "targetGroupKeywords": [
     "TOUR GIỜ CHÓT",
     "NỘI ĐỊA - CTV",
@@ -12,11 +12,18 @@
   "pollIntervalSeconds": 300,
   "autoGitPush": true,
   "defaultExpireDays": 7,
-  "maxTours": 30,
+  "maxTours": 40,
+  "ignoreKeywords": [
+    "học hộ",
+    "điểm danh",
+    "lên phòng"
+  ],
   "closedKeywords": [
     "hết chỗ",
     "full chỗ",
     "đã full",
+    "full slot",
+    "hết slot",
     "đóng tour",
     "ngừng nhận",
     "ngưng nhận",
@@ -29,13 +36,28 @@
     "tour",
     "combo",
     "khởi hành",
+    "lịch trình",
+    "trọn gói",
+    "n1đ",
     "n2đ",
     "n3đ",
     "n4đ",
+    "n5đ",
     "ngày",
+    "đêm",
     "resort",
+    "khách sạn",
     "vé máy bay",
+    "bay thẳng",
     "giá chỉ",
-    "ưu đãi"
+    "ưu đãi",
+    "giờ chót",
+    "nhận khách",
+    "còn chỗ",
+    "slot",
+    "visa",
+    "cổ trấn",
+    "săn tuyết",
+    "săn mây"
   ]
 }

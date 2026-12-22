@@ -4,6 +4,8 @@
   "description": "Mobile Travel Bio Web + Auto Zalo Group Monitor (Label: Du lịch)",
   "scripts": {
     "start": "node zalo-monitor.js",
+    "start:bg": "node zalo-monitor.js --headless",
+    "sync-pc": "node sync-zalo-pc.js",
     "cleanup": "node zalo-monitor.js --cleanup-only",
     "test": "node parser.test.js"
   },

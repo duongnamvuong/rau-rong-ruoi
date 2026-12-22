@@ -83,9 +83,12 @@ assert(docContent.includes("Hội Săn Tour Du Lịch"), "File Word DOC phải c
 assert(docContent.includes("Nguyễn Lan Anh"), "File Word DOC phải có tên người đăng");
 fs.rmSync(tmpDir, { recursive: true, force: true });
 
-// 6. Test phân loại 3 nhóm: Trong nước, Trung Quốc, Châu Âu + tự động bổ sung ảnh & video
+// 6. Test phân loại 3 nhóm: Trong nước, Trung Quốc, Châu Âu + tự động bổ sung ảnh & video + suy luận năm mới
 const cnTour = parseTourMessage(
-  { text: "TOUR VÂN NAM LỆ GIANG SHANGRILA 6N5Đ GIÁ 13.490.000đ khởi hành 30/12/2026", groupName: "VÂN NAM TOUR" },
+  {
+    text: "🎆 CHỈ #6290K SĂN TUYẾT KIỆU TỬ ĐÓN TẾT DƯƠNG – Khởi hành: 29/12, 01/01, 15/02",
+    groupName: "VÂN\u00a0NAM\u00a0TOUR",
+  },
   cfg,
   now
 );
@@ -96,6 +99,8 @@ const euTour = parseTourMessage(
 );
 assert(parsed.category.includes("domestic"), "Phú Quốc phải thuộc Tour Trong Nước");
 assert(cnTour.category.includes("china"), "Vân Nam phải thuộc Tour Trung Quốc");
+assert.strictEqual(cnTour.price, "6.290.000đ", "Giá #6290K phải chuẩn hóa thành 6.290.000đ");
+assert(cnTour.expiresAt.startsWith("2027-02-15"), "Lịch 15/02 khi đang ở tháng 12/2026 phải hiểu là 15/02/2027");
 assert(euTour.category.includes("europe"), "Pháp Thụy Sĩ Ý phải thuộc Tour Châu Âu");
 
 enrichTourMedia(euTour, false).then((enriched) => {
