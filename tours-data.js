@@ -1,5 +1,258 @@
-// Tự động đồng bộ lúc 15:56:36 22/12/2026
+// Tự động đồng bộ lúc 15:57:48 22/12/2026
 window.AUTO_TOURS = [
+  {
+    "id": "zalo-95f686657b",
+    "rawTitle": "📍 Năm 2027, bên em tiếp tục cung cấp đa dạng các dòng tour chất lượng, với nhiều chương trình ",
+    "title": "Tour Chạy Cờ Liên Minh – Cam Kết Uy Tín",
+    "location": "Châu Âu",
+    "duration": "Lịch trình linh hoạt",
+    "transport": "✈️ Vietnam Airlines",
+    "category": [
+      "europe"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "Liên hệ giá tốt",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg",
+    "highlights": [
+      "Phương tiện: ✈️ Vietnam Airlines",
+      "🇻🇳 Bên em đang sẵn các tour Châu Âu, Úc, Anh, Mỹ, Nhật, Thổ, Trung, Nga, Mỹ, Nam Phi, Nam Mỹ, ...",
+      "Hy vọng sắp tới sẽ được Anh/Chị Đại Lý ủng hộ !",
+      "Chương trình tour chất lượng, giá hợp lý",
+      "Chạy cờ liên minh – cam kết uy tín"
+    ],
+    "description": "Lộ trình Chạy Cờ Liên Minh – Cam Kết Uy Tín — di chuyển: Vietnam Airlines. Giá ưu đãi từ Liên hệ giá tốt/khách.",
+    "fullText": "📍 Năm 2027, bên em tiếp tục cung cấp đa dạng các dòng tour chất lượng, với nhiều chương trình hấp dẫn và lịch khởi hành phong phú:\n\n🇻🇳 Bên em đang sẵn các tour Châu Âu, Úc, Anh, Mỹ, Nhật, Thổ, Trung, Nga, Mỹ, Nam Phi, Nam Mỹ, ...  \nHy vọng sắp tới sẽ được Anh/Chị Đại Lý ủng hộ !\n\n✅ Chính sách hợp tác năm 2027 với nhiều ưu đãi và quyền lợi hấp dẫn:\n👉 Chương trình tour chất lượng, giá hợp lý\n👉 Chạy cờ liên minh – cam kết uy tín\n👉 Cung cấp đầy đủ hình ảnh và content hỗ trợ bán hàng\n👉 Lịch khởi hành năm 2027 được cập nhật liên tục\n👉 Hỗ trợ tư vấn và giải đáp thông tin nhanh chóng trong quá trình bán tour \n👉 Commission cao, linh hoạt từng nhóm khách, từng chương trình \n\n📌 Link sản phẩm 2027:\nhttps://docs.google.com/spreadsheets/d/1n6U3ha7qe3Akj9qvlOH7fVl5DjeVpY5J/edit?pli=1&gid=207145085#gid=207145085\n\nHy vọng trong năm 2027, em sẽ có cơ hội được đồng hành và hợp tác cùng anh/chị. Rất mong nhận được sự quan tâm và ủng hộ của anh/chị dành cho các sản phẩm tour . Trong quá trình trao đổi, anh/chị cần thông tin về tour, lịch khởi hành, giá tour hay bất kỳ chương trình nào, anh/chị cứ nhắn cho em ạ. Em luôn sẵn sàng hỗ trợ anh/chị! ❤️\n━━━━━━━━━━━━━━\n\n#HanoiSkytours #DuLichNhatBan #TourTet2027 #TetAmLich2027 #VietnamAirlines #DuXuan",
+    "sourceGroup": "ĐỐI TÁC EM KHÁNH HANOI SKYTOURS - 094 764 5598",
+    "senderName": "Mr Khánh Du Lịch",
+    "postedDate": "22/12/2026",
+    "postedTime": "14:50",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-22T08:57:17.920Z",
+    "expiresAt": "2026-12-29T08:57:17.920Z",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+  },
+  {
+    "id": "zalo-f61a9aeb22",
+    "rawTitle": "🧧 TẾT NÀY, HẸN NHAU ĐÓN GIAO THỪA GIỮA LÒNG VENICE!",
+    "title": "Tour Đức – Áo – Thụy Sĩ – Pháp (3N3Đ / 11N10Đ)",
+    "location": "Châu Âu",
+    "duration": "3N3Đ / 11N10Đ",
+    "transport": "✈️ Vietnam Airlines",
+    "category": [
+      "europe"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "99.900.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+    "highlights": [
+      "Phương tiện: ✈️ Vietnam Airlines • Thời gian: 3N3Đ / 11N10Đ",
+      "🇩🇪 ĐỨC – 🇦🇹 ÁO – 🇮🇹 Ý – 🇨🇭 THỤY SĨ – 🇫🇷 PHÁP",
+      "Và những ngày đầu xuân là hành trình khám phá miền tuyết trắng Thụy Sĩ, những ngôi làng cổ tích và kinh đô ánh sáng Paris...",
+      "Một cái Tết thật khác, thật đáng để trải nghiệm!",
+      "🥂 Đón Giao thừa trên đảo Venice, countdown theo giờ Việt Nam & nhận lì xì đầu năm."
+    ],
+    "description": "Lộ trình Đức – Áo – Thụy Sĩ – Pháp — di chuyển: Vietnam Airlines. Giá ưu đãi từ 99.900.000đ/khách.",
+    "fullText": "🧧 TẾT NÀY, HẸN NHAU ĐÓN GIAO THỪA GIỮA LÒNG VENICE!\n🇩🇪 ĐỨC – 🇦🇹 ÁO – 🇮🇹 Ý – 🇨🇭 THỤY SĨ – 🇫🇷 PHÁP\nKhi cả nhà ở Việt Nam đang đếm ngược thời khắc giao thừa, bạn cũng đang nâng ly chúc mừng năm mới giữa thành phố nổi lãng mạn bậc nhất thế giới.\nVà những ngày đầu xuân là hành trình khám phá miền tuyết trắng Thụy Sĩ, những ngôi làng cổ tích và kinh đô ánh sáng Paris...\nMột cái Tết thật khác, thật đáng để trải nghiệm!\n🥂 Đón Giao thừa trên đảo Venice, countdown theo giờ Việt Nam & nhận lì xì đầu năm.\n❄️ Tận hưởng 3 ngày 3 đêm tại Thụy Sĩ giữa mùa tuyết trắng đẹp như tranh.\n🏘️ Ghé thăm 4 ngôi làng cổ tích Hallstatt – Grindelwald – Lauterbrunnen – Iseltwald.\n🛶 Dạo thuyền Gondola qua những con kênh lãng mạn của Venice.\n🍾 Khám phá hầm rượu và thưởng thức Champagne chính hiệu tại Côte des Bar.\n🛳️ Du thuyền sông Seine, ngắm Paris từ một góc nhìn đầy thi vị.\n━━━━━━━━━━━━━━━━━━\n✈️ VIETNAM AIRLINES – BAY THẲNG KHỨ HỒI\n📅 03/02 – 13/02/2027 | Tối 27 Tết\n⏳ 11 ngày 10 đêm | Khởi hành từ Hà Nội\n💎 Giá tour chỉ 99.900.000 VNĐ/khách\n🌸 Giao thừa ở Venice – Du xuân miền tuyết trắng – Khép lại kỳ nghỉ tại Paris.\nMột lịch trình đủ đẹp để cả gia đình cùng nhau tạo nên những kỷ niệm đầu năm thật đặc biệt!\n✈✈✈✈✈✈✈✈✈✈✈✈✈✈✈✈\n☎☎ Hotline: Ms. Thơ - 0936 806 488",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Thơ Thiên Thanh Travel",
+    "postedDate": "22/12/2026",
+    "postedTime": "15:57:17",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-22T08:57:17.920Z",
+    "expiresAt": "2027-02-13T16:59:59.999Z",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+  },
+  {
+    "id": "zalo-9c9360c6dc",
+    "rawTitle": "🎊ĐI GIỮA ĐẠI NGÀN – CHẠM VÀO HUYỀN THOẠI ĐIỆN BIÊN",
+    "title": "Tour Sapa – Mộc Châu (3N2Đ)",
+    "location": "Sapa",
+    "duration": "3N2Đ",
+    "transport": "🚌 Xe du lịch trọn gói",
+    "category": [
+      "domestic"
+    ],
+    "tag": "2 LỘ TRÌNH",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "3.360.000đ",
+    "hasMultipleOptions": true,
+    "optionCount": 2,
+    "options": [
+      {
+        "id": "opt-1",
+        "name": "Sơn La – Điện Biên • 3N2Đ",
+        "route": "HÀ NỘI - SƠN LA - ĐIỆN BIÊN 3N2Đ",
+        "location": "Sapa",
+        "category": [
+          "domestic"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "Liên hệ giá tốt",
+        "schedule": "Liên hệ lịch gần nhất",
+        "details": [
+          "💰GIÁ TOUR ƯU ĐÃI:"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
+      },
+      {
+        "id": "opt-2",
+        "name": "Tết Dương Lịch 3 360 000đ Khách – 01 01 2027 • 3N2Đ",
+        "route": "Tết Dương lịch: 3.360.000đ/khách - 01/01/2027",
+        "location": "Mộc Châu",
+        "category": [
+          "domestic"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "3.360.000đ",
+        "schedule": "?  Tết Âm lịch: 3.460.000đ/khách - Mùng 2 & Mùng 3 Tết • Mộc Châu: Đèo Thung Khe, vườn đào, đồi chè trái tim.",
+        "details": [
+          "?  Tết Âm lịch: 3.460.000đ/khách - Mùng 2 & Mùng 3 Tết",
+          "🌿ĐIỂM NHẤN HÀNH TRÌNH:",
+          "Mộc Châu: Đèo Thung Khe, vườn đào, đồi chè trái tim.",
+          "Sơn La: Nhà tù Sơn La, cây đào Tô Hiệu.",
+          "Điện Biên: Đèo Pha Đin, Mường Phăng, đồi A1, hầm Đờ Cát, tượng đài Chiến thắng.",
+          "Giao lưu văn hóa và thưởng thức ẩm thực đặc sắc của bản Thái.❤"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
+    "highlights": [
+      "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 3N2Đ",
+      "EM LÊN NGAY CHƯƠNG TRÌNH KHÁM PHÁ CUNG ĐƯỜNG TÂY BẮC 🌸",
+      "HÀ NỘI - SƠN LA - ĐIỆN BIÊN 3N2Đ",
+      "🎉Tết Dương lịch: 3.360.000đ/khách - 01/01/2027",
+      "?  Tết Âm lịch: 3.460.000đ/khách - Mùng 2 & Mùng 3 Tết"
+    ],
+    "description": "Gồm 2 lựa chọn hành trình (Sơn La – Điện Biên; Tết Dương Lịch 3 360 000đ Khách – 01 01 2027), di chuyển bằng Xe du lịch trọn gói.",
+    "fullText": "🎊ĐI GIỮA ĐẠI NGÀN – CHẠM VÀO HUYỀN THOẠI ĐIỆN BIÊN\nEM LÊN NGAY CHƯƠNG TRÌNH KHÁM PHÁ CUNG ĐƯỜNG TÂY BẮC 🌸\n📍 HÀ NỘI - SƠN LA - ĐIỆN BIÊN 3N2Đ\n\n💰GIÁ TOUR ƯU ĐÃI:\n🎉Tết Dương lịch: 3.360.000đ/khách - 01/01/2027\n?  Tết Âm lịch: 3.460.000đ/khách - Mùng 2 & Mùng 3 Tết\n\n🌿ĐIỂM NHẤN HÀNH TRÌNH:\nMộc Châu: Đèo Thung Khe, vườn đào, đồi chè trái tim.\nSơn La: Nhà tù Sơn La, cây đào Tô Hiệu.\nĐiện Biên: Đèo Pha Đin, Mường Phăng, đồi A1, hầm Đờ Cát, tượng đài Chiến thắng.\nGiao lưu văn hóa và thưởng thức ẩm thực đặc sắc của bản Thái.❤\n️ Đầu năm lên Tây Bắc, vừa ngắm cảnh đẹp, vừa tìm hiểu những dấu ấn lịch sử đáng tự hào-\n️Liên hệ: 0936 806 488 (zalo) - Lan Thiên Thanh Travel",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
+    "postedDate": "22/12/2026",
+    "postedTime": "15:51",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-22T08:57:17.920Z",
+    "expiresAt": "2027-01-01T16:59:59.999Z",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
+  },
+  {
+    "id": "zalo-b52ad02272",
+    "rawTitle": "🇻🇳 TỔNG HỢP TOUR TRUNG QUỐC CÒN NHẬN LỊCH TẾT DƯƠNG NĂM 2027",
+    "title": "Chùm 2 Tour Vân Nam Tết Dương Lịch – Kiệu Tử Sơn • Đại Lý • Lệ Giang",
+    "location": "Vân Nam",
+    "duration": "3N3Đ / 4N4Đ",
+    "transport": "🚌 Xe du lịch trọn gói",
+    "category": [
+      "china"
+    ],
+    "tag": "2 LỘ TRÌNH",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "4.090.000đ",
+    "hasMultipleOptions": true,
+    "optionCount": 2,
+    "options": [
+      {
+        "id": "opt-1",
+        "name": "5 Côn Minh – Núi Tuyết Kiệu Tử – Chợ Hoa Đấu Nam – Lao Ngư Hà • 4N4Đ",
+        "route": "5️⃣ CÔN MINH - NÚI TUYẾT KIỆU TỬ - CHỢ HOA ĐẤU NAM - LAO NGƯ HÀ - YẾN TIỆC CUNG ĐÌNH 4N4D",
+        "location": "Côn Minh",
+        "category": [
+          "china"
+        ],
+        "duration": "4N4Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "7.199.000đ",
+        "schedule": "☘ 31/12  💰 7.199.000",
+        "details": [
+          "Nâng cấp 01 bữa Lẩu Nấm Tự Nhiên - Đặc sản Côn Minh",
+          "☘ 31/12  💰 7.199.000"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
+      },
+      {
+        "id": "opt-2",
+        "name": "6 Hà Nội – Nam Ninh – Thái Bình Cổ Trấn – Thanh Tú Sơn • 3N2Đ",
+        "route": "6️⃣ HÀ NỘI - NAM NINH- THÁI BÌNH CỔ TRẤN - THANH TÚ SƠN - TƯƠNG TƯ HỒ TRẤN 3N2D",
+        "location": "Nam Ninh",
+        "category": [
+          "china"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "4.090.000đ",
+        "schedule": "☘ 1/1 💰 4.090.000",
+        "details": [
+          "☘ 1/1 💰 4.090.000",
+          "✈️✈️ ✈️✈️ ✈️✈️ ✈️✈️ ✈️✈️ ✈️✈️",
+          "☎☎ Hotline: Ms. Thơ - 0936 806 488"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
+    "highlights": [
+      "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 3N3Đ / 4N4Đ",
+      "✅ Đã bao gồm xe khứ hồi di chuyển từ Hà Nội",
+      "1️⃣ BÌNH BIÊN - KIẾN THỦY - KHAI VIỄN - MÔNG TỰ 3N3Đ",
+      "Tặng bữa ăn Chuẩn cơm quê tại Lào Cai",
+      "☘ 1/1 💰 3.799.000"
+    ],
+    "description": "Gồm 2 lựa chọn hành trình (5 Côn Minh – Núi Tuyết Kiệu Tử – Chợ Hoa Đấu Nam – Lao Ngư Hà; 6 Hà Nội – Nam Ninh – Thái Bình Cổ Trấn – Thanh Tú Sơn), di chuyển bằng Xe du lịch trọn gói. Điểm nhấn: cam kết No Shopping, tặng Yến Tiệc Cung Đình & Hán phục.",
+    "fullText": "🇻🇳 TỔNG HỢP TOUR TRUNG QUỐC CÒN NHẬN LỊCH TẾT DƯƠNG NĂM 2027\n✅ Đã bao gồm xe khứ hồi di chuyển từ Hà Nội\n1️⃣ BÌNH BIÊN - KIẾN THỦY - KHAI VIỄN - MÔNG TỰ 3N3Đ\nTặng bữa ăn Chuẩn cơm quê tại Lào Cai\n☘ 1/1 💰 3.799.000\n2️⃣ BÌNH BIÊN - DI LẶC - KIẾN THỦY - MÔNG TỰ 3N3Đ (CTTK)\n☘ 1/1 💰 3.699.000\n3️⃣ DI LẶC - BÌNH BIÊN - KIẾN THỦY - KHAI VIỄN - MÔNG TỰ 4N4Đ\nTặng bữa ăn Chuẩn cơm quê tại Lào Cai\n☘ 31/12    💰 5.299.000\n4️⃣ ĐẠI LÝ - LỆ GIANG - CÔN MINH - YẾN TIỆC CUNG ĐÌNH 5N5Đ - NO SHOPPING\nTặng show diễn \"Ấn tượng Lệ Giang\" . Nâng cấp 02 bữa lẩu\n☘ 30/12 💰 10.699.000\n5️⃣ CÔN MINH - NÚI TUYẾT KIỆU TỬ - CHỢ HOA ĐẤU NAM - LAO NGƯ HÀ - YẾN TIỆC CUNG ĐÌNH 4N4D NO SHOPPING.\nNâng cấp 01 bữa Lẩu Nấm Tự Nhiên - Đặc sản Côn Minh\n☘ 31/12  💰 7.199.000\n6️⃣ HÀ NỘI - NAM NINH- THÁI BÌNH CỔ TRẤN - THANH TÚ SƠN - TƯƠNG TƯ HỒ TRẤN 3N2D\n☘ 1/1 💰 4.090.000\n✈️✈️ ✈️✈️ ✈️✈️ ✈️✈️ ✈️✈️ ✈️✈️\n☎☎ Hotline: Ms. Thơ - 0936 806 488",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Thơ Thiên Thanh Travel",
+    "postedDate": "22/12/2026",
+    "postedTime": "15:57:17",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-22T08:57:17.920Z",
+    "expiresAt": "2027-01-01T16:59:59.999Z",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+  },
   {
     "id": "zalo-7a0d93f316",
     "rawTitle": "🎆 QUÀ TẶNG ĐỘC QUYỀN TẾT DƯƠNG LỊCH – TẶNG VÉ ĐẠI NHẠC HỘI PHÁO HOA 2027 TRỊ GIÁ 500K/KHÁCH",
