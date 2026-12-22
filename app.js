@@ -293,6 +293,49 @@
     renderNextBatch();
   }
 
+  function cleanScheduleText(raw) {
+    return String(raw || "")
+      .replace(/^(?:khởi\s*hành|kh)\s*:?\s*/i, "")
+      .replace(/\s*(?:👉|=>|==>|💰)\s*giá.*$/i, "")
+      .trim();
+  }
+
+  function buildTourZaloMessage(tour, opt) {
+    if (!tour) return "";
+    const rawSched =
+      opt && opt.schedule && opt.schedule !== "Liên hệ lịch gần nhất"
+        ? cleanScheduleText(opt.schedule)
+        : "";
+    const dep = rawSched || getDepartureLabel(tour);
+    const lines = [`Chào ${brand.name}, mình muốn giữ ưu đãi tour này:`];
+    lines.push(`• Tour: ${tour.title}`);
+    if (opt) {
+      lines.push(`• Lộ trình đã chọn: ${opt.name || opt.route}`);
+      lines.push(`• Phương tiện: ${opt.transport || tour.transport || "Theo chương trình"}`);
+      lines.push(`• Thời gian: ${opt.duration || tour.duration}`);
+      lines.push(`• Khởi hành: ${dep}`);
+      lines.push(`• Điểm đến: ${opt.location || tour.location}`);
+      lines.push(`• Giá ưu đãi: ${opt.price || tour.price}`);
+    } else {
+      lines.push(`• Điểm đến: ${tour.location}`);
+      lines.push(`• Thời gian: ${tour.duration}`);
+      lines.push(`• Phương tiện: ${tour.transport || "Du lịch trọn gói"}`);
+      lines.push(`• Khởi hành: ${dep}`);
+      lines.push(`• Giá ưu đãi: ${tour.price}`);
+    }
+    lines.push("Tư vấn và giữ chỗ giúp mình nhé!");
+    return lines.join("\n");
+  }
+
+  function updateModalZaloDraft() {
+    if (!selectedTour) return;
+    const msg = buildTourZaloMessage(selectedTour, selectedOption);
+    const draftEl = $("modalZaloDraftText");
+    if (draftEl) draftEl.textContent = msg;
+    const smsBtn = $("modalSmsBtn");
+    if (smsBtn) smsBtn.href = buildSmsHref(brand.hotline, msg);
+  }
+
   function applySelectedOption(tour, optIndex) {
     const opts = Array.isArray(tour.options) ? tour.options : [];
     const opt = opts[optIndex];
@@ -323,6 +366,7 @@
     const details = Array.isArray(opt.details) && opt.details.length > 0 ? opt.details : tour.highlights;
     $("modalHighlightsHeading").textContent = `Chi tiết Lựa chọn ${optIndex + 1}`;
     $("modalHighlights").innerHTML = details.map((d) => `<li>${escapeHtml(d)}</li>`).join("");
+    updateModalZaloDraft();
   }
 
   function openTourModal(tour) {
@@ -386,6 +430,7 @@
       $("modalHighlights").innerHTML = (tour.highlights || [])
         .map((h) => `<li>${escapeHtml(h)}</li>`)
         .join("");
+      updateModalZaloDraft();
     }
 
     // Hiển thị nội dung đầy đủ của bài đăng gốc (đã thay SĐT sang 0936 806 488)
@@ -616,16 +661,18 @@
       });
     });
 
+    $("modalCopyDraftBtn").addEventListener("click", () => {
+      if (!selectedTour) return;
+      const msg = buildTourZaloMessage(selectedTour, selectedOption);
+      const ok = copyTextSync(msg);
+      showToast(ok ? "Đã copy nội dung lộ trình & phương tiện!" : "Hãy bôi đen khung nội dung để copy nhé!");
+    });
+
     $("modalZaloBtn").addEventListener("click", () => {
       if (!selectedTour) return;
-      const dep = getDepartureLabel(selectedTour);
-      const optPart = selectedOption
-        ? ` | Gói: ${selectedOption.name} (${selectedOption.price})`
-        : ` | Giá: ${selectedTour.price}`;
-      const quickMsg = `Chào ${brand.name}, mình quan tâm: ${selectedTour.title} (Khởi hành: ${dep}${optPart}). Tư vấn giúp mình nhé!`;
-      copyToClipboard(quickMsg).then((ok) => {
-        if (ok) showToast("Đã copy tên tour! Dán vào Zalo để gửi nhanh nhé.");
-      });
+      const quickMsg = buildTourZaloMessage(selectedTour, selectedOption);
+      copyTextSync(quickMsg);
+      showToast("Đã copy sẵn lộ trình & phương tiện! Vào Zalo bấm Dán để gửi nhé.");
     });
 
     $("modalConsultBtn").addEventListener("click", () => {
