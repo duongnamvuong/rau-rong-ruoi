@@ -3,6 +3,7 @@ const path = require("path");
 const crypto = require("crypto");
 
 const { formatDateVN, formatTimeVN } = require("./report-logger");
+const { rewriteTourPresentation } = require("./tour-rewriter");
 
 function cleanSpaces(str) {
   return String(str || "")
@@ -562,6 +563,18 @@ function isOptionHeaderLine(line) {
   const s = cleanSpaces(line).trim();
   if (s.length < 6 || s.length > 130) return false;
 
+  // Dạng dòng lịch khởi hành kèm thời lượng khác nhau (VD: "26/12 (5 ngày 4 đêm) - 6.990k/ người")
+  if (
+    /^\d{1,2}[\/.-]\d{1,2}\s*\(\d+\s*ngày\s*\d+\s*đêm\)\s*[-–:]\s*#?\d/i.test(s)
+  ) {
+    return true;
+  }
+
+  // Loại ngay các dòng mở đầu bằng ngày tháng đơn thuần (VD: "🧧6/2 (M1 Tết) - 21.900k", "01/01/2027")
+  if (/^(?:[^\w\d\n]{0,4}\s*)?\d{1,2}[\/.-]\d{1,2}\b/u.test(s)) {
+    return false;
+  }
+
   // Bỏ qua các dòng tiêu đề mục chung không phải tên 1 lộ trình riêng
   if (
     /^(?:📅|🗓|💰|✨|🎁|🌸|🌟|📌|🌍|❤️|💙|📩|⚠️|🚫)?\s*(?:lịch khởi hành|tổng hợp lịch|điểm nhấn|điểm đến hấp dẫn|những điểm|dịch vụ bao gồm|giá tour|ưu đãi bao gồm|thông tin liên hệ|nhận đặt dịch vụ|chọn ngay hành trình|thêm một chuyến đi|rinh trọn combo|tặng combo|cùng loạt đặc quyền|ăn uống)/iu.test(
@@ -859,11 +872,12 @@ function parseTourMessage(
       ? "GIỜ CHÓT"
       : "MỚI CẬP NHẬT";
 
-  return {
+  return rewriteTourPresentation({
     id: `zalo-${hash}`,
+    rawTitle: title,
     title,
     location,
-    duration: extractDuration(cleanedText),
+    duration: baseDuration,
     transport: summaryTransport,
     category: mergedCategories,
     tag,
@@ -886,7 +900,7 @@ function parseTourMessage(
     status: "active",
     createdAt: now.toISOString(),
     expiresAt,
-  };
+  });
 }
 
 /**
