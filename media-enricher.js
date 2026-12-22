@@ -151,10 +151,28 @@ async function enrichTourMedia(tour, enableWebSearch = true) {
     if (!gallery.includes(img)) gallery.push(img);
   }
 
+  // Bổ sung ảnh điểm đến thực tế riêng cho từng Lựa chọn lộ trình con (options) từ media-catalog.json
+  let enrichedOptions = tour.options;
+  if (Array.isArray(tour.options) && tour.options.length > 0) {
+    enrichedOptions = tour.options.map((opt, idx) => {
+      const optEntry = getPresetMedia(opt.location || loc, opt.category || tour.category);
+      const optImgs = optEntry.images || [];
+      const optImg = optImgs.length > 0 ? optImgs[idx % optImgs.length] : gallery[0] || "";
+      if (optImg && !gallery.includes(optImg) && gallery.length < 8) {
+        gallery.push(optImg);
+      }
+      return {
+        ...opt,
+        image: optImg,
+      };
+    });
+  }
+
   return {
     ...tour,
     image: gallery[0] || rotated[0] || "",
-    gallery: gallery.slice(0, 5),
+    gallery: gallery.slice(0, 8),
+    options: enrichedOptions,
     videoUrl: tour.videoUrl || entry.videoUrl || FALLBACK_VIDEOS[cat],
   };
 }

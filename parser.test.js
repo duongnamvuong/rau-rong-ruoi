@@ -104,6 +104,30 @@ assert.strictEqual(cnTour.price, "6.290.000đ", "Giá #6290K phải chuẩn hóa
 assert(cnTour.expiresAt.startsWith("2027-02-15"), "Lịch 15/02 khi đang ở tháng 12/2026 phải hiểu là 15/02/2027");
 assert(euTour.category.includes("europe"), "Pháp Thụy Sĩ Ý phải thuộc Tour Châu Âu");
 
+// 7. Test tự động bóc tách nhiều lựa chọn tour (lộ trình & phương tiện khác nhau trong 1 bài đăng)
+const multiPost = `
+🔥 CHÍNH THỨC MỞ BÁN TOUR TẾT NGUYÊN ĐÁN VÂN NAM
+🚌 TOUR ĐƯỜNG BỘ | ĐÓN TẠI HÀ NỘI
+📍 NÚI TUYẾT KIỆU TỬ SƠN – CÔN MINH | 4N4Đ
+🗓 Khởi hành: Mùng 2, 3, 4 Tết
+💰 Giá trọn gói chỉ #6990K/khách
+🚌 Di chuyển bằng ô tô
+📍 NÚI TUYẾT KIỆU TỬ SƠN – CÔN MINH | 4N4Đ
+🗓 Khởi hành: Mùng 2, 3, 4 Tết
+💰 Giá trọn gói chỉ #7690K/khách
+🚄 Kết hợp ô tô & 02 chặng tàu cao tốc
+📍 ĐẠI LÝ – LỆ GIANG – CÔN MINH | 5N5Đ
+🗓 Khởi hành: Mùng 2, 3 Tết
+💰 Giá trọn gói chỉ #11590K/khách
+`;
+const parsedMulti = parseTourMessage({ text: multiPost, groupName: "VÂN NAM TOUR" }, cfg, now);
+assert.strictEqual(parsedMulti.hasMultipleOptions, true, "Phải nhận diện bài có nhiều lựa chọn tour");
+assert.strictEqual(parsedMulti.options.length, 3, "Phải tách đúng 3 lựa chọn lộ trình/phương tiện");
+assert(parsedMulti.options[0].transport.includes("Ô tô"), "Lựa chọn 1 phải là Ô tô");
+assert(parsedMulti.options[1].transport.includes("Tàu cao tốc"), "Lựa chọn 2 phải nhận diện Tàu cao tốc");
+assert.notStrictEqual(parsedMulti.options[0].name, parsedMulti.options[1].name, "Hai lộ trình trùng tên khác phương tiện phải được gắn nhãn phân biệt");
+assert.strictEqual(parsedMulti.price, "6.990.000đ", "Giá đại diện ngoài thẻ phải là mức giá thấp nhất");
+
 enrichTourMedia(euTour, false).then((enriched) => {
   assert(Array.isArray(enriched.gallery) && enriched.gallery.length >= 2, "Phải tự động có bộ sưu tập ảnh");
   assert(enriched.videoUrl && enriched.videoUrl.includes("youtube.com/embed"), "Phải tự động có video review");

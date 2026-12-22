@@ -19,6 +19,15 @@
   let tours = getActiveTours();
   let activeCategory = "all";
   let selectedTour = null;
+  let selectedOption = null;
+
+  function escapeHtml(s) {
+    return String(s || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
 
   const $ = (id) => document.getElementById(id);
 
@@ -157,48 +166,161 @@
       return;
     }
     $("tourList").innerHTML = filtered
-      .map(
-        (tour) => `
+      .map((tour) => {
+        const opts = Array.isArray(tour.options) ? tour.options : [];
+        const isMulti = opts.length >= 2;
+        const transportHtml = tour.transport
+          ? `<span class="card-transport-badge">${escapeHtml(tour.transport)}</span>`
+          : "";
+        const optionsPreviewHtml = isMulti
+          ? `<div class="card-options-preview">
+               <span class="card-options-label">🔀 Có ${opts.length} lựa chọn lộ trình / phương tiện:</span>
+               <div class="card-options-chips">
+                 ${opts
+                   .slice(0, 2)
+                   .map(
+                     (o, idx) =>
+                       `<span class="mini-opt-chip">${idx + 1}. ${escapeHtml(o.name.slice(0, 36))}${
+                         o.name.length > 36 ? "…" : ""
+                       }</span>`
+                   )
+                   .join("")}
+                 ${opts.length > 2 ? `<span class="mini-opt-chip">+${opts.length - 2} gói khác</span>` : ""}
+               </div>
+             </div>`
+          : "";
+
+        return `
       <article class="tour-card" data-tour-id="${tour.id}">
         <div class="tour-media">
-          <img src="${tour.image}" alt="${tour.title}" loading="lazy" />
-          <span class="tour-tag">${tour.tag}</span>
+          <img src="${tour.image}" alt="${escapeHtml(tour.title)}" loading="lazy" />
+          <span class="tour-tag">${escapeHtml(tour.tag)}</span>
           <span class="tour-rating">★ ${tour.rating}</span>
         </div>
         <div class="tour-body">
           <div class="tour-meta">
-            <span>📍 ${tour.location}</span>
+            <span>📍 ${escapeHtml(tour.location)}</span>
             <span>•</span>
-            <span>🕒 ${tour.duration}</span>
+            <span>🕒 ${escapeHtml(tour.duration)}</span>
+            ${transportHtml}
           </div>
-          <h4 class="tour-title">${tour.title}</h4>
+          <h4 class="tour-title">${escapeHtml(tour.title)}</h4>
+          ${optionsPreviewHtml}
           <div class="tour-footer">
             <div>
-              <span class="old-price">${tour.oldPrice}</span>
-              <strong class="new-price">${tour.price}</strong>
+              ${isMulti ? `<span class="price-from-label">Giá chỉ từ</span>` : ""}
+              ${tour.oldPrice ? `<span class="old-price">${escapeHtml(tour.oldPrice)}</span>` : ""}
+              <strong class="new-price">${escapeHtml(tour.price)}</strong>
             </div>
-            <button class="tour-cta" type="button">Xem chi tiết</button>
+            <button class="tour-cta" type="button">${
+              isMulti ? `Chọn lộ trình (${opts.length})` : "Xem chi tiết"
+            }</button>
           </div>
         </div>
-      </article>`
-      )
+      </article>`;
+      })
       .join("");
+  }
+
+  function applySelectedOption(tour, optIndex) {
+    const opts = Array.isArray(tour.options) ? tour.options : [];
+    const opt = opts[optIndex];
+    if (!opt) return;
+    selectedOption = opt;
+
+    // Đánh dấu thẻ đang chọn
+    const cards = $("modalOptionsList").querySelectorAll(".option-card");
+    cards.forEach((c, idx) => c.classList.toggle("active", idx === optIndex));
+
+    // Cập nhật thông tin theo đúng gói khách vừa bấm
+    $("modalLocation").textContent = `📍 ${opt.location || tour.location}`;
+    $("modalDuration").textContent = `🕒 ${opt.duration || tour.duration}`;
+    $("modalTransport").textContent = opt.transport || tour.transport || "🚌 Trọn gói";
+    $("modalPricePrefix").textContent = `Giá gói ${optIndex + 1}/${opts.length}`;
+    $("modalPrice").textContent = opt.price || tour.price;
+
+    if (opt.image) {
+      $("modalImg").src = opt.image;
+    }
+
+    $("modalOptionSummary").innerHTML = `
+      <div><strong>🗺️ Lộ trình:</strong> ${escapeHtml(opt.route || opt.name)}</div>
+      <div><strong>🚘 Phương tiện:</strong> ${escapeHtml(opt.transport || tour.transport || "Theo chương trình")}</div>
+      <div><strong>📅 Khởi hành:</strong> ${escapeHtml(opt.schedule || "Liên hệ lịch gần nhất")}</div>
+    `;
+
+    const details = Array.isArray(opt.details) && opt.details.length > 0 ? opt.details : tour.highlights;
+    $("modalHighlightsHeading").textContent = `Chi tiết Lựa chọn ${optIndex + 1}`;
+    $("modalHighlights").innerHTML = details.map((d) => `<li>${escapeHtml(d)}</li>`).join("");
   }
 
   function openTourModal(tour) {
     selectedTour = tour;
+    selectedOption = null;
+
     $("modalImg").src = tour.image;
     $("modalImg").alt = tour.title;
     $("modalTag").textContent = tour.tag;
     $("modalLocation").textContent = `📍 ${tour.location}`;
     $("modalDuration").textContent = `🕒 ${tour.duration}`;
     $("modalRating").textContent = `★ ${tour.rating}`;
+    $("modalTransport").textContent = tour.transport || "🚌 Du lịch trọn gói";
     $("modalTitle").textContent = tour.title;
     $("modalDesc").textContent = tour.description;
-    $("modalOldPrice").textContent = tour.oldPrice;
+    $("modalOldPrice").textContent = tour.oldPrice || "";
+    $("modalPricePrefix").textContent = "Giá ưu đãi";
     $("modalPrice").textContent = tour.price;
-    $("modalHighlights").innerHTML = tour.highlights.map((h) => `<li>${h}</li>`).join("");
     $("modalZaloBtn").href = brand.zaloUrl;
+
+    const opts = Array.isArray(tour.options) ? tour.options : [];
+    if (opts.length >= 2) {
+      $("modalOptionsWrap").style.display = "block";
+      $("modalOptionsHeading").textContent = `Chọn lộ trình & phương tiện (${opts.length})`;
+      $("modalOptionsList").innerHTML = opts
+        .map(
+          (opt, idx) => `
+          <button class="option-card ${idx === 0 ? "active" : ""}" type="button" data-opt-idx="${idx}">
+            <div class="opt-top">
+              <span class="opt-check">✓</span>
+              <span class="opt-name">${idx + 1}. ${escapeHtml(opt.name)}</span>
+              <span class="opt-price">${escapeHtml(opt.price)}</span>
+            </div>
+            <div class="opt-badges">
+              <span class="opt-meta-tag">${escapeHtml(opt.transport)}</span>
+              ${
+                opt.duration && opt.duration !== "Lịch trình linh hoạt"
+                  ? `<span class="opt-meta-tag">🕒 ${escapeHtml(opt.duration)}</span>`
+                  : ""
+              }
+              <span class="opt-meta-tag">📍 ${escapeHtml(opt.location)}</span>
+            </div>
+          </button>`
+        )
+        .join("");
+
+      $("modalOptionsList").onclick = (ev) => {
+        const btn = ev.target.closest("[data-opt-idx]");
+        if (!btn) return;
+        applySelectedOption(tour, Number(btn.dataset.optIdx));
+      };
+
+      applySelectedOption(tour, 0);
+    } else {
+      $("modalOptionsWrap").style.display = "none";
+      $("modalHighlightsHeading").textContent = "Điểm nổi bật & Bao gồm";
+      $("modalHighlights").innerHTML = (tour.highlights || [])
+        .map((h) => `<li>${escapeHtml(h)}</li>`)
+        .join("");
+    }
+
+    // Hiển thị nội dung đầy đủ của bài đăng gốc (đã thay SĐT sang 0936 806 488)
+    if (tour.fullText && tour.fullText.length > 180) {
+      $("modalFullTextWrap").style.display = "block";
+      $("modalFullTextWrap").open = false;
+      $("modalFullText").textContent = tour.fullText;
+    } else {
+      $("modalFullTextWrap").style.display = "none";
+    }
 
     // Hiển thị thư viện ảnh bổ sung
     const gallery = Array.isArray(tour.gallery) && tour.gallery.length > 1 ? tour.gallery : [];
@@ -269,7 +391,13 @@
 
     $("modalConsultBtn").addEventListener("click", () => {
       closeModal("tourModal");
-      openConsultModal(selectedTour ? selectedTour.title : "");
+      if (selectedTour && selectedOption) {
+        openConsultModal(
+          `${selectedTour.title} — [${selectedOption.name} | ${selectedOption.transport} | ${selectedOption.price}]`
+        );
+      } else {
+        openConsultModal(selectedTour ? selectedTour.title : "");
+      }
     });
 
     $("stickyConsult").addEventListener("click", () => openConsultModal(""));

@@ -4,9 +4,6 @@ const crypto = require("crypto");
 
 const { formatDateVN, formatTimeVN } = require("./report-logger");
 
-const DEFAULT_IMAGE =
-  "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80";
-
 function cleanSpaces(str) {
   return String(str || "")
     .normalize("NFKC")
@@ -14,16 +11,17 @@ function cleanSpaces(str) {
 }
 
 /**
- * Thay thế toàn bộ SĐT Việt Nam và link Zalo trong nội dung sang số/Zalo mới.
+ * Thay thế toàn bộ SĐT Việt Nam và link Zalo (kể cả zalo.me/g/...) sang số/Zalo mới,
+ * đồng thời dọn bỏ phần chữ ký nội bộ CTV/đại lý gốc ở cuối bài.
  */
 function replaceContacts(text, cfg) {
   if (!text) return "";
   let out = cleanSpaces(text);
 
-  // 1. Tạm giữ chỗ các link Zalo (zalo.me/..., chat.zalo.me/...) để không bị regex SĐT chèn dấu cách
+  // 1. Tạm giữ chỗ các link Zalo (zalo.me/g/..., zalo.me/..., chat.zalo.me/...)
   const ZALO_TOKEN = "__AUTO_TRAVEL_ZALO_URL__";
   out = out.replace(
-    /(?:https?:\/\/)?(?:chat\.)?zalo\.me\/[a-zA-Z0-9._-]+/gi,
+    /(?:https?:\/\/)?(?:chat\.)?zalo\.me\/(?:g\/)?[a-zA-Z0-9._/-]+/gi,
     ZALO_TOKEN
   );
 
@@ -40,12 +38,47 @@ function replaceContacts(text, cfg) {
 }
 
 /**
+ * Cắt bỏ phần chân trang quảng cáo nội bộ CTV / tên công ty đối tác ở cuối bài đăng
+ * để khách xem trên Bio Rose Rong Ruổi chỉ thấy nội dung hành trình sạch đẹp.
+ */
+function stripAgencyFooter(text) {
+  const lines = cleanSpaces(text).split(/\r?\n/);
+  const cleaned = [];
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    const lower = line.toLowerCase();
+
+    // Bỏ qua các dòng link nhóm CTV spam, bảng giá CTV, trụ sở đại lý gốc
+    if (
+      /nhóm spam|commit ctv|bảng giá sản phẩm commit|công ty tnhh|vì cuộc sống là trải nghiệm|^hanoi\s*skytours?$|^✈️\s*hanoi\s*sky\s*tours?|^chuyên tour trọn gói|^(?:📌\s*)?thông tin liên hệ\s*:?$/i.test(
+        lower
+      )
+    ) {
+      continue;
+    }
+    if (/^(?:☎️|☎|📞|📩)?\s*(?:liên hệ|hotline|mr\.?\s|ms\.?\s).*0936\s*806\s*488/iu.test(line)) {
+      continue;
+    }
+    if (/^(?:📍\s*)?(?:vp\s*hn|vp\s*hcm|trụ sở hà nội|văn phòng tp\.?hcm)\s*:/i.test(lower)) {
+      continue;
+    }
+    // Bỏ dòng phân cách thuần icon cỏ/hoa ở chân chữ ký
+    if (/^[🌱🍀🌸\-=_*~🌿\s]{8,}$/u.test(line)) {
+      continue;
+    }
+    cleaned.push(rawLine);
+  }
+
+  return cleaned.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+
+/**
  * Kiểm tra xem tin nhắn có phải thông báo đóng tour / hết chỗ hay không.
  */
 function isClosedMessage(text, cfg) {
   if (!text) return false;
   const lower = cleanSpaces(text).toLowerCase();
-  // Tin nhắn đóng tour thường ngắn (< 260 ký tự); bài dài thường là bài giới thiệu tour mới kèm câu "nhanh tay kẻo hết chỗ"
   if (lower.length > 260) return false;
   return (cfg.closedKeywords || []).some((kw) => lower.includes(kw.toLowerCase()));
 }
@@ -74,16 +107,15 @@ function isTourPost(text, cfg) {
 }
 
 /**
- * Trích xuất ngày khởi hành / ngày hết hạn (VD: 25/12, 28/12/2026, 01/01, 15/02/2027).
- * Tự động suy luận năm tiếp theo cho các tour đầu năm mới (Tết Dương / Tết Âm) khi đang ở cuối năm,
- * và chọn ngày khởi hành MUỘN NHẤT trong bài đăng nhiều lịch khởi hành.
+ * Trích xuất ngày khởi hành / ngày hết hạn (chọn ngày khởi hành xa nhất trong bài chùm tour).
  */
 function extractExpiryDate(text, defaultExpireDays = 7, now = new Date()) {
   const norm = cleanSpaces(text);
-  // Loại bỏ các cụm dễ nhầm với ngày như "24/7", "24/24", "3/4 sao", "4/5*"
   const sanitized = norm
     .replace(/\b24\/(?:7|24)\b/g, " ")
-    .replace(/\b[34]\/[45]\s*(?:\*|★|sao)\b/gi, " ");
+    .replace(/\b[34]\/[45]\s*(?:\*|★|sao)\b/gi, " ")
+    // Không nhầm ký hiệu "1/", "2/", "3/" đầu dòng là ngày tháng
+    .replace(/(?:^|\n)\s*\d{1,2}\/\s+/g, "\n");
 
   const allDatesRegex = /\b(\d{1,2})[\/.\-](\d{1,2})(?:[\/.\-](\d{2,4}))?\b/g;
   const candidates = [];
@@ -101,7 +133,6 @@ function extractExpiryDate(text, defaultExpireDays = 7, now = new Date()) {
       if (year < 100) year += 2000;
     } else {
       year = nowYear;
-      // Nếu hiện tại đang cuối năm (tháng 10-12) mà lịch tour ghi tháng 1-6 không kèm năm -> năm sau
       if (nowMonth >= 10 && month <= 6) {
         year = nowYear + 1;
       }
@@ -110,7 +141,6 @@ function extractExpiryDate(text, defaultExpireDays = 7, now = new Date()) {
     if (year < nowYear - 1 || year > nowYear + 2) continue;
 
     const dt = new Date(year, month - 1, day, 23, 59, 59, 999);
-    // Kiểm tra ngày hợp lệ thực sự (tránh 31/02 bị tràn sang tháng 3)
     if (dt.getMonth() !== month - 1 || dt.getDate() !== day) continue;
 
     const diffDays = (dt.getTime() - now.getTime()) / (24 * 3600 * 1000);
@@ -119,8 +149,13 @@ function extractExpiryDate(text, defaultExpireDays = 7, now = new Date()) {
     }
   }
 
+  // Hỗ trợ nhận diện "Tết Nguyên Đán / Tết Âm lịch / Mùng 1,2,3,4 Tết" khi bài không ghi ngày dương (Tết Âm 2027 ~ giữa tháng 2/2027)
+  if (candidates.length === 0 && /tết nguyên đán|tết âm|mùng\s*[1-6]\s*tết/i.test(norm)) {
+    const tetYear = nowMonth >= 6 ? nowYear + 1 : nowYear;
+    return new Date(tetYear, 1, 15, 23, 59, 59, 999).toISOString();
+  }
+
   if (candidates.length > 0) {
-    // Lấy ngày khởi hành xa nhất trong bài (vì 1 bài thường đăng chuỗi nhiều ngày khởi hành)
     candidates.sort((a, b) => b.getTime() - a.getTime());
     return candidates[0].toISOString();
   }
@@ -129,73 +164,167 @@ function extractExpiryDate(text, defaultExpireDays = 7, now = new Date()) {
   return fallback.toISOString();
 }
 
+function parsePriceToVndNumber(formatted) {
+  const m = String(formatted || "").match(/(\d{1,3}(?:\.\d{3}){2})/);
+  if (m) return Number(m[1].replace(/\./g, ""));
+  return Infinity;
+}
+
 function formatNormalizedPrice(raw) {
-  const s = raw.replace(/^#/, "").trim();
-  // Chuyển dạng "6290K" hoặc "3.590k" thành "6.290.000đ"
-  const kMatch = s.match(/^(\d{1,2})[.,]?(\d{3})\s*k$/i);
-  if (kMatch) {
-    return `${Number(kMatch[1])}.${kMatch[2]}.000đ`;
+  const s = raw.replace(/^#+/, "").trim();
+  const kBigMatch = s.match(/^(\d{1,3})[.,](\d{3})\s*k$/i);
+  if (kBigMatch) {
+    return `${Number(kBigMatch[1])}.${kBigMatch[2]}.000đ`;
   }
-  const trMatch = s.match(/^(\d{1,2})[.,](\d{1,2})\s*(?:tr|triệu)$/i);
+  const kMatch = s.match(/^(\d{4,5})\s*k$/i);
+  if (kMatch) {
+    const val = Number(kMatch[1]);
+    return `${Math.floor(val / 1000)}.${String(val % 1000).padStart(3, "0")}.000đ`;
+  }
+  const kSmallMatch = s.match(/^(\d{3})\s*k$/i);
+  if (kSmallMatch) {
+    return `${kSmallMatch[1]}.000đ`;
+  }
+  const trMatch = s.match(/^(\d{1,3})[.,](\d{1,2})\s*(?:tr|triệu)$/i);
   if (trMatch) {
     const decimals = trMatch[2].padEnd(3, "0").slice(0, 3);
     return `${trMatch[1]}.${decimals}.000đ`;
   }
-  const tr2Match = s.match(/^(\d{1,2})\s*(?:tr|triệu)\s*(\d{1,3})$/i);
+  const tr2Match = s.match(/^(\d{1,3})\s*(?:tr|triệu)\s*(\d{1,3})$/i);
   if (tr2Match) {
     const decimals = tr2Match[2].padEnd(3, "0").slice(0, 3);
     return `${tr2Match[1]}.${decimals}.000đ`;
   }
-  if (/^\d{1,3}(?:[.,]\d{3}){2}$/.test(s)) {
-    return s.replace(/,/g, ".") + "đ";
+  if (/^\d{1,3}(?:[.,]\d{3}){2}(?:\s*(?:đ|vnđ|vnd))?$/i.test(s)) {
+    const digits = s.replace(/[^\d.,]/g, "").replace(/,/g, ".");
+    return `${digits}đ`;
   }
   return s;
 }
 
-function extractPrice(text) {
-  const norm = cleanSpaces(text)
-    // Tránh lấy nhầm số tiền của "quà tặng trị giá...", "tặng gói...", "đặt cọc..."
-    .replace(/(?:quà tặng|tặng ngay|tặng kèm|trị giá|đặt cọc|cọc chỉ)[^.\n]{0,40}?#?\d[\d.,\s]*(?:đ|vnđ|vnd|tr|triệu|k)\b/gi, " ");
+function stripGiftPrices(text) {
+  return cleanSpaces(text)
+    .replace(
+      /(?:quà tặng|tặng ngay|tặng kèm|trị giá|đặt cọc|cọc chỉ|phụ thu|trích đóng góp|đóng góp|chi phí dự kiến)[^.\n]{0,45}?#?\d[\d.,\s]*(?:đ|vnđ|vnd|tr|triệu|k)\b/gi,
+      " "
+    )
+    .replace(/\b30\.000\s*đ\b/gi, " ");
+}
 
-  const patterns = [
-    /#?\b\d{1,3}(?:[.,]\d{3}){2}\s*(?:đ|vnđ|vnd)?\b/i,
-    /#?\b\d{1,2}[.,]?\d{3}\s*k\b/i,
-    /#?\b(\d{1,2})[.,]?xxx\s*k\b/i,
-    /\b\d{1,2}\s*(?:tr|triệu)\s*\d{1,3}\b/i,
-    /\b\d{1,2}[.,]\d{1,2}\s*(?:tr|triệu)\b/i,
-    /\b\d{3}\s*k\b/i,
-  ];
-  for (const re of patterns) {
-    const m = norm.match(re);
-    if (m) {
-      if (/xxx/i.test(m[0])) {
-        const d = m[0].replace(/^#/, "").match(/^\d{1,2}/)[0];
-        return `Từ ${d}.xxx.000đ`;
-      }
-      return formatNormalizedPrice(m[0]);
+/**
+ * Lấy tất cả các mức giá hợp lệ trong một khối văn bản, trả về mức giá tốt nhất (thấp nhất >= 500.000đ).
+ */
+function extractAllPrices(text) {
+  const norm = stripGiftPrices(text);
+  const tokenRe =
+    /(?:#+\d{1,3}[.,]?\d{3}\s*k\b|\b\d{1,3}(?:[.,]\d{3}){2}\s*(?:đ|vnđ|vnd)?\b|\b\d{1,3}[.,]\d{3}\s*k\b|\b\d{4,5}\s*k\b|\b\d{1,3}[.,]\d{1,2}\s*(?:tr|triệu)\b|\b\d{1,3}\s*(?:tr|triệu)\s*\d{1,3}\b)/gi;
+
+  const found = [];
+  for (const m of norm.matchAll(tokenRe)) {
+    const formatted = formatNormalizedPrice(m[0]);
+    const num = parsePriceToVndNumber(formatted);
+    if (num >= 450000 && num <= 300000000) {
+      found.push({ formatted, num });
     }
+  }
+  return found;
+}
+
+function extractPrice(text) {
+  const all = extractAllPrices(text);
+  if (all.length > 0) {
+    all.sort((a, b) => a.num - b.num);
+    return all[0].formatted;
+  }
+  const norm = stripGiftPrices(text);
+  const xxx = norm.match(/#?\b(\d{1,2})[.,]?xxx\s*k\b/i);
+  if (xxx) {
+    return `Từ ${xxx[1]}.xxx.000đ`;
+  }
+  const room = norm.match(/#?(\d{1,2})xx\s*\/?\s*phòng/i);
+  if (room) {
+    return `Từ ${room[1]}.xxx.000đ`;
   }
   return "Liên hệ giá tốt";
 }
 
 function extractDuration(text) {
   const norm = cleanSpaces(text);
-  const m = norm.match(/(?:^|\s|[(\[–\-])(\d+\s?n\s?\d+\s?đ|\d+\s?ngày\s?\d+\s?đêm|\d+\s?ngày)(?=\s|$|[.,)\]\-–])/i);
-  return m
-    ? m[1].toUpperCase().replace(/\s+/g, " ").replace(/(\d)\s*N\s*(\d)\s*Đ/, "$1N$2Đ")
-    : "Lịch trình linh hoạt";
+  const m = norm.match(
+    /(?:^|\s|[(\[|–\-])(\d+\s?n\s?\d+\s?[đd]|\d+\s?ngày\s?\d+\s?đêm|\d+\s?ngày)(?=\s|$|[.,)\]|–\-])/i
+  );
+  if (!m) return "Lịch trình linh hoạt";
+  return m[1]
+    .toUpperCase()
+    .replace(/\s+/g, " ")
+    .replace(/(\d)\s*N\s*(\d)\s*[ĐD]/, "$1N$2Đ");
 }
 
-function detectCategoryAndLocation(text, groupName = "") {
+/**
+ * Nhận diện phương tiện di chuyển chính xác cho từng lựa chọn tour (Máy bay / Hãng bay / Tàu cao tốc / Ô tô / Nghỉ dưỡng).
+ */
+function extractTransport(blockText, fallbackText = "") {
+  const detectIn = (raw) => {
+    const s = cleanSpaces(raw);
+    const lower = s.toLowerCase();
+
+    // Hãng hàng không cụ thể
+    if (/vietnam\s*airlines/i.test(lower)) return "✈️ Vietnam Airlines";
+    if (/vietjet/i.test(lower)) return "✈️ Vietjet Air";
+    if (/china\s*airlines/i.test(lower)) return "✈️ China Airlines";
+    if (/starlux/i.test(lower)) return "✈️ Starlux Airlines";
+    if (/turkish\s*airlines/i.test(lower)) return "✈️ Turkish Airlines";
+    if (/shandong\s*airlines/i.test(lower)) return "✈️ Shandong Airlines";
+    if (/lucky\s*air/i.test(lower)) return "✈️ Lucky Airlines";
+    if (/sun\s*ph[uú]\s*qu[oố]c\s*airways/i.test(lower)) return "✈️ Sun PhuQuoc Airways";
+    if (/✈️\s*7c\b/i.test(s)) return "✈️ Hãng bay 7C";
+    if (/✈️\s*we\b/i.test(s)) return "✈️ Hãng bay WE";
+
+    const hasRail = /tàu cao tốc|tàu charter|cao tốc hai chiều|02 chặng tàu cao tốc/i.test(lower);
+    const hasFlight =
+      /đường bay|vé khứ hồi|hãng bay|bay thẳng|hàng không|airlines|airways|\([a-z]{3}\/\/[a-z]{3}\)|✈️\s*(?:tour|bay|khởi hành|vé|\d)/i.test(
+        s
+      );
+    const hasSleeperBus = /bus giường nằm|xe giường nằm|cabin/i.test(lower);
+    const hasRoad =
+      hasSleeperBus ||
+      /di chuyển bằng ô tô|phương tiện:\s*ô tô|tour đường bộ|khởi hành đường bộ|khởi hành từ cửa khẩu|xe đưa đón 2 chiều/i.test(
+        lower
+      );
+    const hasCruise = /du thuyền/i.test(lower);
+
+    if (hasFlight && hasRail) return "✈️ Máy bay + 🚄 Tàu cao tốc";
+    if (hasRoad && hasRail) return "🚌 Ô tô + 🚄 Tàu cao tốc";
+    if (hasFlight) return "✈️ Máy bay";
+    if (hasRail) return "🚄 Tàu cao tốc";
+    if (hasCruise) return "🚢 Du thuyền";
+    if (hasSleeperBus) return "🚌 Xe giường nằm";
+    if (hasRoad) return "🚌 Ô tô đường bộ";
+    if (/khách sạn\s*\d|resort|hạng phòng|phòng\/đêm|buffet sáng/i.test(lower) && !/tour/i.test(lower)) {
+      return "🏨 Combo Nghỉ dưỡng";
+    }
+    return "";
+  };
+
+  return detectIn(blockText) || detectIn(fallbackText) || "🚌 Xe du lịch trọn gói";
+}
+
+function detectCategoryAndLocation(
+  text,
+  groupName = "",
+  fallbackLocation = "Hạ Long",
+  fallbackCategory = ["domestic"]
+) {
   const textLower = cleanSpaces(text).toLowerCase();
   const groupLower = cleanSpaces(groupName).toLowerCase();
 
   const locMap = [
-    // === Tour Trung Quốc (chi tiết từng điểm đến thực tế) ===
+    // === Tour Trung Quốc ===
     ["lệ giang", "Lệ Giang", "china"],
     ["ngọc long", "Lệ Giang", "china"],
     ["shangrila", "Lệ Giang", "china"],
     ["kiệu tử", "Kiệu Tử Sơn", "china"],
+    ["đại hải thảo sơn", "Kiệu Tử Sơn", "china"],
     ["đại lý", "Đại Lý", "china"],
     ["nhĩ hải", "Đại Lý", "china"],
     ["côn minh", "Côn Minh", "china"],
@@ -271,7 +400,7 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["nước nga", "Châu Âu", "europe"],
     ["moscow", "Châu Âu", "europe"],
 
-    // === Tour Trong Nước (chi tiết từng danh thắng) ===
+    // === Tour Trong Nước ===
     ["phú quốc", "Phú Quốc", "domestic"],
     ["tam đảo", "Tam Đảo", "domestic"],
     ["vĩnh phúc", "Tam Đảo", "domestic"],
@@ -286,6 +415,7 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["hoa lư", "Ninh Bình", "domestic"],
     ["hang múa", "Ninh Bình", "domestic"],
     ["bái đính", "Ninh Bình", "domestic"],
+    ["bái đình", "Ninh Bình", "domestic"],
     ["tam chúc", "Ninh Bình", "domestic"],
     ["đà nẵng", "Đà Nẵng", "domestic"],
     ["hội an", "Đà Nẵng", "domestic"],
@@ -302,10 +432,14 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["đồng văn", "Hà Giang", "domestic"],
     ["mã pí lèng", "Hà Giang", "domestic"],
     ["cao bằng", "Hà Giang", "domestic"],
+    ["bắc kạn", "Hà Giang", "domestic"],
+    ["bắc kan", "Hà Giang", "domestic"],
     ["bản giốc", "Hà Giang", "domestic"],
     ["ba bể", "Hà Giang", "domestic"],
+    ["mù cang chải", "Sapa", "domestic"],
     ["tà xùa", "Tà Xùa", "domestic"],
     ["mộc châu", "Mộc Châu", "domestic"],
+    ["moc chau", "Mộc Châu", "domestic"],
     ["sapa", "Sapa", "domestic"],
     ["sa pa", "Sapa", "domestic"],
     ["fansipan", "Sapa", "domestic"],
@@ -322,6 +456,9 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["miền tây", "Miền Tây", "domestic"],
     ["cần thơ", "Miền Tây", "domestic"],
     ["cà mau", "Miền Tây", "domestic"],
+    ["mỹ tho", "Miền Tây", "domestic"],
+    ["bến tre", "Miền Tây", "domestic"],
+    ["củ chi", "Miền Tây", "domestic"],
 
     // === Quốc tế khác ===
     ["thái lan", "Thái Lan", "international"],
@@ -338,6 +475,8 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["mặt trời mọc", "Nhật Bản", "international"],
     ["tokyo", "Nhật Bản", "international"],
     ["osaka", "Nhật Bản", "international"],
+    ["nagoya", "Nhật Bản", "international"],
+    ["shirakawago", "Nhật Bản", "international"],
     ["phú sĩ", "Nhật Bản", "international"],
     ["phú sỹ", "Nhật Bản", "international"],
     ["kyoto", "Nhật Bản", "international"],
@@ -365,8 +504,6 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["campuchia", "Thái Lan", "international"],
   ];
 
-  // Chọn điểm đến xuất hiện SỚM NHẤT trong bài đăng (ưu tiên dòng tiêu đề đầu tiên, và từ khóa cụ thể hơn nếu cùng vị trí)
-  // Lưu ý: từ khóa chung "trung quốc" chỉ dùng khi không có địa danh cụ thể nào của Trung Quốc trong bài
   let bestHit = null;
   for (const entry of locMap) {
     const [kw, label, cat] = entry;
@@ -393,7 +530,7 @@ function detectCategoryAndLocation(text, groupName = "") {
     }
   }
 
-  return { location: "Hạ Long", category: ["domestic"] };
+  return { location: fallbackLocation, category: fallbackCategory };
 }
 
 function pickCleanTitle(lines) {
@@ -406,32 +543,308 @@ function pickCleanTitle(lines) {
   return (lines[0] || "Ưu đãi du lịch mới").replace(/#/g, "").trim().slice(0, 95);
 }
 
+function cleanOptionTitle(rawLine) {
+  let s = cleanSpaces(rawLine)
+    .replace(/^(?:[-•*+✓✔▶]|👉|🔥|✈️|📍|🎯|💎|🌟|✨|🌸|🏮|🌼|🏖️|🏔️|❄️|🌊|🎿|🎉|⛅|🌺|🧧|🛑|🍂|🇲🇦|\s)+/u, "")
+    .replace(/^0?[1-9]\s*[.)/]\s*/, "")
+    .replace(/#(\d)/g, "$1")
+    .trim();
+
+  // Nếu dòng dạng "Kiệu Tử Sơn – Côn Minh 4N4Đ: 6290K" thì bỏ phần ": 6290K" ở đuôi để tên gọn đẹp
+  s = s.replace(/\s*[:=]+>\s*.*$/, "").replace(/\s*:\s*#?\d[\d.,]*\s*(?:k|đ|vnđ|tr|triệu)\b.*$/i, "").trim();
+  return s.slice(0, 90);
+}
+
 /**
- * Chuyển đổi tin nhắn Zalo thành object Tour chuẩn cho Web Bio.
+ * Nhận diện xem một dòng có phải tiêu đề mở đầu của một Lựa chọn Tour / Lộ trình con không.
+ */
+function isOptionHeaderLine(line) {
+  const s = cleanSpaces(line).trim();
+  if (s.length < 6 || s.length > 130) return false;
+
+  // Bỏ qua các dòng tiêu đề mục chung không phải tên 1 lộ trình riêng
+  if (
+    /^(?:📅|🗓|💰|✨|🎁|🌸|🌟|📌|🌍|❤️|💙|📩|⚠️|🚫)?\s*(?:lịch khởi hành|tổng hợp lịch|điểm nhấn|điểm đến hấp dẫn|những điểm|dịch vụ bao gồm|giá tour|ưu đãi bao gồm|thông tin liên hệ|nhận đặt dịch vụ|chọn ngay hành trình|thêm một chuyến đi|rinh trọn combo|tặng combo|cùng loạt đặc quyền|ăn uống)/iu.test(
+      s
+    )
+  ) {
+    return false;
+  }
+
+  // 1. Dạng đánh số rõ ràng: "1. HÀ NỘI – ...", "01. KIỆU TỬ...", "1/ Bình Biên...", "🏖️ 1. HÀ NỘI..."
+  if (/^(?:[^\w\d\n]{0,4}\s*)?0?[1-9]\s*[.)/]\s*[^\d\s].{6,}/u.test(s)) {
+    // Không nhầm với dòng ngày tháng như "🧧6/2 (M1 Tết)" hoặc "01/01/2027"
+    if (/^(?:[^\w\d\n]{0,4}\s*)?\d{1,2}\/\d{1,2}/u.test(s)) return false;
+    return true;
+  }
+
+  // 2. Dạng Hãng hàng không riêng biệt (như bài Đài Loan / Hàn Quốc có nhiều hãng bay):
+  if (
+    /^(?:[^\w\n]{0,4}\s*)?(?:CHINA\s+AIRLINES|VIETJET(?:\s+AIR)?|VIETNAM\s+AIRLINES|STARLUX(?:\s+AIRLINES)?|✈️\s*7C\b|✈️\s*WE\b)/iu.test(
+      s
+    )
+  ) {
+    return true;
+  }
+
+  // 3. Dạng tiêu đề tuyến có dấu nối "–" hoặc "-" kèm thời lượng (3N2Đ, 4N4Đ, 5 ngày 5 đêm, 1 ngày)
+  const hasRouteDash = /(?:\s[–\-]\s|[A-ZÀ-Ỹ]\s*-\s*[A-ZÀ-Ỹ])/u.test(s);
+  const hasDur = /\b(?:\d+\s?n\s?\d+\s?[đd]|\d+\s?ngày(?:\s?\d+\s?đêm)?)\b/i.test(s);
+  if (hasRouteDash && hasDur && !/^(?:▪️|•|-|\+)\s*\d{1,2}[\/.-]\d{1,2}/u.test(s)) {
+    return true;
+  }
+
+  // 4. Dạng mở đầu bằng icon định tuyến đặc trưng trong bài chùm tour: "📍 HÀ KHẨU – ...", "🎉 Côn Minh - ...", "🌸 Hà Giang miền đá nở hoa 3n2d", "🇲🇦 MAROC – ..."
+  if (
+    /^(?:📍|🎉|⛅|🌺|🧧|🛑|🇲🇦|🌸\s*🌸)\s*.{8,}/u.test(s) &&
+    (hasRouteDash || hasDur || /maroc|hà giang|tà xùa|mù cang chải|cao bằng|sapa|ninh bình/i.test(s)) &&
+    !/^(?:📍\s*)?(?:vp\s|trụ sở|văn phòng|dốc thẩm mã|dinh thự|phố cổ đồng văn|đèo mã pí lèng|sông nho quế|dịch vụ)/iu.test(
+      s
+    )
+  ) {
+    return true;
+  }
+
+  // 5. Dạng dòng lịch khởi hành kèm thời lượng khác nhau (VD: "26/12 (5 ngày 4 đêm) - 6.990k/ người")
+  if (
+    /^\d{1,2}[\/.-]\d{1,2}\s*\(\d+\s*ngày\s*\d+\s*đêm\)\s*[-–:]\s*#?\d/i.test(s)
+  ) {
+    return true;
+  }
+
+  // Các dòng mở đầu bằng ngày tháng đơn thuần (VD: "🧧6/2 (M1 Tết) - 21.900k") là dòng lịch/giá con, không phải tiêu đề lộ trình
+  if (/^(?:[^\w\d\n]{0,4}\s*)?\d{1,2}[\/.-]\d{1,2}\b/u.test(s)) {
+    return false;
+  }
+
+  return false;
+}
+
+/**
+ * Tự động bóc tách danh sách các Lựa chọn Tour (lộ trình khác nhau / phương tiện khác nhau / hãng bay khác nhau)
+ * bên trong cùng 1 bài đăng Zalo.
+ */
+function extractTourOptions(
+  cleanedBody,
+  groupName = "",
+  parentLocation = "Hạ Long",
+  parentCategory = ["domestic"],
+  parentDuration = "Lịch trình linh hoạt"
+) {
+  const lines = cleanSpaces(cleanedBody)
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+
+  if (lines.length < 3) return [];
+
+  // Tìm tất cả vị trí dòng header của từng lựa chọn con (bỏ qua dòng 0 là tiêu đề chung của cả bài)
+  const headerIndices = [];
+  for (let i = 1; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^[-=_*~]{4,}$/.test(line)) continue;
+    if (isOptionHeaderLine(line)) {
+      headerIndices.push(i);
+    }
+  }
+
+  // Chỉ lấy phần mở bài (trước lựa chọn 1) làm ngữ cảnh phương tiện mặc định để không bị lây phương tiện giữa các lựa chọn con
+  const preambleText =
+    headerIndices.length > 0 ? lines.slice(0, headerIndices[0]).join("\n") : lines[0] || "";
+
+  let rawBlocks = [];
+
+  if (headerIndices.length >= 2) {
+    for (let h = 0; h < headerIndices.length; h++) {
+      const start = headerIndices[h];
+      const end = h + 1 < headerIndices.length ? headerIndices[h + 1] : lines.length;
+      const chunkLines = [];
+      for (let k = start; k < end; k++) {
+        if (/^[-=_*~]{4,}$/.test(lines[k])) break;
+        // Dừng nếu gặp phần mô tả chung cuối bài (VD: "✨ ĐI BẮC KINH – NHẤT ĐỊNH...", "🌸 ĐIỂM HẤP DẪN CỦA HÀNH TRÌNH")
+        if (
+          k > start &&
+          /^(?:✨|🌸|🌟|❤️|💙|🎊|💥)\s*(?:điểm hấp dẫn|điểm nhấn|những điểm nhấn|đi .+ nhất định|thêm một chuyến đi|tết xuất ngoại|giá kích cầu)/iu.test(
+            lines[k]
+          )
+        ) {
+          break;
+        }
+        chunkLines.push(lines[k]);
+      }
+      rawBlocks.push(chunkLines);
+    }
+  } else {
+    // Dự phòng: bài chia thành 2+ khối bằng dấu "=====" hoặc "-----" (như bài Thổ Nhĩ Kỳ ===== Maroc)
+    const sections = cleanSpaces(cleanedBody)
+      .split(/\n\s*[-=]{5,}\s*\n/)
+      .map((s) => s.trim())
+      .filter((s) => s.length >= 35);
+
+    if (sections.length >= 2) {
+      const validSections = sections.filter(
+        (sec) => extractAllPrices(sec).length > 0 && extractDuration(sec) !== "Lịch trình linh hoạt"
+      );
+      if (validSections.length >= 2) {
+        rawBlocks = validSections.map((sec) =>
+          sec
+            .split(/\r?\n/)
+            .map((l) => l.trim())
+            .filter(Boolean)
+        );
+      }
+    }
+  }
+
+  if (rawBlocks.length < 2) return [];
+
+  // Chuyển từng khối thành Option hợp lệ (phải có ít nhất giá hoặc thời lượng hoặc lịch khởi hành để không nhầm với list điểm tham quan)
+  const options = [];
+  for (const bLines of rawBlocks) {
+    if (bLines.length === 0) continue;
+    const blockText = bLines.join("\n");
+    const prices = extractAllPrices(blockText);
+    const dur = extractDuration(blockText);
+    const hasSchedule = /\b(?:kh|khởi hành|mùng\s*\d|\d{1,2}[\/.-]\d{1,2}|hằng ngày|hàng ngày)\b/i.test(
+      blockText
+    );
+
+    if (prices.length === 0 && dur === "Lịch trình linh hoạt" && !hasSchedule) {
+      continue;
+    }
+
+    const price = extractPrice(blockText);
+    const transport = extractTransport(blockText, preambleText);
+    const { location, category } = detectCategoryAndLocation(
+      blockText,
+      "",
+      parentLocation,
+      parentCategory
+    );
+    let name = cleanOptionTitle(bLines[0]);
+    if (/^✈️?\s*7c$/i.test(name)) name = "Bay Hãng 7C (Jeju Air)";
+    if (/^✈️?\s*we$/i.test(name)) name = "Bay Hãng WE";
+
+    // Trích xuất lộ trình tham quan (dòng có dấu nối các điểm)
+    const routeLine =
+      bLines.find((l) => /(?:\s[–\-]\s|[A-ZÀ-Ỹ]\s*-\s*[A-ZÀ-Ỹ])/u.test(l) && l.length >= 12) || name;
+    const route = cleanOptionTitle(routeLine)
+      .replace(/\|\s*\d+\s*N\s*\d+\s*[ĐD].*$/i, "")
+      .trim();
+
+    // Lịch khởi hành tóm tắt
+    const schedLines = bLines
+      .slice(1)
+      .filter((l) =>
+        /(?:kh|khởi hành|ngày|mùng|tháng|\d{1,2}[\/.-]\d{1,2}|slot|hằng ngày|hàng ngày)/i.test(l)
+      )
+      .map((l) => l.replace(/^(?:[-•*+✓✔▶▪️]|📅|🗓️|🗓|🧧|❄️|💥)+\s*/u, "").trim())
+      .slice(0, 4);
+
+    const details = bLines
+      .slice(1)
+      .map((l) => l.replace(/^(?:[-•*+✓✔▶▪️🔹]|👉|🔥|📍|✨)+\s*/u, "").replace(/#(\d)/g, "$1").trim())
+      .filter((l) => l.length >= 4);
+
+    if (details.length === 0) {
+      details.push(`Lộ trình: ${name}`);
+    }
+
+    options.push({
+      id: `opt-${options.length + 1}`,
+      name,
+      route,
+      location,
+      category,
+      duration: dur !== "Lịch trình linh hoạt" ? dur : parentDuration,
+      transport,
+      price,
+      schedule: schedLines.join(" • ") || "Liên hệ lịch gần nhất",
+      details: details.slice(0, 6),
+    });
+  }
+
+  if (options.length < 2) return [];
+
+  // Nếu có 2 lựa chọn trùng tên nhau (VD: cùng tuyến Kiệu Tử Sơn 4N4Đ nhưng 1 gói đi Ô tô #6990K, 1 gói đi Tàu cao tốc #7690K)
+  // thì gắn thêm tên phương tiện / thời lượng vào sau tên lựa chọn để khách dễ phân biệt ngay trên nút bấm!
+  const nameCounts = {};
+  for (const opt of options) {
+    nameCounts[opt.name] = (nameCounts[opt.name] || 0) + 1;
+  }
+  for (const opt of options) {
+    if (nameCounts[opt.name] > 1) {
+      const shortTrans = opt.transport.replace(/^[^\wÀ-ỹ]+/u, "").trim();
+      opt.name = `${opt.name} (${shortTrans})`;
+    }
+  }
+
+  return options;
+}
+
+/**
+ * Chuyển đổi tin nhắn Zalo thành object Tour chuẩn cho Web Bio (hỗ trợ đa lựa chọn lộ trình & phương tiện).
  */
 function parseTourMessage(
   { text, imageUrl, groupName = "", senderName = "", postedTime = "", messageId = "" },
   cfg,
   now = new Date()
 ) {
-  const cleanedText = replaceContacts(text, cfg).trim();
+  const contactsReplaced = replaceContacts(text, cfg).trim();
+  const cleanedText = stripAgencyFooter(contactsReplaced);
   const lines = cleanedText
     .split(/\r?\n/)
     .map((l) => l.trim())
     .filter(Boolean);
 
   const title = pickCleanTitle(lines);
+  const baseDuration = extractDuration(cleanedText);
+  const transport = extractTransport(cleanedText);
+  const { location, category } = detectCategoryAndLocation(cleanedText, groupName);
+  const options = extractTourOptions(cleanedText, groupName, location, category, baseDuration);
+
   const highlights = lines
     .slice(1)
-    .map((l) => l.replace(/^(?:[-•*+✓✔]|👉|🔥|✈️|📍|🎯|💎|🌟|✨)+\s*/u, "").trim())
+    .map((l) => l.replace(/^(?:[-•*+✓✔]|👉|🔥|✈️|📍|🎯|💎|🌟|✨)+\s*/u, "").replace(/#(\d)/g, "$1").trim())
     .filter((l) => l.length >= 10 && l !== title)
-    .slice(0, 4);
+    .slice(0, 5);
 
   if (highlights.length === 0) {
     highlights.push(`Liên hệ Zalo/Hotline giữ chỗ: ${cfg.contactPhoneDisplay}`);
   }
 
-  const { location, category } = detectCategoryAndLocation(cleanedText, groupName);
+  // Nếu bài có nhiều lộ trình thuộc nhiều nhóm danh mục, gộp đủ category để lọc tab nào cũng thấy!
+  const mergedCategories = [...category];
+  for (const opt of options) {
+    for (const c of opt.category || []) {
+      if (!mergedCategories.includes(c)) mergedCategories.push(c);
+    }
+  }
+
+  // Giá hiển thị ngoài thẻ: lấy giá tốt nhất (thấp nhất) trong bài hoặc trong các lựa chọn
+  let bestPrice = extractPrice(cleanedText);
+  if (options.length >= 2) {
+    const optPrices = options
+      .map((o) => ({ formatted: o.price, num: parsePriceToVndNumber(o.price) }))
+      .filter((p) => p.num < Infinity)
+      .sort((a, b) => a.num - b.num);
+    if (optPrices.length > 0) {
+      bestPrice = optPrices[0].formatted;
+    }
+  }
+
+  // Tổng hợp các loại phương tiện có trong bài
+  const uniqueTransports = [];
+  for (const opt of options) {
+    if (opt.transport && !uniqueTransports.includes(opt.transport)) {
+      uniqueTransports.push(opt.transport);
+    }
+  }
+  const summaryTransport =
+    uniqueTransports.length > 1
+      ? `${uniqueTransports[0]} (+${uniqueTransports.length - 1})`
+      : uniqueTransports[0] || transport;
+
   const expiresAt = extractExpiryDate(cleanedText, cfg.defaultExpireDays, now);
   const hash = crypto
     .createHash("md5")
@@ -439,21 +852,31 @@ function parseTourMessage(
     .digest("hex")
     .slice(0, 10);
 
-  const tag = /giờ chót|xả|sale|giảm/i.test(cleanedText) ? "GIỜ CHÓT" : "MỚI CẬP NHẬT";
+  const tag =
+    options.length >= 2
+      ? `${options.length} LỘ TRÌNH`
+      : /giờ chót|xả|sale|giảm/i.test(cleanedText)
+      ? "GIỜ CHÓT"
+      : "MỚI CẬP NHẬT";
 
   return {
     id: `zalo-${hash}`,
     title,
     location,
     duration: extractDuration(cleanedText),
-    category,
+    transport: summaryTransport,
+    category: mergedCategories,
     tag,
     rating: "4.9",
     oldPrice: "",
-    price: extractPrice(cleanedText),
+    price: bestPrice,
+    hasMultipleOptions: options.length >= 2,
+    optionCount: options.length,
+    options,
     image: imageUrl || "",
     highlights,
     description: `${cleanedText.slice(0, 260)}${cleanedText.length > 260 ? "..." : ""}`,
+    fullText: cleanedText,
     sourceGroup: cleanSpaces(groupName) || "Nhóm Du lịch",
     senderName: cleanSpaces(senderName).split(/\r?\n/).pop().trim() || "Đối tác Du lịch",
     postedDate: formatDateVN(now),
@@ -563,9 +986,12 @@ function findDuplicateTourIndex(tours, candidate) {
 module.exports = {
   cleanSpaces,
   replaceContacts,
+  stripAgencyFooter,
   isClosedMessage,
   isTourPost,
   extractExpiryDate,
+  extractTransport,
+  extractTourOptions,
   parseTourMessage,
   pruneExpiredTours,
   removeClosedToursByMessage,

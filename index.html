@@ -142,19 +142,38 @@
           <span>•</span>
           <span id="modalRating"></span>
         </div>
+        <div class="sheet-transport-row">
+          <span class="transport-pill" id="modalTransport"></span>
+        </div>
         <h3 id="modalTitle"></h3>
         <p class="sheet-desc" id="modalDesc"></p>
 
         <div class="sheet-price-box">
           <div>
+            <span class="price-prefix" id="modalPricePrefix">Giá ưu đãi</span>
             <span class="old-price" id="modalOldPrice"></span>
             <strong class="new-price" id="modalPrice"></strong>
           </div>
           <span class="per-person">/ khách</span>
         </div>
 
-        <h4 class="sheet-subhead">Điểm nổi bật & Bao gồm</h4>
+        <!-- Bộ chọn nhiều lộ trình / phương tiện trong cùng 1 bài đăng -->
+        <div class="options-block" id="modalOptionsWrap" style="display: none;">
+          <div class="options-head">
+            <h4 class="sheet-subhead" id="modalOptionsHeading">Chọn lộ trình & phương tiện</h4>
+            <span class="options-hint">Chạm để đổi gói</span>
+          </div>
+          <div class="options-list" id="modalOptionsList"></div>
+          <div class="selected-option-summary" id="modalOptionSummary"></div>
+        </div>
+
+        <h4 class="sheet-subhead" id="modalHighlightsHeading">Điểm nổi bật & Chi tiết</h4>
         <ul class="highlight-list" id="modalHighlights"></ul>
+
+        <details class="fulltext-accordion" id="modalFullTextWrap" style="display: none;">
+          <summary>📄 Xem đầy đủ lịch trình & bảng giá gốc</summary>
+          <div class="fulltext-content" id="modalFullText"></div>
+        </details>
 
         <div class="media-block" id="modalGalleryWrap" style="display: none;">
           <h4 class="sheet-subhead">Hình ảnh điểm đến</h4>
