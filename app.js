@@ -402,75 +402,83 @@
 
   function buildSmsHref(phoneRaw, message) {
     const cleanPhone = String(phoneRaw || "").replace(/\s+/g, "");
-    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent || "");
+    const ua = navigator.userAgent || "";
+    const isIOS =
+      /iPad|iPhone|iPod/.test(ua) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
     const sep = isIOS ? "&" : "?";
     return `sms:${cleanPhone}${sep}body=${encodeURIComponent(message)}`;
   }
 
-  async function sendLeadToSeller(payload, formattedMsg) {
+  function copyTextSync(text) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      return ok;
+    } catch {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      return false;
+    }
+  }
+
+  function sendLeadToSellerBackground(payload, formattedMsg) {
     const notifyCfg = leadNotification || {};
-    const tasks = [];
 
     if (notifyCfg.email) {
-      tasks.push(
-        fetch(`https://formsubmit.co/ajax/${encodeURIComponent(notifyCfg.email)}`, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            _subject: `[Báo Giá Mới] ${payload.name} - ${payload.phone} (${payload.guests})`,
-            _template: "table",
-            _captcha: "false",
-            "Khách hàng": payload.name,
-            "SĐT / Zalo": payload.phone,
-            "Tour / Dịch vụ quan tâm": payload.destination || "Tư vấn tour / combo",
-            "Số lượng khách": payload.guests,
-            "Ngày đi / Ghi chú": payload.note || "Không có",
-            "Thời gian gửi": new Date().toLocaleString("vi-VN"),
-          }),
-        }).then((r) => {
-          if (!r.ok) throw new Error(`HTTP ${r.status}`);
-          return "email";
-        })
-      );
+      fetch(`https://formsubmit.co/ajax/${encodeURIComponent(notifyCfg.email)}`, {
+        method: "POST",
+        keepalive: true,
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          _subject: `[Báo Giá Mới] ${payload.name} - ${payload.phone} (${payload.guests})`,
+          _template: "table",
+          _captcha: "false",
+          "Khách hàng": payload.name,
+          "SĐT / Zalo": payload.phone,
+          "Tour / Dịch vụ quan tâm": payload.destination || "Tư vấn tour / combo",
+          "Số lượng khách": payload.guests,
+          "Ngày đi / Ghi chú": payload.note || "Không có",
+          "Thời gian gửi": new Date().toLocaleString("vi-VN"),
+        }),
+      }).catch(() => {});
     }
 
     if (notifyCfg.webhookUrl) {
-      tasks.push(
-        fetch(notifyCfg.webhookUrl, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ ...payload, message: formattedMsg, brand: brand.name }),
-        }).then((r) => {
-          if (!r.ok) throw new Error(`Webhook HTTP ${r.status}`);
-          return "webhook";
-        })
-      );
+      fetch(notifyCfg.webhookUrl, {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, message: formattedMsg, brand: brand.name }),
+      }).catch(() => {});
     }
 
     if (notifyCfg.telegramBotToken && notifyCfg.telegramChatId) {
-      tasks.push(
-        fetch(`https://api.telegram.org/bot${notifyCfg.telegramBotToken}/sendMessage`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            chat_id: notifyCfg.telegramChatId,
-            text: formattedMsg,
-          }),
-        }).then((r) => {
-          if (!r.ok) throw new Error(`Telegram HTTP ${r.status}`);
-          return "telegram";
-        })
-      );
+      fetch(`https://api.telegram.org/bot${notifyCfg.telegramBotToken}/sendMessage`, {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          chat_id: notifyCfg.telegramChatId,
+          text: formattedMsg,
+        }),
+      }).catch(() => {});
     }
-
-    if (tasks.length === 0) return { delivered: false, channels: [] };
-
-    const settled = await Promise.allSettled(tasks);
-    const channels = settled.filter((s) => s.status === "fulfilled").map((s) => s.value);
-    return { delivered: channels.length > 0, channels };
   }
 
   async function copyToClipboard(text) {
@@ -532,8 +540,21 @@
 
     $("stickyConsult").addEventListener("click", () => openConsultModal(""));
 
-    $("consultForm").addEventListener("submit", async (e) => {
+    let preferredChannel = "sms";
+    [$("consultSubmitSms"), $("consultSubmitZalo")].forEach((btn) => {
+      if (!btn) return;
+      btn.addEventListener("click", () => {
+        preferredChannel = btn.dataset.channel || "sms";
+      });
+    });
+
+    $("consultForm").addEventListener("submit", (e) => {
       e.preventDefault();
+      const channel =
+        (e.submitter && e.submitter.dataset && e.submitter.dataset.channel) ||
+        preferredChannel ||
+        "sms";
+
       const formData = new FormData(e.target);
       const payload = {
         name: String(formData.get("name") || "").trim(),
@@ -543,48 +564,43 @@
         note: String(formData.get("note") || "").trim(),
       };
 
-      const submitBtn = $("consultSubmitBtn");
-      const origLabel = submitBtn.textContent;
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Đang gửi yêu cầu...";
-
       const formattedMsg = buildQuoteMessage(payload);
+      const smsHref = buildSmsHref(brand.hotline, formattedMsg);
       lastQuoteText = formattedMsg;
 
-      const [sendResult, copied] = await Promise.all([
-        sendLeadToSeller(payload, formattedMsg).catch(() => ({ delivered: false, channels: [] })),
-        copyToClipboard(formattedMsg),
-      ]);
-
-      submitBtn.disabled = false;
-      submitBtn.textContent = origLabel;
+      // Copy đồng bộ ngay trong user gesture để điện thoại không chặn và gửi ngầm dự phòng qua Email/Webhook
+      copyTextSync(formattedMsg);
+      sendLeadToSellerBackground(payload, formattedMsg);
 
       const statusEl = $("consultDeliveryStatus");
-      if (sendResult.delivered) {
-        statusEl.className = "consult-status";
-        statusEl.textContent =
-          "✅ Đã gửi yêu cầu báo giá về máy người bán! Bạn cũng có thể bấm Zalo hoặc SMS bên dưới để nhận báo giá ngay lập tức (nội dung đã được copy sẵn).";
-      } else {
-        statusEl.className = "consult-status warn";
-        statusEl.textContent =
-          "📩 Nội dung báo giá đã tạo sẵn! Hãy bấm nút Zalo hoặc SMS bên dưới để gửi thẳng về máy người bán (0936 806 488).";
-      }
+      statusEl.className = "consult-status";
+      statusEl.textContent =
+        channel === "zalo"
+          ? "✅ Đang tự động mở Zalo 0936 806 488 (nội dung đã copy sẵn, chỉ cần Dán và Gửi). Nếu chưa mở, bấm lại nút bên dưới:"
+          : "✅ Đang tự động mở Tin nhắn SMS gửi tới 0936 806 488 với nội dung điền sẵn. Nếu chưa mở, bấm lại nút bên dưới:";
 
       $("consultSummaryBox").textContent = formattedMsg;
       $("consultSendZalo").href = brand.zaloUrl;
-      $("consultSendSms").href = buildSmsHref(brand.hotline, formattedMsg);
+      $("consultSendSms").href = smsHref;
 
       $("consultForm").style.display = "none";
       $("consultSuccess").style.display = "block";
       e.target.reset();
 
-      showToast(
-        sendResult.delivered
-          ? `Đã gửi yêu cầu của ${payload.name} về máy người bán!`
-          : copied
-          ? "Đã copy yêu cầu — bấm Zalo hoặc SMS để gửi ngay!"
-          : "Hãy bấm Zalo hoặc SMS để gửi về máy người bán!"
-      );
+      // Tự động nhảy ngay sang SMS hoặc Zalo trong cùng sự kiện bấm nút (tránh trình duyệt di động chặn popup)
+      if (channel === "zalo") {
+        showToast("Đã copy yêu cầu — đang tự động mở Zalo...");
+        const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "");
+        if (isMobile) {
+          window.location.href = brand.zaloUrl;
+        } else {
+          const opened = window.open(brand.zaloUrl, "_blank", "noopener");
+          if (!opened) window.location.href = brand.zaloUrl;
+        }
+      } else {
+        showToast("Đang mở tin nhắn SMS tới 0936 806 488...");
+        window.location.href = smsHref;
+      }
     });
 
     $("consultSendZalo").addEventListener("click", () => {

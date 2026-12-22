@@ -1153,6 +1153,13 @@ body {
   background: #fff;
 }
 
+.consult-submit-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
 .consult-success {
   margin-top: 14px;
 }

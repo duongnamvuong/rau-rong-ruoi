@@ -194,7 +194,7 @@
       <button class="sheet-close" id="closeConsultModal" aria-label="Đóng">✕</button>
       <div class="sheet-body">
         <h3 id="consultTitle">Nhận tư vấn & Báo giá nhanh</h3>
-        <p class="sheet-desc">Để lại thông tin, nhân viên sẽ liên hệ qua Zalo/SĐT trong vòng 5 phút.</p>
+        <p class="sheet-desc">Điền thông tin rồi bấm gửi SMS hoặc mở Zalo — yêu cầu sẽ chuyển thẳng tới 0936 806 488.</p>
         <form id="consultForm" class="consult-form">
           <label>
             Họ và tên *
@@ -221,7 +221,14 @@
             Ngày đi dự kiến / Ghi chú thêm
             <input type="text" name="note" id="consultNote" placeholder="VD: Khởi hành cuối tháng 1, xuất hóa đơn công ty..." />
           </label>
-          <button type="submit" id="consultSubmitBtn" class="btn-full btn-primary">Gửi yêu cầu báo giá ngay</button>
+          <div class="consult-submit-group">
+            <button type="submit" id="consultSubmitSms" data-channel="sms" class="btn-full btn-primary">
+              📩 Gửi tin nhắn SMS ngay (0936 806 488)
+            </button>
+            <button type="submit" id="consultSubmitZalo" data-channel="zalo" class="btn-full btn-zalo">
+              💬 Tự động mở Zalo gửi ngay
+            </button>
+          </div>
         </form>
 
         <div id="consultSuccess" class="consult-success" style="display: none;">
