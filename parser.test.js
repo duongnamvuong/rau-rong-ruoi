@@ -98,7 +98,8 @@ const euTour = parseTourMessage(
   now
 );
 assert(parsed.category.includes("domestic"), "Phú Quốc phải thuộc Tour Trong Nước");
-assert(cnTour.category.includes("china"), "Vân Nam phải thuộc Tour Trung Quốc");
+assert(cnTour.category.includes("china"), "Kiệu Tử Sơn phải thuộc Tour Trung Quốc");
+assert.strictEqual(cnTour.location, "Kiệu Tử Sơn", "Phải nhận diện đúng địa danh chi tiết Kiệu Tử Sơn");
 assert.strictEqual(cnTour.price, "6.290.000đ", "Giá #6290K phải chuẩn hóa thành 6.290.000đ");
 assert(cnTour.expiresAt.startsWith("2027-02-15"), "Lịch 15/02 khi đang ở tháng 12/2026 phải hiểu là 15/02/2027");
 assert(euTour.category.includes("europe"), "Pháp Thụy Sĩ Ý phải thuộc Tour Châu Âu");

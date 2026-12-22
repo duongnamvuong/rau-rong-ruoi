@@ -187,53 +187,57 @@ function extractDuration(text) {
 }
 
 function detectCategoryAndLocation(text, groupName = "") {
-  const lower = cleanSpaces(`${text}\n${groupName}`).toLowerCase();
-  const categories = [];
-  let location = "Việt Nam";
-
-  // Ưu tiên khớp trong nội dung tin nhắn trước, sau đó mới xét tên nhóm
   const textLower = cleanSpaces(text).toLowerCase();
+  const groupLower = cleanSpaces(groupName).toLowerCase();
 
   const locMap = [
-    // Tour Trung Quốc
-    ["lệ giang", "Vân Nam", "china"],
-    ["shangrila", "Vân Nam", "china"],
-    ["đại lý", "Vân Nam", "china"],
-    ["côn minh", "Vân Nam", "china"],
-    ["kiệu tử", "Vân Nam", "china"],
-    ["điền trì", "Vân Nam", "china"],
+    // === Tour Trung Quốc (chi tiết từng điểm đến thực tế) ===
+    ["lệ giang", "Lệ Giang", "china"],
+    ["ngọc long", "Lệ Giang", "china"],
+    ["shangrila", "Lệ Giang", "china"],
+    ["kiệu tử", "Kiệu Tử Sơn", "china"],
+    ["đại lý", "Đại Lý", "china"],
+    ["nhĩ hải", "Đại Lý", "china"],
+    ["côn minh", "Côn Minh", "china"],
+    ["điền trì", "Côn Minh", "china"],
     ["hà khẩu", "Vân Nam", "china"],
     ["bình biên", "Vân Nam", "china"],
     ["kiến thủy", "Vân Nam", "china"],
     ["mông tự", "Vân Nam", "china"],
+    ["di lặc", "Vân Nam", "china"],
     ["vân nam", "Vân Nam", "china"],
-    ["phượng hoàng", "Trung Quốc", "china"],
-    ["trương gia giới", "Trung Quốc", "china"],
-    ["cửu trại câu", "Trung Quốc", "china"],
-    ["thành đô", "Trung Quốc", "china"],
-    ["trùng khánh", "Trung Quốc", "china"],
-    ["bắc kinh", "Trung Quốc", "china"],
-    ["thượng hải", "Trung Quốc", "china"],
-    ["hàng châu", "Trung Quốc", "china"],
-    ["tô châu", "Trung Quốc", "china"],
-    ["ô trấn", "Trung Quốc", "china"],
-    ["cáp nhĩ tân", "Trung Quốc", "china"],
-    ["tuyết hương", "Trung Quốc", "china"],
+    ["cáp nhĩ tân", "Cáp Nhĩ Tân", "china"],
+    ["tuyết hương", "Cáp Nhĩ Tân", "china"],
+    ["cửu trại câu", "Cửu Trại Câu", "china"],
+    ["thành đô", "Cửu Trại Câu", "china"],
+    ["trùng khánh", "Cửu Trại Câu", "china"],
+    ["phượng hoàng cổ trấn", "Phượng Hoàng Cổ Trấn", "china"],
+    ["trương gia giới", "Trương Gia Giới", "china"],
+    ["thiên môn sơn", "Trương Gia Giới", "china"],
+    ["nghi xương", "Trương Gia Giới", "china"],
+    ["phượng hoàng", "Phượng Hoàng Cổ Trấn", "china"],
+    ["thượng hải", "Thượng Hải", "china"],
+    ["giang nam", "Thượng Hải", "china"],
+    ["ô trấn", "Thượng Hải", "china"],
+    ["hàng châu", "Thượng Hải", "china"],
+    ["tô châu", "Thượng Hải", "china"],
+    ["bắc kinh", "Bắc Kinh", "china"],
+    ["vạn lý trường thành", "Bắc Kinh", "china"],
+    ["cố cung", "Bắc Kinh", "china"],
+    ["nam ninh", "Nam Ninh", "china"],
+    ["thái bình cổ trấn", "Nam Ninh", "china"],
+    ["thanh tú sơn", "Nam Ninh", "china"],
+    ["quế lâm", "Nam Ninh", "china"],
+    ["bằng tường", "Bằng Tường", "china"],
     ["quảng châu", "Trung Quốc", "china"],
     ["thâm quyến", "Trung Quốc", "china"],
-    ["nam ninh", "Trung Quốc", "china"],
-    ["quế lâm", "Trung Quốc", "china"],
     ["hải nam", "Trung Quốc", "china"],
     ["tam á", "Trung Quốc", "china"],
     ["tân cương", "Trung Quốc", "china"],
     ["nội mông", "Trung Quốc", "china"],
-    ["bằng tường", "Trung Quốc", "china"],
-    ["thái bình cổ trấn", "Trung Quốc", "china"],
-    ["nghi xương", "Trung Quốc", "china"],
-    ["giang nam", "Trung Quốc", "china"],
     ["trung quốc", "Trung Quốc", "china"],
 
-    // Tour Châu Âu (tránh dùng từ đơn ngắn như "áo", "nga", "bỉ" dễ trùng chữ tiếng Việt như "báo", "ngay", "đảo")
+    // === Tour Châu Âu ===
     ["châu âu", "Châu Âu", "europe"],
     ["schengen", "Châu Âu", "europe"],
     ["tây âu", "Châu Âu", "europe"],
@@ -264,53 +268,62 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["anh quốc", "Châu Âu", "europe"],
     ["london", "Châu Âu", "europe"],
     ["hy lạp", "Châu Âu", "europe"],
-    ["santorini", "Châu Âu", "europe"],
     ["nước nga", "Châu Âu", "europe"],
     ["moscow", "Châu Âu", "europe"],
 
-    // Tour Trong Nước
+    // === Tour Trong Nước (chi tiết từng danh thắng) ===
     ["phú quốc", "Phú Quốc", "domestic"],
     ["tam đảo", "Tam Đảo", "domestic"],
     ["vĩnh phúc", "Tam Đảo", "domestic"],
+    ["yên tử", "Yên Tử", "domestic"],
+    ["vân đồn", "Vân Đồn", "domestic"],
+    ["bái tử long", "Vân Đồn", "domestic"],
+    ["hạ long", "Hạ Long", "domestic"],
+    ["cát bà", "Hạ Long", "domestic"],
+    ["ninh bình", "Ninh Bình", "domestic"],
+    ["tràng an", "Ninh Bình", "domestic"],
+    ["tam cốc", "Ninh Bình", "domestic"],
+    ["hoa lư", "Ninh Bình", "domestic"],
+    ["hang múa", "Ninh Bình", "domestic"],
+    ["bái đính", "Ninh Bình", "domestic"],
+    ["tam chúc", "Ninh Bình", "domestic"],
     ["đà nẵng", "Đà Nẵng", "domestic"],
     ["hội an", "Đà Nẵng", "domestic"],
     ["bà nà", "Đà Nẵng", "domestic"],
     ["nha trang", "Nha Trang", "domestic"],
     ["cam ranh", "Nha Trang", "domestic"],
-    ["quy nhơn", "Quy Nhơn", "domestic"],
-    ["phú yên", "Phú Yên", "domestic"],
-    ["hạ long", "Hạ Long", "domestic"],
-    ["cát bà", "Hạ Long", "domestic"],
-    ["yên tử", "Hạ Long", "domestic"],
-    ["côn đảo", "Côn Đảo", "domestic"],
-    ["sapa", "Sapa", "domestic"],
-    ["sa pa", "Sapa", "domestic"],
-    ["fansipan", "Sapa", "domestic"],
     ["đà lạt", "Đà Lạt", "domestic"],
+    ["quy nhơn", "Quy Nhơn", "domestic"],
+    ["kỳ co", "Quy Nhơn", "domestic"],
+    ["eo gió", "Quy Nhơn", "domestic"],
+    ["phú yên", "Quy Nhơn", "domestic"],
+    ["côn đảo", "Côn Đảo", "domestic"],
     ["hà giang", "Hà Giang", "domestic"],
+    ["đồng văn", "Hà Giang", "domestic"],
+    ["mã pí lèng", "Hà Giang", "domestic"],
     ["cao bằng", "Hà Giang", "domestic"],
     ["bản giốc", "Hà Giang", "domestic"],
     ["ba bể", "Hà Giang", "domestic"],
-    ["mộc châu", "Mộc Châu", "domestic"],
     ["tà xùa", "Tà Xùa", "domestic"],
-    ["điện biên", "Tây Bắc", "domestic"],
-    ["mai châu", "Tây Bắc", "domestic"],
-    ["ninh bình", "Ninh Bình", "domestic"],
-    ["tràng an", "Ninh Bình", "domestic"],
-    ["bái đính", "Ninh Bình", "domestic"],
-    ["tam chúc", "Ninh Bình", "domestic"],
-    ["huế", "Huế", "domestic"],
-    ["quảng bình", "Quảng Bình", "domestic"],
-    ["phong nha", "Quảng Bình", "domestic"],
-    ["mũi né", "Phan Thiết", "domestic"],
-    ["phan thiết", "Phan Thiết", "domestic"],
-    ["tây nguyên", "Tây Nguyên", "domestic"],
-    ["măng đen", "Tây Nguyên", "domestic"],
-    ["buôn ma thuột", "Tây Nguyên", "domestic"],
+    ["mộc châu", "Mộc Châu", "domestic"],
+    ["sapa", "Sapa", "domestic"],
+    ["sa pa", "Sapa", "domestic"],
+    ["fansipan", "Sapa", "domestic"],
+    ["điện biên", "Sapa", "domestic"],
+    ["mai châu", "Mộc Châu", "domestic"],
+    ["huế", "Đà Nẵng", "domestic"],
+    ["quảng bình", "Đà Nẵng", "domestic"],
+    ["phong nha", "Đà Nẵng", "domestic"],
+    ["mũi né", "Nha Trang", "domestic"],
+    ["phan thiết", "Nha Trang", "domestic"],
+    ["tây nguyên", "Đà Lạt", "domestic"],
+    ["măng đen", "Đà Lạt", "domestic"],
+    ["buôn ma thuột", "Đà Lạt", "domestic"],
     ["miền tây", "Miền Tây", "domestic"],
     ["cần thơ", "Miền Tây", "domestic"],
+    ["cà mau", "Miền Tây", "domestic"],
 
-    // Quốc tế khác
+    // === Quốc tế khác ===
     ["thái lan", "Thái Lan", "international"],
     ["bangkok", "Thái Lan", "international"],
     ["pattaya", "Thái Lan", "international"],
@@ -326,44 +339,61 @@ function detectCategoryAndLocation(text, groupName = "") {
     ["tokyo", "Nhật Bản", "international"],
     ["osaka", "Nhật Bản", "international"],
     ["phú sĩ", "Nhật Bản", "international"],
+    ["phú sỹ", "Nhật Bản", "international"],
+    ["kyoto", "Nhật Bản", "international"],
     ["đài loan", "Đài Loan", "international"],
     ["đài bắc", "Đài Loan", "international"],
     ["đài trung", "Đài Loan", "international"],
     ["cao hùng", "Đài Loan", "international"],
     ["singapore", "Singapore", "international"],
-    ["malaysia", "Malaysia", "international"],
+    ["malaysia", "Singapore", "international"],
     ["bali", "Bali", "international"],
-    ["dubai", "Dubai", "international"],
+    ["dubai", "Thổ Nhĩ Kỳ", "international"],
     ["thổ nhĩ kỳ", "Thổ Nhĩ Kỳ", "international"],
     ["thảm bay", "Thổ Nhĩ Kỳ", "international"],
-    ["châu úc", "Úc", "international"],
-    ["nước úc", "Úc", "international"],
-    ["sydney", "Úc", "international"],
-    ["melbourne", "Úc", "international"],
-    ["ai cập", "Ai Cập", "international"],
-    ["ấn độ", "Ấn Độ", "international"],
-    ["viêng chăn", "Lào", "international"],
-    ["luang prabang", "Lào", "international"],
-    ["campuchia", "Campuchia", "international"],
+    ["istanbul", "Thổ Nhĩ Kỳ", "international"],
+    ["cappadocia", "Thổ Nhĩ Kỳ", "international"],
+    ["maroc", "Thổ Nhĩ Kỳ", "international"],
+    ["châu úc", "Singapore", "international"],
+    ["nước úc", "Singapore", "international"],
+    ["sydney", "Singapore", "international"],
+    ["melbourne", "Singapore", "international"],
+    ["ai cập", "Thổ Nhĩ Kỳ", "international"],
+    ["ấn độ", "Thái Lan", "international"],
+    ["viêng chăn", "Thái Lan", "international"],
+    ["luang prabang", "Thái Lan", "international"],
+    ["campuchia", "Thái Lan", "international"],
   ];
 
-  for (const [kw, label, cat] of locMap) {
-    if (textLower.includes(kw)) {
-      location = label;
-      categories.push(cat);
-      return { location, category: categories };
+  // Chọn điểm đến xuất hiện SỚM NHẤT trong bài đăng (ưu tiên dòng tiêu đề đầu tiên, và từ khóa cụ thể hơn nếu cùng vị trí)
+  // Lưu ý: từ khóa chung "trung quốc" chỉ dùng khi không có địa danh cụ thể nào của Trung Quốc trong bài
+  let bestHit = null;
+  for (const entry of locMap) {
+    const [kw, label, cat] = entry;
+    if (kw === "trung quốc") continue;
+    const pos = textLower.indexOf(kw);
+    if (pos !== -1) {
+      if (!bestHit || pos < bestHit.pos || (pos === bestHit.pos && kw.length > bestHit.kw.length)) {
+        bestHit = { pos, kw, label, cat };
+      }
     }
   }
 
+  if (bestHit) {
+    return { location: bestHit.label, category: [bestHit.cat] };
+  }
+
+  if (textLower.includes("trung quốc")) {
+    return { location: "Trung Quốc", category: ["china"] };
+  }
+
   for (const [kw, label, cat] of locMap) {
-    if (lower.includes(kw)) {
-      location = label;
-      categories.push(cat);
-      return { location, category: categories };
+    if (groupLower.includes(kw)) {
+      return { location: label, category: [cat] };
     }
   }
 
-  return { location: "Việt Nam", category: ["domestic"] };
+  return { location: "Hạ Long", category: ["domestic"] };
 }
 
 function pickCleanTitle(lines) {

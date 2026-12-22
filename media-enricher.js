@@ -1,153 +1,168 @@
 /**
- * Tự động bổ sung thư viện ảnh độ phân giải cao & video du lịch cho từng điểm đến
- * (kết hợp kho ảnh/video tuyển chọn + tìm ảnh trực tiếp từ Wikimedia Commons khi cần).
+ * Bộ quản lý & tái sử dụng hình ảnh/video điểm đến thực tế từ 1 file dùng chung duy nhất: media-catalog.json
+ * - Đọc toàn bộ ảnh danh thắng thực tế từ media-catalog.json
+ * - Nếu gặp điểm đến mới chưa có trong file, tự động tìm trên Wikimedia/Wikipedia (kèm User-Agent chuẩn)
+ *   và LƯU NGƯỢC VÀO media-catalog.json để tái sử dụng lâu dài.
  */
 
-const MEDIA_LIBRARY = {
-  "Phú Quốc": {
-    images: [
-      "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
-  },
-  "Sapa": {
-    images: [
-      "https://images.unsplash.com/photo-1570366583862-f91883984fde?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/5qap5aO4i9A",
-  },
-  "Đà Nẵng": {
-    images: [
-      "https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
-  },
-  "Hạ Long": {
-    images: [
-      "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1573270689103-d7a4e42b609a?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
-  },
-  "Nha Trang": {
-    images: [
-      "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
-  },
-  "Đà Lạt": {
-    images: [
-      "https://images.unsplash.com/photo-1558005530-a7958896ec60?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/5qap5aO4i9A",
-  },
-  "Hà Giang": {
-    images: [
-      "https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1570366583862-f91883984fde?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/5qap5aO4i9A",
-  },
-  "Ninh Bình": {
-    images: [
-      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/6v2L2UGZJAM",
-  },
-  "Vân Nam": {
-    images: [
-      "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/7PIji8OubXU",
-  },
-  "Trung Quốc": {
-    images: [
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1537531383496-f4749b8032cf?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/7PIji8OubXU",
-  },
-  "Châu Âu": {
-    images: [
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80",
-    ],
-    videoUrl: "https://www.youtube.com/embed/3SsK-cxlj_w",
-  },
+const fs = require("fs");
+const path = require("path");
+
+const CATALOG_PATH = path.join(__dirname, "media-catalog.json");
+const UA =
+  "RoseRongRuoiTravelBot/1.0 (https://duongnamvuong.github.io/rau-rong-ruoi/; contact@roserongruoi.vn)";
+
+const FALLBACK_VIDEOS = {
+  china: "https://www.youtube.com/embed/7PIji8OubXU",
+  europe: "https://www.youtube.com/embed/3SsK-cxlj_w",
+  international: "https://www.youtube.com/embed/3SsK-cxlj_w",
+  domestic: "https://www.youtube.com/embed/6v2L2UGZJAM",
 };
 
+function loadCatalog() {
+  try {
+    if (fs.existsSync(CATALOG_PATH)) {
+      const parsed = JSON.parse(fs.readFileSync(CATALOG_PATH, "utf8"));
+      if (parsed && parsed.destinations) return parsed;
+    }
+  } catch {
+    // ignore corrupt read
+  }
+  return {
+    _meta: {
+      description: "Kho ảnh & video điểm đến du lịch thực tế dùng chung",
+      updatedAt: new Date().toISOString(),
+    },
+    destinations: {},
+  };
+}
+
+function saveCatalog(catalog) {
+  catalog._meta = {
+    ...(catalog._meta || {}),
+    updatedAt: new Date().toISOString(),
+  };
+  fs.writeFileSync(CATALOG_PATH, JSON.stringify(catalog, null, 2), "utf8");
+}
+
 function getPresetMedia(location, category = []) {
-  if (MEDIA_LIBRARY[location]) return MEDIA_LIBRARY[location];
-  if (category.includes("china")) return MEDIA_LIBRARY["Trung Quốc"];
-  if (category.includes("europe")) return MEDIA_LIBRARY["Châu Âu"];
-  return MEDIA_LIBRARY["Phú Quốc"];
+  const catalog = loadCatalog();
+  const dests = catalog.destinations || {};
+
+  if (dests[location] && Array.isArray(dests[location].images) && dests[location].images.length > 0) {
+    return dests[location];
+  }
+  if (category.includes("china") && dests["Trung Quốc"]) return dests["Trung Quốc"];
+  if (category.includes("europe") && dests["Châu Âu"]) return dests["Châu Âu"];
+  if (category.includes("international") && dests["Nhật Bản"]) return dests["Nhật Bản"];
+  if (dests["Hạ Long"]) return dests["Hạ Long"];
+
+  return {
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Halong_Bay_in_2019.jpg/960px-Halong_Bay_in_2019.jpg",
+    ],
+    videoUrl: FALLBACK_VIDEOS[category[0]] || FALLBACK_VIDEOS.domestic,
+  };
 }
 
 /**
- * Tìm thêm ảnh thực tế trên web (Wikimedia Commons API miễn phí, không cần API key).
+ * Tìm ảnh thực tế trên Wikimedia Commons (có User-Agent hợp lệ).
  */
-async function searchWebImages(query, limit = 3) {
+async function searchWebImages(query, limit = 4) {
   try {
-    const url =
-      `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(
-        query + " tourism landscape"
-      )}&gsrnamespace=6&gsrlimit=${limit}&prop=imageinfo&iiprop=url&iiurlwidth=900&format=json`;
-    const res = await fetch(url, { signal: AbortSignal.timeout(5000) });
+    const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(
+      query + " landmark landscape"
+    )}&gsrnamespace=6&gsrlimit=${limit + 3}&prop=imageinfo&iiprop=url|mime&iiurlwidth=960&format=json`;
+    const res = await fetch(url, {
+      headers: { "User-Agent": UA },
+      signal: AbortSignal.timeout(7000),
+    });
     if (!res.ok) return [];
     const data = await res.json();
     const pages = Object.values(data?.query?.pages || {});
-    return pages
-      .map((p) => p?.imageinfo?.[0]?.thumburl || p?.imageinfo?.[0]?.url)
-      .filter((u) => u && /\.(jpe?g|png|webp)$/i.test(u));
+    const urls = [];
+    for (const p of pages) {
+      const info = p?.imageinfo?.[0];
+      if (!info || !/^image\/(jpeg|png|webp)$/i.test(info.mime || "")) continue;
+      const u = info.thumburl || info.url;
+      if (u && !urls.includes(u)) urls.push(u);
+      if (urls.length >= limit) break;
+    }
+    return urls;
   } catch {
     return [];
   }
 }
 
+function hashOffset(idStr, len) {
+  if (!len || len <= 1) return 0;
+  let sum = 0;
+  for (const ch of String(idStr || "")) sum += ch.charCodeAt(0);
+  return sum % len;
+}
+
 /**
- * Bổ sung bộ sưu tập ảnh (gallery) và video cho đối tượng tour.
+ * Bổ sung bộ sưu tập ảnh thực tế (gallery) và video cho tour từ media-catalog.json.
+ * Nếu điểm đến chưa có trong media-catalog.json, tự tìm trên web và lưu lại vào file để tái sử dụng.
  */
 async function enrichTourMedia(tour, enableWebSearch = true) {
-  const preset = getPresetMedia(tour.location, tour.category);
-  const gallery = [];
+  const catalog = loadCatalog();
+  const dests = catalog.destinations || {};
+  const loc = tour.location || "Hạ Long";
+  const cat = (tour.category && tour.category[0]) || "domestic";
 
-  if (tour.image && !gallery.includes(tour.image)) {
+  let entry = dests[loc];
+
+  // Nếu điểm đến mới chưa có sẵn trong media-catalog.json -> tự tìm và lưu vào file dùng chung
+  if ((!entry || !Array.isArray(entry.images) || entry.images.length === 0) && enableWebSearch) {
+    const found = await searchWebImages(loc, 4);
+    if (found.length > 0) {
+      entry = {
+        category: cat,
+        images: found,
+        videoUrl: FALLBACK_VIDEOS[cat] || FALLBACK_VIDEOS.domestic,
+      };
+      catalog.destinations[loc] = entry;
+      saveCatalog(catalog);
+    }
+  }
+
+  if (!entry || !Array.isArray(entry.images) || entry.images.length === 0) {
+    entry = getPresetMedia(loc, tour.category);
+  }
+
+  // Xoay vòng thứ tự ảnh bìa theo hash ID tour để các bài cùng tuyến (VD: nhiều bài Vân Nam) không bị trùng y hệt 1 ảnh bìa
+  const baseImgs = [...(entry.images || [])];
+  const offset = hashOffset(tour.id || tour.title, baseImgs.length);
+  const rotated =
+    offset > 0 ? [...baseImgs.slice(offset), ...baseImgs.slice(0, offset)] : baseImgs;
+
+  const gallery = [];
+  // Nếu bài Zalo có sẵn ảnh thật từ Zalo (không phải ảnh mặc định cũ của Unsplash) thì ưu tiên đứng đầu
+  if (
+    tour.image &&
+    tour.image.startsWith("https://") &&
+    !tour.image.includes("images.unsplash.com")
+  ) {
     gallery.push(tour.image);
   }
 
-  for (const img of preset.images) {
+  for (const img of rotated) {
     if (!gallery.includes(img)) gallery.push(img);
-  }
-
-  if (enableWebSearch && tour.location && tour.location !== "Việt Nam") {
-    const webImgs = await searchWebImages(tour.location, 2);
-    for (const img of webImgs) {
-      if (!gallery.includes(img)) gallery.push(img);
-    }
   }
 
   return {
     ...tour,
-    image: gallery[0] || preset.images[0],
+    image: gallery[0] || rotated[0] || "",
     gallery: gallery.slice(0, 5),
-    videoUrl: tour.videoUrl || preset.videoUrl || "",
+    videoUrl: tour.videoUrl || entry.videoUrl || FALLBACK_VIDEOS[cat],
   };
 }
 
 module.exports = {
-  MEDIA_LIBRARY,
+  CATALOG_PATH,
+  loadCatalog,
+  saveCatalog,
   getPresetMedia,
   searchWebImages,
   enrichTourMedia,
