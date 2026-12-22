@@ -5,8 +5,12 @@
   "scripts": {
     "start": "node zalo-monitor.js",
     "start:bg": "node zalo-monitor.js --headless",
+    "scan:once": "node zalo-monitor.js --once --headless",
     "sync-pc": "node sync-zalo-pc.js",
     "cleanup": "node zalo-monitor.js --cleanup-only",
+    "ai:lookup": "node ai-assistant.js lookup",
+    "ai:cover": "node ai-assistant.js cover",
+    "ai:rewrite": "node ai-assistant.js rewrite-all",
     "test": "node parser.test.js"
   },
   "dependencies": {

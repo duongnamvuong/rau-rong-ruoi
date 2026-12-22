@@ -1,4 +1,4 @@
-// Tự động đồng bộ lúc 18:43:19 22/12/2026
+// Tự động đồng bộ lúc 18:48:02 22/12/2026
 window.AUTO_TOURS = [
   {
     "id": "zalo-7fede4ec29",
@@ -205,7 +205,7 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 1/1  👉 Giá chỉ 3.799k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
+        "image": "assets/covers/ai-china-ancient-snow.jpg"
       },
       {
         "id": "opt-2",
@@ -222,7 +222,7 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 1/1 👉 Giá chỉ 3.699k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
       },
       {
         "id": "opt-3",
@@ -239,7 +239,7 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 31/12 👉 Giá chỉ 5.299k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg"
       },
       {
         "id": "opt-4",
@@ -319,6 +319,7 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
+      "assets/covers/ai-china-ancient-snow.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
@@ -443,7 +444,7 @@ window.AUTO_TOURS = [
         "details": [
           "💰GIÁ TOUR ƯU ĐÃI:"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
+        "image": "assets/covers/ai-vietnam-cloud-sea.jpg"
       },
       {
         "id": "opt-2",
@@ -468,7 +469,7 @@ window.AUTO_TOURS = [
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
     "highlights": [
       "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 3N2Đ",
       "EM LÊN NGAY CHƯƠNG TRÌNH KHÁM PHÁ CUNG ĐƯỜNG TÂY BẮC 🌸",
@@ -488,8 +489,9 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:57:17.920Z",
     "expiresAt": "2027-01-01T16:59:59.999Z",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
+      "assets/covers/ai-vietnam-cloud-sea.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
@@ -549,7 +551,7 @@ window.AUTO_TOURS = [
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
     "highlights": [
       "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 3N3Đ / 4N4Đ",
       "✅ Đã bao gồm xe khứ hồi di chuyển từ Hà Nội",
@@ -569,10 +571,11 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:57:17.920Z",
     "expiresAt": "2027-01-01T16:59:59.999Z",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
+      "assets/covers/ai-china-ancient-snow.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
     ],
@@ -811,7 +814,7 @@ window.AUTO_TOURS = [
           "🗓 Khởi hành: Mùng 2, 3, 4 Tết",
           "💰 Giá trọn gói chỉ 4990K/khách"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
+        "image": "assets/covers/ai-china-ancient-snow.jpg"
       },
       {
         "id": "opt-2",
@@ -903,7 +906,7 @@ window.AUTO_TOURS = [
           "🗓 Khởi hành: Mùng 2, 3 Tết",
           "💰 Giá trọn gói chỉ 11590K/khách"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg/960px-%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
       },
       {
         "id": "opt-7",
@@ -924,7 +927,7 @@ window.AUTO_TOURS = [
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
+    "image": "assets/covers/ai-china-ancient-snow.jpg",
     "highlights": [
       "Phương tiện: 🚌 Ô tô đường bộ (+1) • Thời gian: 3N3Đ / 4N4Đ",
       "🚌 TOUR ĐƯỜNG BỘ | ĐÓN TẠI HÀ NỘI",
@@ -944,14 +947,14 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:18:13.020Z",
     "expiresAt": "2027-02-15T16:59:59.999Z",
     "gallery": [
+      "assets/covers/ai-china-ancient-snow.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
   },
@@ -1106,7 +1109,7 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 06/02/2027 (tối Mùng 1 Tết): 46.900k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+        "image": "assets/covers/ai-international-blossom.jpg"
       },
       {
         "id": "opt-2",
@@ -1123,7 +1126,7 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 07/02/2027 (tối Mùng 2 Tết): 46.900k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
       },
       {
         "id": "opt-3",
@@ -1140,10 +1143,10 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 07/02/2027 (tối Mùng 2 Tết): 48.900k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg",
     "highlights": [
       "Phương tiện: ✈️ Máy bay • Thời gian: 6N5Đ",
       "1. TOKYO - NÚI PHÚ SỸ - KYOTO - OSAKA 6N5Đ (NRT//KIX)",
@@ -1163,10 +1166,11 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:18:13.020Z",
     "expiresAt": "2027-02-07T16:59:59.999Z",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+      "assets/covers/ai-international-blossom.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
   },
@@ -1349,7 +1353,7 @@ window.AUTO_TOURS = [
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg/960px-%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
     "highlights": [
       "Phương tiện: ✈️ Lucky Airlines • Thời gian: 5N4Đ / 6N5Đ",
       "Khởi hành từ Hà Nội",
@@ -1369,9 +1373,10 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:18:13.020Z",
     "expiresAt": "2027-06-12T16:59:59.999Z",
     "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg/960px-%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg"
+      "assets/covers/ai-china-ancient-snow.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
   },
@@ -1563,7 +1568,7 @@ window.AUTO_TOURS = [
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
+    "image": "assets/covers/ai-china-ancient-snow.jpg",
     "highlights": [
       "Phương tiện: 🚌 Ô tô đường bộ • Thời gian: 4N4Đ / 5N5Đ",
       "Khám phá vẻ đẹp Vân Nam với những hành trình hấp dẫn: Côn Minh, Đại Lý, Lệ Giang... Khởi hành đường bộ, đón khách tại Hà Nội.",
@@ -1583,10 +1588,11 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:18:13.020Z",
     "expiresAt": "2026-12-30T16:59:59.999Z",
     "gallery": [
+      "assets/covers/ai-china-ancient-snow.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
     ],
@@ -1711,7 +1717,7 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 1/1  👉 Giá chỉ 3.799k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
+        "image": "assets/covers/ai-china-ancient-snow.jpg"
       },
       {
         "id": "opt-2",
@@ -1728,7 +1734,7 @@ window.AUTO_TOURS = [
         "details": [
           "KH: 1/1 👉 Giá chỉ 3.699k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
       },
       {
         "id": "opt-3",
@@ -1748,7 +1754,7 @@ window.AUTO_TOURS = [
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg/960px-Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
     "highlights": [
       "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 3N3Đ / 3N2Đ",
       "Không cần ngân sách quá lớn, vẫn có thể xuất ngoại, khám phá những vùng đất xinh đẹp của Trung Quốc ngay dịp Tết Dương lịch này! 😍",
@@ -1768,10 +1774,11 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:18:13.020Z",
     "expiresAt": "2027-01-01T16:59:59.999Z",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
+      "assets/covers/ai-china-ancient-snow.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg/960px-Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
@@ -2167,7 +2174,7 @@ window.AUTO_TOURS = [
           "KH : 9,16,23,30/1 => 1.890K",
           "Mùng 2,3,4 Tết âm lịch => 2.090k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg"
       },
       {
         "id": "opt-3",
@@ -2184,7 +2191,7 @@ window.AUTO_TOURS = [
         "details": [
           "Khởi hành:  26/12; 1,2/1: 2.090k"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg"
       },
       {
         "id": "opt-4",
@@ -2295,9 +2302,9 @@ window.AUTO_TOURS = [
     "gallery": [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg/960px-Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/960px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg"
     ],
@@ -2610,7 +2617,7 @@ window.AUTO_TOURS = [
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG",
+    "image": "assets/covers/ai-vietnam-cloud-sea.jpg",
     "highlights": [
       "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 2N1Đ",
       "SĂN MÂY TÀ XÙA – THẢO NGUYÊN – TÀ XÙA ECOLODGE 2N1Đ",
@@ -2630,8 +2637,9 @@ window.AUTO_TOURS = [
     "createdAt": "2026-12-22T08:18:13.020Z",
     "expiresAt": "2027-01-02T16:59:59.999Z",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg"
+      "assets/covers/ai-vietnam-cloud-sea.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
   }

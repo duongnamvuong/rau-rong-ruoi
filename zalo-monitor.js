@@ -13,7 +13,8 @@ const {
   loadExistingTours,
 } = require("./parser");
 const { updateRealTimeReports } = require("./report-logger");
-const { enrichTourMedia } = require("./media-enricher");
+const { enrichTourMedia, loadCatalog } = require("./media-enricher");
+const { loadApiKey, aiRewriteTour, generateAICover } = require("./ai-assistant");
 
 const ROOT_DIR = __dirname;
 const CONFIG_PATH = path.join(ROOT_DIR, "tool-config.json");
@@ -340,7 +341,16 @@ async function scanLabelGroups(page, cfg) {
 
           const dupIdx = findDuplicateTourIndex(tours, baseParsed);
           if (dupIdx === -1) {
-            const enriched = await enrichTourMedia(baseParsed, true);
+            let candidate = baseParsed;
+            // Nếu có AI_API_KEY trong .env: dùng Gemini AI biên tập lại tiêu đề/mô tả và tự tạo ảnh bìa nếu là địa danh mới
+            if (loadApiKey() && cfg.enableAiPolish !== false) {
+              candidate = await aiRewriteTour(candidate).catch(() => candidate);
+              const cat = loadCatalog();
+              if (!cat.destinations[candidate.location]?.images?.length) {
+                await generateAICover({ destination: candidate.location }).catch(() => {});
+              }
+            }
+            const enriched = await enrichTourMedia(candidate, true);
             tours.unshift(enriched);
             newAdded++;
             console.log(

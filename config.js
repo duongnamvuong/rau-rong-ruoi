@@ -9,7 +9,7 @@ const BIO_CONFIG = {
     tagline: "Combo Du Lịch Giá Tốt • Vé Máy Bay • Resort 4-5★",
     location: "TP. Hồ Chí Minh & Toàn Quốc",
     avatar: "logo.jpg",
-    cover: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
+    cover: "assets/covers/hero-rose-rong-ruoi.jpg",
     hotline: "0936 806 488",
     zaloUrl: "https://zalo.me/0936806488",
     messengerUrl: "https://m.me/wanderviet",
