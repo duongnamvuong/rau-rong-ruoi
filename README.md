@@ -1,20 +1,18 @@
-# Tool Auto Travel & Mobile Bio Du Lịch
+# Rose Rong Ruổi — Web Bio Du Lịch & Bot Tự Động Zalo
 
-Hệ thống gồm 2 phần:
-1. **Trang Web Bio Du Lịch (Mobile-First)**: `index.html`, `styles.css`, `config.js`, `app.js` — hiển thị tour/combo quảng cáo, mã ưu đãi, form tư vấn và **bong bóng chat Zalo `0936 806 488`**.
-2. **Tool tự động theo dõi nhóm Zalo theo thẻ phân loại `Du lịch`**: `zalo-monitor.js`, `parser.js`, `tool-config.json`.
+- **Trang Web Bio Công Khai (TikTok Bio)**: https://duongnamvuong.github.io/rau-rong-ruoi/
+- **Hotline / Zalo tự động thay thế**: `0936 806 488` (`https://zalo.me/0936806488`)
+- **TikTok**: https://www.tiktok.com/@rose.rongruoi
 
-## Tính năng tự động
-- Tự lọc các nhóm thuộc thẻ phân loại **Du lịch** trên Zalo Web.
-- Tự động đổi toàn bộ **SĐT** và **link Zalo** trong bài tour gốc sang **`0936 806 488`** và **`https://zalo.me/0936806488`**.
-- Tự động **xóa tour khỏi web** khi qua ngày khởi hành/hết hạn hoặc khi nhóm báo đóng tour/hết chỗ.
+## 1. Tính năng tự động của Bot
+- Tự lọc thẻ phân loại **`du lịch`** trên Zalo Web (gồm 4 nhóm đối tác: `TOUR GIỜ CHÓT`, `NỘI ĐỊA - CTV`, `ĐỐI TÁC EM KHÁNH`, `VÂN NAM TOUR`) và tự cuộn ngược đọc cả tin nhắn cũ còn hạn lẫn tin mới mỗi **5 phút/lần**.
+- Tự động đổi mọi SĐT và link `zalo.me` gốc sang **`0936 806 488`**.
+- Tự động phân loại vào **Tour Trong Nước**, **Tour Trung Quốc**, **Tour Châu Âu**, **Quốc Tế Khác**, chống đăng trùng xuyên nhóm, và gắn thêm bộ ảnh + video review điểm đến.
+- Tự động xóa tour khỏi web khi **qua ngày khởi hành** hoặc khi trong nhóm **báo hết chỗ / đóng tour**.
+- Tự động ghi báo cáo thời gian thực ra file Excel (`tour-tracking.csv`) và Word (`tour-tracking.doc`), đồng thời **`git push`** cập nhật thẳng lên GitHub Pages.
 
-## Cách cài đặt & chạy tool
-```powershell
-npm install
-npx playwright install chromium
-npm start
-```
-- Lần đầu chạy, quét mã QR trên cửa sổ Zalo Web vừa mở (phiên đăng nhập được lưu tại thư mục `zalo-session`).
-- Chạy kiểm tra tự động bộ lọc & đổi số: `npm test`
-- Dọn dẹp nhanh tour hết hạn: `npm run cleanup`
+## 2. Các lệnh sử dụng
+- **Chạy bot tự động ngầm (khuyên dùng)**: nhấp đúp `start-bot.bat` (hoặc `npm run start:bg`)
+- **Mở cửa sổ Zalo Web hiện hình (khi cần quét lại mã QR)**: `npm start`
+- **Quét 1 lần rồi thoát**: `node zalo-monitor.js --once --headless`
+- **Chạy kiểm thử bộ lọc**: `npm test`

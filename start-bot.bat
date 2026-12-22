@@ -1,6 +1,7 @@
 @echo off
-title Rose Rong Ruoi - Auto Zalo Travel Bot
+title Rose Rong Ruoi - Auto Zalo Travel Bot (5 phut/lan)
 cd /d "d:\project\tool-auto travel"
-echo Dang khoi dong Bot theo doi nhom Zalo (The: Du lich)...
-npm start
+echo Dang chay ngam Bot theo doi 4 nhom Zalo (The: du lich)...
+echo Thu nho cua so nay xuong thanh Taskbar de bot tu dong cap nhat Web va Excel/Word.
+node zalo-monitor.js --headless
 pause
