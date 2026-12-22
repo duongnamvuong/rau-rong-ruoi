@@ -85,23 +85,112 @@ function isClosedMessage(text, cfg) {
 }
 
 /**
- * Kiểm tra tin nhắn có giống bài quảng cáo tour du lịch không.
+ * Nhận diện bài đăng thanh lý / săn vé máy bay, thanh lý phòng khách sạn / resort / voucher, hoặc combo vé + resort.
+ */
+function detectFlightHotelDeal(text) {
+  const norm = cleanSpaces(text);
+  const lower = norm.toLowerCase();
+  const isGuidedTour =
+    /\b(?:tour\s+(?:trọn\s*gói|du\s*lịch|ghép|tết|trung\s*quốc|châu\s*âu|nhật|hàn|đài|thái|vân\s*nam|cửu\s*trại|lệ\s*giang|bắc\s*kinh|thượng\s*hải|hà\s*giang|sapa|miền\s*tây)|hướng\s*dẫn\s*viên|hdv|no\s*shop(?:ping)?|cổ\s*trấn|trượt\s*tuyết|săn\s*tuyết)\b/i.test(
+      lower
+    );
+  const hasLiquidationWord =
+    /(?:^|[^\p{L}\d])(?:thanh\s*lý|pass(?:\s*lại)?|nhượng(?:\s*lại)?|xả(?:\s*gấp|\s*kho|\s*lỗ|\s*vé|\s*phòng)?)(?=$|[^\p{L}\d])/iu.test(
+      lower
+    );
+
+  const isFlightLiquidation =
+    /(?:thanh\s*lý|pass(?:\s*lại)?|nhượng(?:\s*lại)?|xả(?:\s*gấp|\s*kho|\s*lỗ)?|quỹ|săn|bán\s*gấp)\s*(?:gấp\s*)?(?:\d+\s*)?(?:cặp\s*|đôi\s*|suất\s*|slot\s*)?vé(?:\s*máy\s*bay|\s*bay|\s*khứ\s*hồi|\s*1\s*chiều|\s*một\s*chiều|\s*seri|\s*đoàn|\s*lẻ|\s*chặng)?/i.test(
+      lower
+    ) ||
+    /(?:vé\s*máy\s*bay|vé\s*khứ\s*hồi|vé\s*1\s*chiều|vé\s*một\s*chiều|vé\s*seri|vé\s*bay).{0,35}(?:thanh\s*lý|pass(?:\s*lại)?|nhượng(?:\s*lại)?|xả)/i.test(
+      lower
+    ) ||
+    /#(?:quyvemaybay|vemaybay|sanve|thanhlyve)/i.test(lower) ||
+    (/(?:vé\s*máy\s*bay|vé\s*khứ\s*hồi|vé\s*1\s*chiều|vé\s*seri|chặng\s*bay|quỹ\s*vé)/i.test(lower) &&
+      !isGuidedTour &&
+      !/\b\d+\s*n\s*\d+\s*[đd]\b/i.test(lower));
+
+  const isHotelLiquidation =
+    /(?:thanh\s*lý|pass(?:\s*lại)?|nhượng(?:\s*lại)?|xả(?:\s*gấp|\s*kho|\s*lỗ)?|quỹ|bán\s*gấp)\s*(?:gấp\s*)?(?:\d+\s*)?(?:căn\s*|suất\s*|đêm\s*|voucher\s*)?(?:phòng|khách\s*sạn|ks\b|resort|villa|homestay|hạng\s*phòng|voucher\s*(?:phòng|nghỉ\s*dưỡng|khách\s*sạn|resort))/i.test(
+      lower
+    ) ||
+    /(?:phòng\s*khách\s*sạn|hạng\s*phòng|khách\s*sạn|resort|villa|homestay|voucher\s*(?:nghỉ\s*dưỡng|khách\s*sạn|resort|phòng)).{0,35}(?:thanh\s*lý|pass(?:\s*lại)?|nhượng(?:\s*lại)?|xả)/i.test(
+      lower
+    ) ||
+    (/(?:phòng\/đêm|khách\/đêm|hạng\s*phòng|lên\s*kệ\s*\d+\s*voucher|voucher\s*(?:nghỉ\s*dưỡng|phòng|resort|khách\s*sạn)|không\s*phụ\s*thu\s*cuối\s*tuần)/i.test(
+      lower
+    ) &&
+      !isGuidedTour) ||
+    (/(?:khách\s*sạn\s*\d\s*(?:\*|⭐|★|sao)|resort|villa|homestay|mgallery|centara|venus\s*tam\s*đảo|vinpearl|flamingo|flc|intercontinental|sheraton|marriott|novotel|pullman|melia|wyndham|radisson|premier|fusion)/i.test(
+      lower
+    ) &&
+      /(?:buffet\s*sáng|bể\s*bơi|hồ\s*bơi|check[\s-]*in|phụ\s*thu|phòng\/đêm|khách\/đêm)/i.test(lower) &&
+      !isGuidedTour &&
+      !/\b(?:tour|khởi\s*hành|lịch\s*trình|bay\s*thẳng|tàu\s*cao\s*tốc)\b/i.test(lower));
+
+  const headLower = lower.slice(0, 260);
+  const isComboDeal =
+    (isFlightLiquidation && isHotelLiquidation) ||
+    /\bcombo\s*(?:vé\s*máy\s*bay|nghỉ\s*dưỡng|resort|khách\s*sạn|phòng|du\s*lịch|bay|\d+\s*n\s*\d+\s*[đd]|phú\s*quốc|đà\s*nẵng|nha\s*trang|đà\s*lạt|quy\s*nhơn|côn\s*đảo|hạ\s*long|sapa|tam\s*đảo|vân\s*đồn|yên\s*tử|cát\s*bà|vũng\s*tàu|hồ\s*tràm|mũi\s*né|phan\s*thiết)/i.test(
+      headLower
+    );
+
+  if (isComboDeal) {
+    return {
+      isDeal: true,
+      dealType: "combo",
+      isLiquidation: hasLiquidationWord,
+      tag: hasLiquidationWord ? "THANH LÝ COMBO" : "COMBO VÉ + RESORT",
+    };
+  }
+  if (isFlightLiquidation) {
+    return {
+      isDeal: true,
+      dealType: "flight",
+      isLiquidation: hasLiquidationWord,
+      tag: hasLiquidationWord ? "THANH LÝ VÉ BAY" : "SĂN VÉ MÁY BAY",
+    };
+  }
+  if (isHotelLiquidation) {
+    return {
+      isDeal: true,
+      dealType: "hotel",
+      isLiquidation: hasLiquidationWord,
+      tag: hasLiquidationWord ? "THANH LÝ PHÒNG" : "VOUCHER RESORT",
+    };
+  }
+  return { isDeal: false, dealType: "", isLiquidation: false, tag: "" };
+}
+
+/**
+ * Kiểm tra tin nhắn có giống bài quảng cáo tour du lịch / thanh lý vé máy bay / phòng khách sạn không.
  */
 function isTourPost(text, cfg) {
   if (!text) return false;
   const norm = cleanSpaces(text).trim();
-  if (norm.length < 40) return false;
   const lower = norm.toLowerCase();
 
   if ((cfg.ignoreKeywords || []).some((kw) => lower.includes(kw.toLowerCase()))) {
     return false;
   }
 
+  const dealInfo = detectFlightHotelDeal(norm);
+  const hasPrice = /(?:#?\d{3,5}\s?k\b|\d{1,3}(?:[.,]\d{3}){2}|\d+(?:[.,]\d+)?\s?(?:tr|triệu|củ)|\d\d?xx\s*(?:k|\/))/i.test(
+    lower
+  );
+
+  // Bài thanh lý vé máy bay / phòng khách sạn có thể viết ngắn gọn (>= 24 ký tự)
+  if (dealInfo.isDeal && norm.length >= 24) {
+    if (dealInfo.isLiquidation || hasPrice || norm.length >= 45) {
+      return true;
+    }
+  }
+
+  if (norm.length < 40) return false;
+
   const hits = (cfg.tourKeywords || []).filter((kw) =>
     lower.includes(kw.toLowerCase())
-  );
-  const hasPrice = /(?:#?\d{3,5}\s?k\b|\d{1,3}(?:[.,]\d{3}){2}|\d+(?:[.,]\d+)?\s?(?:tr|triệu|củ))/i.test(
-    lower
   );
 
   return hits.length >= 2 || (hits.length >= 1 && hasPrice);
@@ -163,6 +252,144 @@ function extractExpiryDate(text, defaultExpireDays = 7, now = new Date()) {
 
   const fallback = new Date(now.getTime() + defaultExpireDays * 24 * 60 * 60 * 1000);
   return fallback.toISOString();
+}
+
+/**
+ * Trích xuất nhãn Ngày khởi hành ngắn gọn, rõ ràng để hiển thị ngay trên bìa thẻ tour.
+ */
+function extractDepartureDateLabel(text, now = new Date()) {
+  const norm = cleanSpaces(text);
+  const sanitized = norm
+    .replace(/https?:\/\/\S+/gi, " ")
+    .replace(/\b24\/(?:7|24)\b/g, " ")
+    .replace(/\b[34]\/[45]\s*(?:\*|★|⭐|sao)\b/gi, " ")
+    .replace(/(?:^|\n)\s*\d{1,2}\/\s+/g, "\n");
+
+  const nowYear = now.getFullYear();
+  const nowMonth = now.getMonth() + 1;
+
+  // Kiểm tra trường hợp 1 khoảng ngày duy nhất (VD: "03/02 – 13/02/2027" hoặc "24/12 - 27/12")
+  const allDatesRegex = /\b(\d{1,2})[\/.\-](\d{1,2})(?:[\/.\-](\d{2,4}))?\b/g;
+  const seen = new Map();
+
+  for (const m of sanitized.matchAll(allDatesRegex)) {
+    const day = Number(m[1]);
+    const month = Number(m[2]);
+    if (day < 1 || day > 31 || month < 1 || month > 12) continue;
+
+    let year;
+    if (m[3]) {
+      year = Number(m[3]);
+      if (year < 100) year += 2000;
+    } else {
+      year = nowYear;
+      if (nowMonth >= 10 && month <= 6) {
+        year = nowYear + 1;
+      }
+    }
+
+    if (year < nowYear - 1 || year > nowYear + 2) continue;
+
+    const dt = new Date(year, month - 1, day, 23, 59, 59, 999);
+    if (dt.getMonth() !== month - 1 || dt.getDate() !== day) continue;
+
+    const diffDays = (dt.getTime() - now.getTime()) / (24 * 3600 * 1000);
+    if (diffDays >= -60 && diffDays <= 370) {
+      const dd = String(day).padStart(2, "0");
+      const mm = String(month).padStart(2, "0");
+      const key = `${year}-${mm}-${dd}`;
+      if (!seen.has(key)) {
+        seen.set(key, {
+          dt,
+          diffDays,
+          short: `${dd}/${mm}`,
+          full: `${dd}/${mm}/${year}`,
+          hasExplicitYear: Boolean(m[3]),
+        });
+      }
+    }
+  }
+
+  const allDates = Array.from(seen.values()).sort((a, b) => a.dt.getTime() - b.dt.getTime());
+  if (allDates.length > 0) {
+    const upcoming = allDates.filter((d) => d.diffDays >= -1);
+    const list = upcoming.length > 0 ? upcoming : allDates;
+
+    if (list.length === 1) {
+      return list[0].full;
+    }
+    if (list.length === 2) {
+      // Kiểm tra xem có phải dạng khoảng ngày "dd/mm – dd/mm" không
+      const rangeRe = new RegExp(
+        `\\b0?${Number(list[0].short.slice(0, 2))}[\\/.\\-]0?${Number(list[0].short.slice(3, 5))}\\s*[–\\-]\\s*0?${Number(
+          list[1].short.slice(0, 2)
+        )}[\\/.\\-]0?${Number(list[1].short.slice(3, 5))}`,
+        "i"
+      );
+      if (rangeRe.test(sanitized)) {
+        return `${list[0].short} – ${list[1].full}`;
+      }
+      return `${list[0].short}, ${list[1].short}`;
+    }
+    if (list.length === 3) {
+      return `${list[0].short}, ${list[1].short}, ${list[2].short}`;
+    }
+    return `${list[0].short}, ${list[1].short} (+${list.length - 2} ngày)`;
+  }
+
+  // Trường hợp ghi "Ngày 22, 27, 29" không kèm tháng
+  const dayOnlyMatches = [];
+  for (const m of sanitized.matchAll(/\bngày\s+(\d{1,2}(?:\s*,\s*\d{1,2})*)/gi)) {
+    for (const part of m[1].split(",")) {
+      const n = Number(part.trim());
+      if (n >= 1 && n <= 31 && !dayOnlyMatches.includes(n)) {
+        dayOnlyMatches.push(n);
+      }
+    }
+  }
+  if (dayOnlyMatches.length > 0) {
+    dayOnlyMatches.sort((a, b) => a - b);
+    const monthMatch = sanitized.match(/tháng\s*(\d{1,2})/i);
+    if (monthMatch) {
+      const mm = String(Number(monthMatch[1])).padStart(2, "0");
+      return dayOnlyMatches
+        .slice(0, 3)
+        .map((d) => `${String(d).padStart(2, "0")}/${mm}`)
+        .join(", ");
+    }
+    return `Ngày ${dayOnlyMatches.slice(0, 3).join(", ")}`;
+  }
+
+  // Trường hợp "hằng ngày" / "hàng ngày"
+  if (/h[ằà]ng\s*ngày/i.test(norm)) {
+    return "Hằng ngày";
+  }
+
+  // Trường hợp Mùng Tết
+  const mungNums = [];
+  for (const m of norm.matchAll(/(?:mùng|mồng)\s*(\d(?:\s*[,&\-]\s*\d)*)/gi)) {
+    for (const part of m[1].split(/[,&\-]/)) {
+      const n = part.trim();
+      if (n && !mungNums.includes(n)) mungNums.push(n);
+    }
+  }
+  if (mungNums.length > 0) {
+    return `Mùng ${mungNums.slice(0, 3).join(", ")} Tết`;
+  }
+
+  if (/tết nguyên đán|tết âm/i.test(norm)) {
+    return "Tết Nguyên Đán";
+  }
+  if (/tết dương/i.test(norm)) {
+    return "Tết Dương Lịch";
+  }
+
+  const dealInfo = detectFlightHotelDeal(norm);
+  if (dealInfo.dealType === "hotel" || dealInfo.dealType === "combo") {
+    return "Nhận phòng linh hoạt";
+  }
+
+  return "Linh hoạt";
 }
 
 function parsePriceToVndNumber(formatted) {
@@ -460,6 +687,18 @@ function detectCategoryAndLocation(
     ["mỹ tho", "Miền Tây", "domestic"],
     ["bến tre", "Miền Tây", "domestic"],
     ["củ chi", "Miền Tây", "domestic"],
+    ["vũng tàu", "Vũng Tàu", "domestic"],
+    ["hồ tràm", "Vũng Tàu", "domestic"],
+    ["đại lải", "Đại Lải", "domestic"],
+    ["ba vì", "Ba Vì", "domestic"],
+    ["cô tô", "Hạ Long", "domestic"],
+    ["lý sơn", "Đà Nẵng", "domestic"],
+    ["sầm sơn", "Thanh Hóa", "domestic"],
+    ["cửa lò", "Nghệ An", "domestic"],
+    ["tp.hcm", "TP.HCM", "domestic"],
+    ["tphcm", "TP.HCM", "domestic"],
+    ["sài gòn", "TP.HCM", "domestic"],
+    ["hồ chí minh", "TP.HCM", "domestic"],
 
     // === Quốc tế khác ===
     ["thái lan", "Thái Lan", "international"],
@@ -812,7 +1051,15 @@ function parseTourMessage(
 
   const title = pickCleanTitle(lines);
   const baseDuration = extractDuration(cleanedText);
-  const transport = extractTransport(cleanedText);
+  const dealInfo = detectFlightHotelDeal(cleanedText);
+  let transport = extractTransport(cleanedText);
+  if (dealInfo.dealType === "flight" && !transport.includes("✈️")) {
+    transport = "✈️ Vé máy bay";
+  } else if (dealInfo.dealType === "hotel" && !transport.includes("🏨")) {
+    transport = "🏨 Khách sạn / Resort";
+  } else if (dealInfo.dealType === "combo" && !transport.includes("✈️") && !transport.includes("🏨")) {
+    transport = "✈️ Combo Vé + Resort";
+  }
   const { location, category } = detectCategoryAndLocation(cleanedText, groupName);
   const options = extractTourOptions(cleanedText, groupName, location, category, baseDuration);
 
@@ -828,6 +1075,9 @@ function parseTourMessage(
 
   // Nếu bài có nhiều lộ trình thuộc nhiều nhóm danh mục, gộp đủ category để lọc tab nào cũng thấy!
   const mergedCategories = [...category];
+  if (dealInfo.isDeal && !mergedCategories.includes("combo")) {
+    mergedCategories.unshift("combo");
+  }
   for (const opt of options) {
     for (const c of opt.category || []) {
       if (!mergedCategories.includes(c)) mergedCategories.push(c);
@@ -859,18 +1109,20 @@ function parseTourMessage(
       : uniqueTransports[0] || transport;
 
   const expiresAt = extractExpiryDate(cleanedText, cfg.defaultExpireDays, now);
+  const departureDate = extractDepartureDateLabel(cleanedText, now);
   const hash = crypto
     .createHash("md5")
     .update(messageId || `${normalizeForDedup(location)}:${normalizeForDedup(title)}`)
     .digest("hex")
     .slice(0, 10);
 
-  const tag =
-    options.length >= 2
-      ? `${options.length} LỘ TRÌNH`
-      : /giờ chót|xả|sale|giảm/i.test(cleanedText)
-      ? "GIỜ CHÓT"
-      : "MỚI CẬP NHẬT";
+  const tag = dealInfo.isDeal
+    ? dealInfo.tag
+    : options.length >= 2
+    ? `${options.length} LỘ TRÌNH`
+    : /giờ chót|xả|sale|giảm/i.test(cleanedText)
+    ? "GIỜ CHÓT"
+    : "MỚI CẬP NHẬT";
 
   return rewriteTourPresentation({
     id: `zalo-${hash}`,
@@ -878,6 +1130,8 @@ function parseTourMessage(
     title,
     location,
     duration: baseDuration,
+    departureDate,
+    dealType: dealInfo.dealType || "",
     transport: summaryTransport,
     category: mergedCategories,
     tag,
@@ -1002,8 +1256,10 @@ module.exports = {
   replaceContacts,
   stripAgencyFooter,
   isClosedMessage,
+  detectFlightHotelDeal,
   isTourPost,
   extractExpiryDate,
+  extractDepartureDateLabel,
   extractTransport,
   extractTourOptions,
   parseTourMessage,

@@ -177,12 +177,6 @@ body {
   margin-top: 8px;
 }
 
-.brand-location {
-  font-size: 12px;
-  color: var(--text-muted);
-  margin-top: 4px;
-}
-
 .stats-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -255,79 +249,6 @@ body {
   font-size: 12px;
   color: var(--text-muted);
   font-weight: 600;
-}
-
-/* Promo Banner */
-.promo-card {
-  background: linear-gradient(135deg, #0f766e 0%, #0d9488 60%, #14b8a6 100%);
-  color: #fff;
-  border-radius: var(--radius-lg);
-  padding: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  box-shadow: 0 12px 24px rgba(15, 118, 110, 0.25);
-}
-
-.promo-badge {
-  display: inline-block;
-  background: #facc15;
-  color: #422006;
-  font-size: 10.5px;
-  font-weight: 800;
-  padding: 3px 8px;
-  border-radius: 999px;
-  letter-spacing: 0.04em;
-  margin-bottom: 6px;
-}
-
-.promo-title {
-  font-size: 15px;
-  font-weight: 800;
-  line-height: 1.3;
-}
-
-.promo-sub {
-  font-size: 12px;
-  opacity: 0.9;
-  margin-top: 4px;
-}
-
-.voucher-btn {
-  flex-shrink: 0;
-  background: rgba(255, 255, 255, 0.16);
-  border: 1.5px dashed rgba(255, 255, 255, 0.75);
-  color: #fff;
-  border-radius: 14px;
-  padding: 10px 12px;
-  text-align: center;
-  cursor: pointer;
-  transition: transform 0.15s ease, background 0.15s ease;
-}
-
-.voucher-btn:active {
-  transform: scale(0.95);
-  background: rgba(255, 255, 255, 0.25);
-}
-
-.voucher-label {
-  display: block;
-  font-size: 10px;
-  opacity: 0.9;
-}
-
-.voucher-btn strong {
-  display: block;
-  font-size: 13px;
-  letter-spacing: 0.05em;
-  margin: 2px 0;
-}
-
-.voucher-hint {
-  display: block;
-  font-size: 10px;
-  color: #fef08a;
 }
 
 /* Quick Links */
@@ -490,6 +411,17 @@ body {
   background: #cbd5e1;
 }
 
+.tour-media::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 58px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0) 0%, rgba(15, 23, 42, 0.74) 100%);
+  pointer-events: none;
+}
+
 .tour-media img {
   width: 100%;
   height: 100%;
@@ -501,6 +433,7 @@ body {
   position: absolute;
   top: 12px;
   left: 12px;
+  z-index: 2;
   background: var(--accent);
   color: #fff;
   font-size: 11px;
@@ -514,12 +447,35 @@ body {
   position: absolute;
   top: 12px;
   right: 12px;
+  z-index: 2;
   background: rgba(15, 23, 42, 0.72);
   color: #fef08a;
   font-size: 12px;
   font-weight: 700;
   padding: 4px 9px;
   border-radius: 999px;
+}
+
+.tour-departure {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100% - 24px);
+  background: rgba(15, 23, 42, 0.82);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .tour-body {
@@ -865,6 +821,10 @@ body {
 }
 
 .sheet-transport-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
   margin-bottom: 8px;
 }
 
@@ -874,6 +834,19 @@ body {
   gap: 4px;
   background: var(--primary-soft);
   color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.departure-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fed7aa;
   font-size: 12px;
   font-weight: 700;
   padding: 4px 10px;
@@ -1178,6 +1151,63 @@ body {
 .consult-form select:focus {
   border-color: var(--primary);
   background: #fff;
+}
+
+.consult-success {
+  margin-top: 14px;
+}
+
+.consult-status {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 12px;
+  line-height: 1.45;
+}
+
+.consult-status.warn {
+  background: #fff7ed;
+  border-color: #fed7aa;
+  color: #9a3412;
+}
+
+.consult-summary-box {
+  margin-top: 10px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #334155;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.btn-sms {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.consult-secondary-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.btn-secondary {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #f1f5f9;
+  color: #334155;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
 }
 
 /* Toast */

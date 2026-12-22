@@ -46,7 +46,6 @@
           </div>
           <p class="brand-handle" id="brandHandle"></p>
           <p class="brand-tagline" id="brandTagline"></p>
-          <p class="brand-location" id="brandLocation"></p>
 
           <!-- Stats -->
           <div class="stats-row" id="statsRow"></div>
@@ -56,27 +55,8 @@
         </div>
       </header>
 
-      <!-- Flash Sale Promo Banner -->
-      <section class="section">
-        <div class="promo-card" id="promoCard">
-          <div class="promo-left">
-            <span class="promo-badge" id="promoBadge">FLASH SALE</span>
-            <h2 class="promo-title" id="promoTitle"></h2>
-            <p class="promo-sub" id="promoSubtitle"></p>
-          </div>
-          <button class="voucher-btn" id="copyVoucherBtn" type="button">
-            <span class="voucher-label">Mã ưu đãi</span>
-            <strong id="voucherCode">DULICH500K</strong>
-            <span class="voucher-hint">Chạm để copy</span>
-          </button>
-        </div>
-      </section>
-
       <!-- Quick Bio Links -->
       <section class="section">
-        <div class="section-head">
-          <h3>Liên kết nổi bật</h3>
-        </div>
         <div class="quick-links" id="quickLinks"></div>
       </section>
 
@@ -144,6 +124,7 @@
         </div>
         <div class="sheet-transport-row">
           <span class="transport-pill" id="modalTransport"></span>
+          <span class="departure-pill" id="modalDeparture"></span>
         </div>
         <h3 id="modalTitle"></h3>
         <p class="sheet-desc" id="modalDesc"></p>
@@ -236,8 +217,29 @@
               <option value="Trên 10 khách">Trên 10 khách (Tour đoàn)</option>
             </select>
           </label>
-          <button type="submit" class="btn-full btn-primary">Gửi yêu cầu miễn phí</button>
+          <label>
+            Ngày đi dự kiến / Ghi chú thêm
+            <input type="text" name="note" id="consultNote" placeholder="VD: Khởi hành cuối tháng 1, xuất hóa đơn công ty..." />
+          </label>
+          <button type="submit" id="consultSubmitBtn" class="btn-full btn-primary">Gửi yêu cầu báo giá ngay</button>
         </form>
+
+        <div id="consultSuccess" class="consult-success" style="display: none;">
+          <div class="consult-status" id="consultDeliveryStatus"></div>
+          <div class="consult-summary-box" id="consultSummaryBox"></div>
+          <div class="sheet-actions">
+            <a id="consultSendZalo" class="btn-full btn-zalo" href="#" target="_blank" rel="noopener">
+              💬 Mở Zalo gửi ngay (0936 806 488)
+            </a>
+            <a id="consultSendSms" class="btn-full btn-sms" href="#">
+              📩 Gửi tin nhắn SMS trực tiếp về máy người bán
+            </a>
+            <div class="consult-secondary-row">
+              <button id="consultCopyBtn" class="btn-secondary" type="button">📋 Copy nội dung</button>
+              <button id="consultAgainBtn" class="btn-secondary" type="button">✏️ Nhập yêu cầu khác</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>

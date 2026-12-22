@@ -7,7 +7,6 @@ const BIO_CONFIG = {
     handle: "@rose.rongruoi",
     verified: true,
     tagline: "Combo Du Lịch Giá Tốt • Vé Máy Bay • Resort 4-5★",
-    location: "TP. Hồ Chí Minh & Toàn Quốc",
     avatar: "logo.jpg",
     cover: "assets/covers/hero-rose-rong-ruoi.jpg",
     hotline: "0936 806 488",
@@ -29,21 +28,25 @@ const BIO_CONFIG = {
     { name: "Zalo", icon: "zalo", url: "https://zalo.me/0936806488" },
   ],
 
-  promo: {
-    badge: "FLASH SALE",
-    title: "Giảm ngay 500K cho nhóm từ 2 khách",
-    subtitle: "Áp dụng cho Combo Phú Quốc, Đà Nẵng & Thái Lan",
-    voucherCode: "DULICH500K",
+  // Cấu hình nhận thông báo khi khách gửi form Báo giá Tour Đoàn / Nhận Báo Giá
+  leadNotification: {
+    // Email nhận báo giá tự động qua FormSubmit (chỉ cần bấm nút Activate ở email xác nhận lần đầu tiên)
+    email: "banambay636@gmail.com",
+    // Tùy chọn: dán link Webhook (Google Apps Script / Zapier / Make) hoặc Telegram Bot nếu muốn nhận thêm
+    webhookUrl: "",
+    telegramBotToken: "",
+    telegramChatId: "",
   },
 
   quickLinks: [
     {
       title: "Săn Combo Vé Máy Bay + Resort 5★",
-      subtitle: "Ưu đãi độc quyền tiết kiệm đến 35%",
+      subtitle: "Thanh lý vé máy bay, phòng khách sạn & combo giá tốt",
       badge: "HOT",
       icon: "✈️",
       url: "#tours",
-      action: "scroll",
+      action: "filter",
+      category: "combo",
     },
     {
       title: "Nhận Báo Giá Tour Đoàn / Teambuilding",
@@ -56,6 +59,7 @@ const BIO_CONFIG = {
 
   categories: [
     { id: "all", label: "Tất cả" },
+    { id: "combo", label: "Combo Vé & Resort" },
     { id: "domestic", label: "Tour Trong Nước" },
     { id: "china", label: "Tour Trung Quốc" },
     { id: "europe", label: "Tour Châu Âu" },
@@ -68,7 +72,8 @@ const BIO_CONFIG = {
       title: "Combo Phú Quốc 3N2Đ – Resort 5★ Biển Riêng",
       location: "Phú Quốc",
       duration: "3 Ngày 2 Đêm",
-      category: ["domestic"],
+      departureDate: "Hằng ngày",
+      category: ["combo", "domestic"],
       tag: "-30%",
       rating: "4.9",
       oldPrice: "5.200.000đ",
@@ -94,6 +99,7 @@ const BIO_CONFIG = {
       title: "Tour Trung Quốc 6N5Đ – Côn Minh • Đại Lý • Lệ Giang • Shangrila",
       location: "Vân Nam",
       duration: "6 Ngày 5 Đêm",
+      departureDate: "Thứ 3, Thứ 6 hằng tuần",
       category: ["china"],
       tag: "HOT VÂN NAM",
       rating: "4.9",
@@ -120,6 +126,7 @@ const BIO_CONFIG = {
       title: "Tour Châu Âu 10N9Đ – Pháp • Thụy Sĩ • Ý (Mùa Đẹp Nhất)",
       location: "Châu Âu",
       duration: "10 Ngày 9 Đêm",
+      departureDate: "Tháng 1 & Tháng 2/2027",
       category: ["europe"],
       tag: "GIỜ CHÓT",
       rating: "5.0",
@@ -146,6 +153,7 @@ const BIO_CONFIG = {
       title: "Tour Sapa 2N1Đ – Săn Mây Đỉnh Fansipan",
       location: "Sapa",
       duration: "2 Ngày 1 Đêm",
+      departureDate: "Thứ 6, Thứ 7 hằng tuần",
       category: ["domestic"],
       tag: "BÁN CHẠY",
       rating: "4.8",

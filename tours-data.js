@@ -1,4 +1,4 @@
-// Tự động đồng bộ lúc 20:08:22 22/12/2026
+// Tự động đồng bộ lúc 20:08:33 22/12/2026
 window.AUTO_TOURS = [
   {
     "id": "zalo-7fede4ec29",
@@ -41,7 +41,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "31/12/2026",
+    "dealType": ""
   },
   {
     "id": "zalo-550652feeb",
@@ -85,7 +87,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1_wuzhen_aerial_2023.jpg/960px-1_wuzhen_aerial_2023.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "30/12/2026",
+    "dealType": ""
   },
   {
     "id": "zalo-40acc3e8cf",
@@ -128,7 +132,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "05/01/2027",
+    "dealType": ""
   },
   {
     "id": "zalo-ffc12b20ae",
@@ -171,7 +177,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "27/12, 28/12",
+    "dealType": ""
   },
   {
     "id": "zalo-6e1a31423c",
@@ -324,7 +332,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "30/12, 31/12, 01/01",
+    "dealType": ""
   },
   {
     "id": "zalo-95f686657b",
@@ -367,7 +377,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "departureDate": "Linh hoạt",
+    "dealType": ""
   },
   {
     "id": "zalo-f61a9aeb22",
@@ -410,7 +422,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "departureDate": "03/02 – 13/02/2027",
+    "dealType": ""
   },
   {
     "id": "zalo-9c9360c6dc",
@@ -494,7 +508,9 @@ window.AUTO_TOURS = [
       "assets/covers/ai-vietnam-cloud-sea.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
     ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
+    "departureDate": "01/01/2027",
+    "dealType": ""
   },
   {
     "id": "zalo-b52ad02272",
@@ -579,7 +595,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "30/12, 31/12, 01/01",
+    "dealType": ""
   },
   {
     "id": "zalo-7a0d93f316",
@@ -691,7 +709,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Three_Pagodas_of_the_Chongsheng_Temple.jpg/960px-Three_Pagodas_of_the_Chongsheng_Temple.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "31/12/2026",
+    "dealType": ""
   },
   {
     "id": "zalo-cdc0f4684a",
@@ -735,7 +755,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "31/12/2026",
+    "dealType": ""
   },
   {
     "id": "zalo-f294dc05cb",
@@ -779,7 +801,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_02.jpg/960px-%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_02.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "31/12/2026",
+    "dealType": ""
   },
   {
     "id": "zalo-ee9cc61369",
@@ -956,7 +980,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "Mùng 2, 3, 4 Tết",
+    "dealType": ""
   },
   {
     "id": "zalo-ff7a1b0d71",
@@ -1075,7 +1101,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/A-mei_Tea_House.jpg/960px-A-mei_Tea_House.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Alishan%2C_Part_IV_-_Alishan5348.jpg/960px-Alishan%2C_Part_IV_-_Alishan5348.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "departureDate": "05/01, 13/01 (+18 ngày)",
+    "dealType": ""
   },
   {
     "id": "zalo-ca2a53956c",
@@ -1172,7 +1200,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "departureDate": "06/02, 07/02",
+    "dealType": ""
   },
   {
     "id": "zalo-d64d402f26",
@@ -1256,7 +1286,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/960px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "departureDate": "03/02, 06/02, 08/02",
+    "dealType": ""
   },
   {
     "id": "zalo-3d16f8914f",
@@ -1334,7 +1366,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Tianmen_38330-Zhangjiajie_%2849047525877%29.jpg/960px-Tianmen_38330-Zhangjiajie_%2849047525877%29.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "26/12, 30/12",
+    "dealType": ""
   },
   {
     "id": "zalo-8b7f2f9c13",
@@ -1378,7 +1412,9 @@ window.AUTO_TOURS = [
       "assets/covers/ai-china-ancient-snow.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "05/01, 09/01 (+39 ngày)",
+    "dealType": ""
   },
   {
     "id": "zalo-b7684dfb2e",
@@ -1421,7 +1457,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "17/02, 31/03",
+    "dealType": ""
   },
   {
     "id": "zalo-ef9a9ba74a",
@@ -1463,7 +1501,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg/960px-Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "31/12, 01/01, 08/02",
+    "dealType": ""
   },
   {
     "id": "zalo-51c04c0f4d",
@@ -1596,7 +1636,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "30/12/2026",
+    "dealType": ""
   },
   {
     "id": "zalo-22899b77ed",
@@ -1639,7 +1681,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/The_main_gate_of_Friendship_Pass_in_China.jpg/960px-The_main_gate_of_Friendship_Pass_in_China.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "Linh hoạt",
+    "dealType": ""
   },
   {
     "id": "zalo-95468ea1dd",
@@ -1649,9 +1693,10 @@ window.AUTO_TOURS = [
     "duration": "Lịch trình linh hoạt",
     "transport": "✈️ Máy bay",
     "category": [
+      "combo",
       "domestic"
     ],
-    "tag": "MỚI CẬP NHẬT",
+    "tag": "SĂN VÉ MÁY BAY",
     "rating": "4.9",
     "oldPrice": "",
     "price": "2.150.000đ",
@@ -1683,7 +1728,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Golden_Bridge_Vietnam.jpg/960px-Golden_Bridge_Vietnam.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg/960px-Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "departureDate": "24/12, 25/12 (+13 ngày)",
+    "dealType": "flight"
   },
   {
     "id": "zalo-3cef5fa8b4",
@@ -1781,7 +1828,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg/960px-Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "01/01/2027",
+    "dealType": ""
   },
   {
     "id": "zalo-9d72a42b70",
@@ -1822,7 +1871,9 @@ window.AUTO_TOURS = [
     "gallery": [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
     ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
+    "departureDate": "02/01/2027",
+    "dealType": ""
   },
   {
     "id": "zalo-a78b64c414",
@@ -1866,7 +1917,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Shanghai_skyline_from_the_bund.jpg/960px-Shanghai_skyline_from_the_bund.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1_wuzhen_aerial_2023.jpg/960px-1_wuzhen_aerial_2023.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "23/12/2026",
+    "dealType": ""
   },
   {
     "id": "zalo-95fb166928",
@@ -1910,7 +1963,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jeju_Island.jpg/960px-Jeju_Island.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "departureDate": "06/02, 07/02 (+2 ngày)",
+    "dealType": ""
   },
   {
     "id": "zalo-a047f1d6c9",
@@ -1992,7 +2047,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "22/12, 27/12, 29/12",
+    "dealType": ""
   },
   {
     "id": "zalo-a5c9d9391f",
@@ -2002,9 +2059,10 @@ window.AUTO_TOURS = [
     "duration": "2N1Đ",
     "transport": "🏨 Combo Nghỉ dưỡng",
     "category": [
+      "combo",
       "domestic"
     ],
-    "tag": "MỚI CẬP NHẬT",
+    "tag": "VOUCHER RESORT",
     "rating": "4.9",
     "oldPrice": "",
     "price": "1.050.000đ",
@@ -2033,7 +2091,9 @@ window.AUTO_TOURS = [
     "gallery": [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Tam_Dao_mountain_range.jpg/960px-Tam_Dao_mountain_range.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
+    "departureDate": "Nhận phòng linh hoạt",
+    "dealType": "hotel"
   },
   {
     "id": "zalo-27d2f0b2d4",
@@ -2043,9 +2103,10 @@ window.AUTO_TOURS = [
     "duration": "2N1Đ",
     "transport": "🏨 Combo Nghỉ dưỡng",
     "category": [
+      "combo",
       "domestic"
     ],
-    "tag": "MỚI CẬP NHẬT",
+    "tag": "VOUCHER RESORT",
     "rating": "4.9",
     "oldPrice": "",
     "price": "1.800.000đ",
@@ -2075,7 +2136,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/N%C3%BAi_Y%C3%AAn_T%E1%BB%AD.jpg/960px-N%C3%BAi_Y%C3%AAn_T%E1%BB%AD.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "departureDate": "Nhận phòng linh hoạt",
+    "dealType": "hotel"
   },
   {
     "id": "zalo-5ce7cff01a",
@@ -2117,7 +2180,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg/960px-M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "departureDate": "Hằng ngày",
+    "dealType": ""
   },
   {
     "id": "zalo-121be0baed",
@@ -2308,7 +2373,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
+    "departureDate": "25/12, 26/12 (+4 ngày)",
+    "dealType": ""
   },
   {
     "id": "zalo-c4f829696d",
@@ -2351,7 +2418,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Tianmen_38330-Zhangjiajie_%2849047525877%29.jpg/960px-Tianmen_38330-Zhangjiajie_%2849047525877%29.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "26/12, 30/12",
+    "dealType": ""
   },
   {
     "id": "zalo-0c34eb660f",
@@ -2431,7 +2500,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/C%E1%BA%A7u_Cao_L%C3%A3nh.jpg/960px-C%E1%BA%A7u_Cao_L%C3%A3nh.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "departureDate": "06/02, 07/02",
+    "dealType": ""
   },
   {
     "id": "zalo-b6c84017a7",
@@ -2441,9 +2512,10 @@ window.AUTO_TOURS = [
     "duration": "2N1Đ",
     "transport": "🏨 Combo Nghỉ dưỡng",
     "category": [
+      "combo",
       "domestic"
     ],
-    "tag": "MỚI CẬP NHẬT",
+    "tag": "VOUCHER RESORT",
     "rating": "4.9",
     "oldPrice": "",
     "price": "Từ 1.7xx.000đ",
@@ -2474,7 +2546,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg/960px-Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "departureDate": "Nhận phòng linh hoạt",
+    "dealType": "hotel"
   },
   {
     "id": "zalo-44f4ab3177",
@@ -2517,7 +2591,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/West_facade_of_St._Sophia_Cathedral%2C_Harbin_%2820230721150450%29.jpg/960px-West_facade_of_St._Sophia_Cathedral%2C_Harbin_%2820230721150450%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Morning_in_China_Snow_Town.jpg/960px-Morning_in_China_Snow_Town.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "departureDate": "09/01, 16/01 (+3 ngày)",
+    "dealType": ""
   },
   {
     "id": "zalo-32c492f238",
@@ -2598,7 +2674,9 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Xuan_Huong_Lake_11.jpg/960px-Xuan_Huong_Lake_11.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg/960px-Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg"
     ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "departureDate": "04/01, 08/01 (+2 ngày)",
+    "dealType": ""
   },
   {
     "id": "zalo-5d805936d4",
@@ -2641,6 +2719,8 @@ window.AUTO_TOURS = [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
     ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
+    "departureDate": "02/01/2027",
+    "dealType": ""
   }
 ];

@@ -5,6 +5,8 @@ const {
   replaceContacts,
   isClosedMessage,
   isTourPost,
+  detectFlightHotelDeal,
+  extractDepartureDateLabel,
   parseTourMessage,
   pruneExpiredTours,
   removeClosedToursByMessage,
@@ -127,6 +129,32 @@ assert(parsedMulti.options[0].transport.includes("Ô tô"), "Lựa chọn 1 ph�
 assert(parsedMulti.options[1].transport.includes("Tàu cao tốc"), "Lựa chọn 2 phải nhận diện Tàu cao tốc");
 assert.notStrictEqual(parsedMulti.options[0].name, parsedMulti.options[1].name, "Hai lộ trình trùng tên khác phương tiện phải được gắn nhãn phân biệt");
 assert.strictEqual(parsedMulti.price, "6.990.000đ", "Giá đại diện ngoài thẻ phải là mức giá thấp nhất");
+assert.strictEqual(parsedMulti.departureDate, "Mùng 2, 3, 4 Tết", "Phải trích xuất được lịch khởi hành Mùng 2, 3, 4 Tết");
+
+// 8. Test nhận diện bài thanh lý vé máy bay & thanh lý phòng khách sạn đưa vào mục Combo Vé & Resort
+const flightLiqMsg = `Thanh lý gấp cặp vé máy bay khứ hồi Hà Nội - Phú Quốc 25/12 - 28/12 giá 2.200k/vé, LH 0911222333`;
+assert.strictEqual(isTourPost(flightLiqMsg, cfg), true, "Phải nhận diện bài thanh lý vé máy bay ngắn gọn");
+const parsedFlightLiq = parseTourMessage({ text: flightLiqMsg, groupName: "TOUR GIỜ CHÓT" }, cfg, now);
+assert(parsedFlightLiq.category.includes("combo"), "Thanh lý vé máy bay phải được gán vào mục combo");
+assert.strictEqual(parsedFlightLiq.tag, "THANH LÝ VÉ BAY", "Phải gắn tag THANH LÝ VÉ BAY");
+assert.strictEqual(parsedFlightLiq.departureDate, "25/12 – 28/12/2026", "Phải trích xuất đúng ngày bay 25/12 – 28/12/2026");
+
+const hotelLiqMsg = `Pass lại 2 phòng khách sạn Vinpearl Phú Quốc ngày 30/12 kèm buffet sáng giá chỉ 1.450k/phòng/đêm`;
+assert.strictEqual(isTourPost(hotelLiqMsg, cfg), true, "Phải nhận diện bài thanh lý / pass phòng khách sạn");
+const parsedHotelLiq = parseTourMessage({ text: hotelLiqMsg, groupName: "NỘI ĐỊA - CTV" }, cfg, now);
+assert(parsedHotelLiq.category.includes("combo"), "Thanh lý khách sạn phải được gán vào mục combo");
+assert.strictEqual(parsedHotelLiq.tag, "THANH LÝ PHÒNG", "Phải gắn tag THANH LÝ PHÒNG");
+assert.strictEqual(parsedHotelLiq.departureDate, "30/12/2026", "Phải trích xuất đúng ngày nhận phòng 30/12/2026");
+
+assert.strictEqual(
+  extractDepartureDateLabel("Tour Ninh Bình 2N1Đ khởi hành hằng ngày", now),
+  "Hằng ngày"
+);
+assert.strictEqual(
+  detectFlightHotelDeal("Tour Bắc Kinh 5N4Đ bay Vietnam Airlines, khách sạn 4 sao, cam kết No Shopping").isDeal,
+  false,
+  "Tour trọn gói thông thường không được nhận nhầm thành thanh lý phòng/vé"
+);
 
 enrichTourMedia(euTour, false).then((enriched) => {
   assert(Array.isArray(enriched.gallery) && enriched.gallery.length >= 2, "Phải tự động có bộ sưu tập ảnh");

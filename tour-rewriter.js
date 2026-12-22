@@ -214,27 +214,57 @@ function buildConciseTitle(tour) {
   const dur = normalizeCompactDuration(tour.duration, full);
   const durSuffix = dur && dur !== "Lịch trình linh hoạt" ? ` (${dur})` : "";
 
-  // 1. Trường hợp Vé máy bay lẻ
-  if ((/vé khứ hồi|săn vé|#vemaybay/i.test(lower)) && !/\b\d+\s*n\s*\d+\s*[đd]\b/i.test(lower)) {
-    return `Vé Máy Bay Khứ Hồi Hà Nội – ${tour.location} (Kèm 23kg Hành Lý)`;
+  // 1. Trường hợp Thanh lý / Săn Vé máy bay
+  if (
+    tour.dealType === "flight" ||
+    ((/vé khứ hồi|săn vé|#vemaybay|thanh lý.{0,20}vé|pass.{0,15}vé|xả.{0,15}vé/i.test(lower)) &&
+      !/\b\d+\s*n\s*\d+\s*[đd]\b/i.test(lower))
+  ) {
+    const isLiq = /thanh lý|pass|nhượng|xả/i.test(lower);
+    const has23kg = /23\s*kg/i.test(lower);
+    const isOneWay = /1\s*chiều|một\s*chiều/i.test(lower);
+    const routeMatch = full.match(
+      /(Hà Nội|TP\.?\s*HCM|Sài Gòn|Hồ Chí Minh|Đà Nẵng|Phú Quốc|Nha Trang|Đà Lạt|Hải Phòng|Vinh|Cần Thơ)\s*[–\-→]+\s*(Hà Nội|TP\.?\s*HCM|Sài Gòn|Hồ Chí Minh|Đà Nẵng|Phú Quốc|Nha Trang|Đà Lạt|Quy Nhơn|Côn Đảo|Huế|Cần Thơ|Hải Phòng|Bangkok|Seoul|Tokyo|Đài Bắc|Singapore)/i
+    );
+    const routeLabel = routeMatch
+      ? `${toSmartTitleCase(routeMatch[1])} – ${toSmartTitleCase(routeMatch[2])}`
+      : tour.location;
+    const prefix = isLiq
+      ? "Thanh Lý Vé Máy Bay"
+      : isOneWay
+      ? "Vé Máy Bay 1 Chiều"
+      : "Vé Máy Bay Khứ Hồi";
+    const extra = has23kg ? " (Kèm 23kg Hành Lý)" : "";
+    return `${prefix} ${routeLabel}${extra}`;
   }
 
-  // 2. Trường hợp Combo Khách sạn / Resort / Voucher nghỉ dưỡng
+  // 2. Trường hợp Thanh lý / Combo Khách sạn / Resort / Voucher nghỉ dưỡng
   const hotelMatch = full.match(
-    /(VENUS\s+TAM\s+ĐẢO|LEGACY\s+YÊN\s+TỬ(?:\s*[–\-]\s*MGALLERY)?|CENTARA\s+HOTEL\s*&\s*RESIDENCES\s+VÂN\s+ĐỒN|VINPEARL\s+HẠ\s+LONG)/i
+    /(VENUS\s+TAM\s+ĐẢO|LEGACY\s+YÊN\s+TỬ(?:\s*[–\-]\s*MGALLERY)?|CENTARA\s+HOTEL\s*&\s*RESIDENCES\s+VÂN\s+ĐỒN|VINPEARL\s+[\p{L}\s]{2,20}|FLAMINGO\s+[\p{L}\s]{2,20}|FLC\s+[\p{L}\s]{2,20}|INTERCONTINENTAL\s+[\p{L}\s]{2,20}|MELIA\s+[\p{L}\s]{2,20}|PULLMAN\s+[\p{L}\s]{2,20}|SHERATON\s+[\p{L}\s]{2,20}|WYNDHAM\s+[\p{L}\s]{2,20})/iu
   );
   if (
+    tour.dealType === "hotel" ||
+    tour.dealType === "combo" ||
     hotelMatch ||
     (/khách sạn\s*\d|hạng phòng|phòng\/đêm|voucher/i.test(lower) &&
       opts.length < 2 &&
       !/khởi hành|hành trình/i.test(lower) &&
       dur === "2N1Đ")
   ) {
+    const isLiq = /thanh lý|pass|nhượng|xả/i.test(lower);
+    const labelPrefix =
+      tour.dealType === "combo"
+        ? isLiq
+          ? "Thanh Lý Combo"
+          : "Combo Vé & Nghỉ Dưỡng"
+        : isLiq
+        ? "Thanh Lý Phòng"
+        : "Combo Nghỉ Dưỡng";
     if (hotelMatch) {
-      const hName = toSmartTitleCase(hotelMatch[1].replace(/\s*[–\-]\s*/g, " "));
-      return `Combo Nghỉ Dưỡng ${hName}${durSuffix}`;
+      const hName = toSmartTitleCase(hotelMatch[1].replace(/\s*[–\-]\s*/g, " ").trim());
+      return `${labelPrefix} ${hName}${durSuffix}`;
     }
-    return `Combo Nghỉ Dưỡng ${tour.location}${durSuffix}`;
+    return `${labelPrefix} ${tour.location}${durSuffix}`;
   }
 
   // 3. Trường hợp bài có NHIỀU LỰA CHỌN (Chùm tour hoặc Nhiều hãng bay)

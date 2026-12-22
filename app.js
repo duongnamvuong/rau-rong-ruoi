@@ -1,5 +1,5 @@
 (function () {
-  const { brand, stats, socials, promo, quickLinks, categories, tours: defaultTours } = BIO_CONFIG;
+  const { brand, stats, socials, quickLinks, categories, tours: defaultTours, leadNotification } = BIO_CONFIG;
   const rawTours = Array.isArray(window.AUTO_TOURS) && window.AUTO_TOURS.length > 0
     ? window.AUTO_TOURS
     : defaultTours;
@@ -55,7 +55,14 @@
     $("verifiedBadge").style.display = brand.verified ? "inline-grid" : "none";
     $("brandHandle").textContent = brand.handle;
     $("brandTagline").textContent = brand.tagline;
-    $("brandLocation").textContent = `📍 ${brand.location}`;
+    const locEl = $("brandLocation");
+    if (locEl) {
+      if (brand.location) {
+        locEl.textContent = `📍 ${brand.location}`;
+      } else {
+        locEl.style.display = "none";
+      }
+    }
     $("footerBrand").textContent = brand.name;
     $("yearNow").textContent = new Date().getFullYear();
 
@@ -87,20 +94,20 @@
       .join("");
   }
 
-  function renderPromo() {
-    $("promoBadge").textContent = promo.badge;
-    $("promoTitle").textContent = promo.title;
-    $("promoSubtitle").textContent = promo.subtitle;
-    $("voucherCode").textContent = promo.voucherCode;
-
-    $("copyVoucherBtn").addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(promo.voucherCode);
-        showToast(`Đã copy mã ưu đãi: ${promo.voucherCode}`);
-      } catch {
-        showToast(`Mã ưu đãi của bạn: ${promo.voucherCode}`);
+  function getDepartureLabel(tour) {
+    if (tour.departureDate && String(tour.departureDate).trim()) {
+      return String(tour.departureDate).trim();
+    }
+    if (tour.expiresAt) {
+      const d = new Date(tour.expiresAt);
+      if (!Number.isNaN(d.getTime())) {
+        const dd = String(d.getDate()).padStart(2, "0");
+        const mm = String(d.getMonth() + 1).padStart(2, "0");
+        const yyyy = d.getFullYear();
+        return `${dd}/${mm}/${yyyy}`;
       }
-    });
+    }
+    return "Linh hoạt";
   }
 
   function renderQuickLinks() {
@@ -128,6 +135,12 @@
       const item = quickLinks[Number(btn.dataset.qlIndex)];
       if (item.action === "consult") {
         openConsultModal(item.title);
+      } else if (item.action === "filter") {
+        activeCategory = item.category || "combo";
+        renderCategories();
+        renderTours();
+        const target = document.querySelector(item.url || "#tours");
+        if (target) target.scrollIntoView({ behavior: "smooth" });
       } else if (item.action === "scroll" && item.url) {
         const target = document.querySelector(item.url);
         if (target) target.scrollIntoView({ behavior: "smooth" });
@@ -190,12 +203,14 @@
              </div>`
           : "";
 
+        const depLabel = getDepartureLabel(tour);
         return `
       <article class="tour-card" data-tour-id="${tour.id}">
         <div class="tour-media">
           <img src="${tour.image}" alt="${escapeHtml(tour.title)}" loading="lazy" />
           <span class="tour-tag">${escapeHtml(tour.tag)}</span>
           <span class="tour-rating">★ ${tour.rating}</span>
+          <span class="tour-departure">📅 KH: ${escapeHtml(depLabel)}</span>
         </div>
         <div class="tour-body">
           <div class="tour-meta">
@@ -265,6 +280,10 @@
     $("modalDuration").textContent = `🕒 ${tour.duration}`;
     $("modalRating").textContent = `★ ${tour.rating}`;
     $("modalTransport").textContent = tour.transport || "🚌 Du lịch trọn gói";
+    const depEl = $("modalDeparture");
+    if (depEl) {
+      depEl.textContent = `📅 KH: ${getDepartureLabel(tour)}`;
+    }
     $("modalTitle").textContent = tour.title;
     $("modalDesc").textContent = tour.description;
     $("modalOldPrice").textContent = tour.oldPrice || "";
@@ -358,10 +377,109 @@
     }
   }
 
+  let lastQuoteText = "";
+
   function openConsultModal(defaultDest = "") {
+    $("consultForm").style.display = "flex";
+    $("consultSuccess").style.display = "none";
     $("consultDestination").value = defaultDest;
     $("consultModal").classList.add("open");
     $("consultModal").setAttribute("aria-hidden", "false");
+  }
+
+  function buildQuoteMessage({ name, phone, destination, guests, note }) {
+    const lines = [
+      `[YÊU CẦU BÁO GIÁ - ${brand.name.toUpperCase()}]`,
+      `• Khách hàng: ${name}`,
+      `• SĐT / Zalo: ${phone}`,
+      `• Quan tâm: ${destination || "Tư vấn tour / combo"}`,
+      `• Số lượng: ${guests}`,
+    ];
+    if (note) lines.push(`• Ngày đi / Ghi chú: ${note}`);
+    lines.push(`• Thời gian gửi: ${new Date().toLocaleString("vi-VN")}`);
+    return lines.join("\n");
+  }
+
+  function buildSmsHref(phoneRaw, message) {
+    const cleanPhone = String(phoneRaw || "").replace(/\s+/g, "");
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent || "");
+    const sep = isIOS ? "&" : "?";
+    return `sms:${cleanPhone}${sep}body=${encodeURIComponent(message)}`;
+  }
+
+  async function sendLeadToSeller(payload, formattedMsg) {
+    const notifyCfg = leadNotification || {};
+    const tasks = [];
+
+    if (notifyCfg.email) {
+      tasks.push(
+        fetch(`https://formsubmit.co/ajax/${encodeURIComponent(notifyCfg.email)}`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            _subject: `[Báo Giá Mới] ${payload.name} - ${payload.phone} (${payload.guests})`,
+            _template: "table",
+            _captcha: "false",
+            "Khách hàng": payload.name,
+            "SĐT / Zalo": payload.phone,
+            "Tour / Dịch vụ quan tâm": payload.destination || "Tư vấn tour / combo",
+            "Số lượng khách": payload.guests,
+            "Ngày đi / Ghi chú": payload.note || "Không có",
+            "Thời gian gửi": new Date().toLocaleString("vi-VN"),
+          }),
+        }).then((r) => {
+          if (!r.ok) throw new Error(`HTTP ${r.status}`);
+          return "email";
+        })
+      );
+    }
+
+    if (notifyCfg.webhookUrl) {
+      tasks.push(
+        fetch(notifyCfg.webhookUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...payload, message: formattedMsg, brand: brand.name }),
+        }).then((r) => {
+          if (!r.ok) throw new Error(`Webhook HTTP ${r.status}`);
+          return "webhook";
+        })
+      );
+    }
+
+    if (notifyCfg.telegramBotToken && notifyCfg.telegramChatId) {
+      tasks.push(
+        fetch(`https://api.telegram.org/bot${notifyCfg.telegramBotToken}/sendMessage`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            chat_id: notifyCfg.telegramChatId,
+            text: formattedMsg,
+          }),
+        }).then((r) => {
+          if (!r.ok) throw new Error(`Telegram HTTP ${r.status}`);
+          return "telegram";
+        })
+      );
+    }
+
+    if (tasks.length === 0) return { delivered: false, channels: [] };
+
+    const settled = await Promise.allSettled(tasks);
+    const channels = settled.filter((s) => s.status === "fulfilled").map((s) => s.value);
+    return { delivered: channels.length > 0, channels };
+  }
+
+  async function copyToClipboard(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      return false;
+    }
   }
 
   function bindEvents() {
@@ -389,6 +507,18 @@
       });
     });
 
+    $("modalZaloBtn").addEventListener("click", () => {
+      if (!selectedTour) return;
+      const dep = getDepartureLabel(selectedTour);
+      const optPart = selectedOption
+        ? ` | Gói: ${selectedOption.name} (${selectedOption.price})`
+        : ` | Giá: ${selectedTour.price}`;
+      const quickMsg = `Chào ${brand.name}, mình quan tâm: ${selectedTour.title} (KH: ${dep}${optPart}). Tư vấn giúp mình nhé!`;
+      copyToClipboard(quickMsg).then((ok) => {
+        if (ok) showToast("Đã copy tên tour! Dán vào Zalo để gửi nhanh nhé.");
+      });
+    });
+
     $("modalConsultBtn").addEventListener("click", () => {
       closeModal("tourModal");
       if (selectedTour && selectedOption) {
@@ -402,13 +532,78 @@
 
     $("stickyConsult").addEventListener("click", () => openConsultModal(""));
 
-    $("consultForm").addEventListener("submit", (e) => {
+    $("consultForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       const formData = new FormData(e.target);
-      const name = formData.get("name");
-      closeModal("consultModal");
+      const payload = {
+        name: String(formData.get("name") || "").trim(),
+        phone: String(formData.get("phone") || "").trim(),
+        destination: String(formData.get("destination") || "").trim(),
+        guests: String(formData.get("guests") || "").trim(),
+        note: String(formData.get("note") || "").trim(),
+      };
+
+      const submitBtn = $("consultSubmitBtn");
+      const origLabel = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Đang gửi yêu cầu...";
+
+      const formattedMsg = buildQuoteMessage(payload);
+      lastQuoteText = formattedMsg;
+
+      const [sendResult, copied] = await Promise.all([
+        sendLeadToSeller(payload, formattedMsg).catch(() => ({ delivered: false, channels: [] })),
+        copyToClipboard(formattedMsg),
+      ]);
+
+      submitBtn.disabled = false;
+      submitBtn.textContent = origLabel;
+
+      const statusEl = $("consultDeliveryStatus");
+      if (sendResult.delivered) {
+        statusEl.className = "consult-status";
+        statusEl.textContent =
+          "✅ Đã gửi yêu cầu báo giá về máy người bán! Bạn cũng có thể bấm Zalo hoặc SMS bên dưới để nhận báo giá ngay lập tức (nội dung đã được copy sẵn).";
+      } else {
+        statusEl.className = "consult-status warn";
+        statusEl.textContent =
+          "📩 Nội dung báo giá đã tạo sẵn! Hãy bấm nút Zalo hoặc SMS bên dưới để gửi thẳng về máy người bán (0936 806 488).";
+      }
+
+      $("consultSummaryBox").textContent = formattedMsg;
+      $("consultSendZalo").href = brand.zaloUrl;
+      $("consultSendSms").href = buildSmsHref(brand.hotline, formattedMsg);
+
+      $("consultForm").style.display = "none";
+      $("consultSuccess").style.display = "block";
       e.target.reset();
-      showToast(`Cảm ơn ${name}! Chúng tôi sẽ liên hệ ngay.`);
+
+      showToast(
+        sendResult.delivered
+          ? `Đã gửi yêu cầu của ${payload.name} về máy người bán!`
+          : copied
+          ? "Đã copy yêu cầu — bấm Zalo hoặc SMS để gửi ngay!"
+          : "Hãy bấm Zalo hoặc SMS để gửi về máy người bán!"
+      );
+    });
+
+    $("consultSendZalo").addEventListener("click", () => {
+      if (lastQuoteText) {
+        copyToClipboard(lastQuoteText).then((ok) => {
+          if (ok) showToast("Đã copy nội dung báo giá! Dán vào khung chat Zalo nhé.");
+        });
+      }
+    });
+
+    $("consultCopyBtn").addEventListener("click", async () => {
+      if (!lastQuoteText) return;
+      const ok = await copyToClipboard(lastQuoteText);
+      showToast(ok ? "Đã copy nội dung báo giá!" : "Hãy bôi đen khung nội dung để copy nhé!");
+    });
+
+    $("consultAgainBtn").addEventListener("click", () => {
+      $("consultSuccess").style.display = "none";
+      $("consultForm").style.display = "flex";
     });
 
     $("shareTopBtn").addEventListener("click", async () => {
@@ -435,7 +630,6 @@
   }
 
   renderProfile();
-  renderPromo();
   renderQuickLinks();
   renderCategories();
   renderTours();
