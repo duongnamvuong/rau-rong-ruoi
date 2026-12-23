@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-23T08:16:25.682Z"
+    "updatedAt": "2026-12-23T09:07:55.133Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -101,11 +101,11 @@
     "Vân Nam": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-6804abf804.jpg",
         "assets/covers/ai-china-ancient-snow.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg/960px-1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
