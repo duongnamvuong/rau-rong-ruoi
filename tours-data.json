@@ -1,5 +1,51 @@
 [
   {
+    "id": "zalo-c4f829696d",
+    "rawTitle": "🌿 🌿 🌿 Nghi Xương – Trương Gia Giới – Phượng Hoàng Cổ Trấn. 🌿🌿🌿",
+    "title": "Tour Nghi Xương – Trương Gia Giới – Phượng Hoàng Cổ Trấn (5N4Đ/6N5Đ)",
+    "location": "Trương Gia Giới",
+    "duration": "5N4Đ / 6N5Đ",
+    "departureDate": "26/12, 30/12",
+    "dealType": "",
+    "transport": "✈️ Máy bay",
+    "category": [
+      "china"
+    ],
+    "tag": "GIỜ CHÓT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "5.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/960px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+    "highlights": [
+      "Lộ trình: Nghi Xương - Trương Gia Giới - Phượng Hoàng Cổ Trấn",
+      "Phương tiện: Di chuyển bằng đường bay thẳng",
+      "Dịch vụ: Trọn gói, giá ưu đãi từ 5.990.000đ",
+      "Khởi hành: 26/12 và 30/12"
+    ],
+    "description": "Khám phá vẻ đẹp huyền bí của Phượng Hoàng Cổ Trấn và Trương Gia Giới bằng đường bay thẳng. Dịch vụ trọn gói, giá ưu đãi chỉ từ 5.990.000đ.",
+    "fullText": "🌿 🌿 🌿 Nghi Xương – Trương Gia Giới – Phượng Hoàng Cổ Trấn. 🌿🌿🌿\nSale SỐC ✈️ Tour đường bay - 5N4Đ & 6N5Đ\n📅 Khởi hành: 26/12, 30/12\n💰 Giá ưu đãi chỉ từ: 5.990.000đ/khách.\n💥 Lịch đẹp, giá đẹp, chỗ đẹp cần vào tên.\n☎☎ Hotline: Ms. Thơ - 0936 806 488",
+    "sourceGroup": "NỘI ĐỊA - CTV&ĐỐI TÁC - THIÊN THANH TRAVEL",
+    "senderName": "Thơ Thiên Thanh Travel",
+    "postedDate": "23/12/2026",
+    "postedTime": "11:40:08",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-23T04:40:08.262Z",
+    "expiresAt": "2026-12-30T16:59:59.999Z",
+    "aiPolished": true,
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/960px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Tianmen_38330-Zhangjiajie_%2849047525877%29.jpg/960px-Tianmen_38330-Zhangjiajie_%2849047525877%29.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "tourCode": "RR-033"
+  },
+  {
     "id": "zalo-44f4ab3177",
     "rawTitle": "❄️ CÁP NHĨ TÂN – TUYẾT HƯƠNG | THÁNG 01 & TẾT ÂM LỊCH 2027 ❄️",
     "title": "Tour Cáp Nhĩ Tân – Tuyết Hương (6N5Đ)",
@@ -2582,199 +2628,5 @@
     "departureDate": "Hằng ngày",
     "dealType": "",
     "tourCode": "RR-031"
-  },
-  {
-    "id": "zalo-121be0baed",
-    "rawTitle": "THIÊN THANH TRAVEL CẬP NHẬT TOUR NỘI ĐỊA LỄ/TẾT.",
-    "title": "Chùm 8 Tour Nội Địa Lễ/Tết – Hà Giang • Tà Xùa • Sapa",
-    "location": "Hà Giang",
-    "duration": "3N2Đ / 2N1Đ",
-    "transport": "🚌 Xe du lịch trọn gói (+1)",
-    "category": [
-      "domestic"
-    ],
-    "tag": "8 LỘ TRÌNH",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "1.250.000đ",
-    "hasMultipleOptions": true,
-    "optionCount": 8,
-    "options": [
-      {
-        "id": "opt-1",
-        "name": "Hà Giang Miền Đá Nở Hoa • 3N2Đ",
-        "route": "Hà Giang miền đá nở hoa 3n2d",
-        "location": "Hà Giang",
-        "category": [
-          "domestic"
-        ],
-        "duration": "3N2Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "2.890.000đ",
-        "schedule": "KH 25/12 (Lễ hội hoa mai anh đào) ==> 2.890k • KH 1/1 (Tết dương) => 3.190k • KH: 8,15,22,29/1 => 2.890k • Mùng 2,3 Tết âm lịch => 3.190k",
-        "details": [
-          "KH 25/12 (Lễ hội hoa mai anh đào) ==> 2.890k",
-          "KH 1/1 (Tết dương) => 3.190k",
-          "KH: 8,15,22,29/1 => 2.890k",
-          "Mùng 2,3 Tết âm lịch => 3.190k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg/960px-Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg"
-      },
-      {
-        "id": "opt-2",
-        "name": "Săn Mây Tà Xùa • 2N1Đ",
-        "route": "Săn mây Tà Xùa 2n1d",
-        "location": "Tà Xùa",
-        "category": [
-          "domestic"
-        ],
-        "duration": "2N1Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "1.890.000đ",
-        "schedule": "KH: 26/12 => 1.890k • KH : 1,2/1 => 2.090k (Tết Dương lịch) • KH : 9,16,23,30/1 => 1.890K • Mùng 2,3,4 Tết âm lịch => 2.090k",
-        "details": [
-          "KH: 26/12 => 1.890k",
-          "KH : 1,2/1 => 2.090k (Tết Dương lịch)",
-          "KH : 9,16,23,30/1 => 1.890K",
-          "Mùng 2,3,4 Tết âm lịch => 2.090k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg"
-      },
-      {
-        "id": "opt-3",
-        "name": "Mù Cang Chải Mùa Hoa Tớ Dày • 2N1Đ",
-        "route": "Mù Cang Chải mùa hoa tớ dày 2n1d",
-        "location": "Sapa",
-        "category": [
-          "domestic"
-        ],
-        "duration": "2N1Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "2.090.000đ",
-        "schedule": "Khởi hành:  26/12; 1,2/1: 2.090k",
-        "details": [
-          "Khởi hành:  26/12; 1,2/1: 2.090k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg"
-      },
-      {
-        "id": "opt-4",
-        "name": "Cao Bằng – Bắc Kạn • 3N2Đ",
-        "route": "Cao Bằng - Bắc Kan 3 ngày 2 đêm",
-        "location": "Hà Giang",
-        "category": [
-          "domestic"
-        ],
-        "duration": "3N2Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "3.090.000đ",
-        "schedule": "KH: 1/1 (Tết Dương lịch): 3.090k • KH: mùng 2,3 Tết: 3.090k",
-        "details": [
-          "KH: 1/1 (Tết Dương lịch): 3.090k",
-          "KH: mùng 2,3 Tết: 3.090k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/960px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg"
-      },
-      {
-        "id": "opt-5",
-        "name": "Sapa – Cát Cát – Fansipan • 2N1Đ (bus giường nằm)",
-        "route": "Sapa - Cát Cát  - Fansipan 2n1d (bus giường nằm)",
-        "location": "Sapa",
-        "category": [
-          "domestic"
-        ],
-        "duration": "2N1Đ",
-        "transport": "🚌 Xe giường nằm",
-        "price": "2.650.000đ",
-        "schedule": "KH hàng ngày ==> Giá từ 2.650k",
-        "details": [
-          "KH hàng ngày ==> Giá từ 2.650k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
-      },
-      {
-        "id": "opt-6",
-        "name": "Sapa – Cát Cát – Hàm Rồng – Fansipan • 3N2Đ (bus giường nằm)",
-        "route": "Sapa - Cát Cát - Hàm Rồng - Fansipan 3n2d (bus giường nằm)",
-        "location": "Sapa",
-        "category": [
-          "domestic"
-        ],
-        "duration": "3N2Đ",
-        "transport": "🚌 Xe giường nằm",
-        "price": "3.290.000đ",
-        "schedule": "KH: hàng ngày ==> Giá từ 3.290k",
-        "details": [
-          "KH: hàng ngày ==> Giá từ 3.290k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg"
-      },
-      {
-        "id": "opt-7",
-        "name": "Ninh Bình – Bái Đính – Tràng An • 1 Ngày",
-        "route": "Hà Nội - Ninh Bình - Bái Đình - Tràng An 1 ngày (1 ngày)",
-        "location": "Ninh Bình",
-        "category": [
-          "domestic"
-        ],
-        "duration": "1 Ngày",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "1.250.000đ",
-        "schedule": "✅ KH hằng ngày: 1.250k",
-        "details": [
-          "✅ KH hằng ngày: 1.250k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg"
-      },
-      {
-        "id": "opt-8",
-        "name": "Ninh Bình – Bái Đính – Tràng An – Hang Múa • 1 Ngày",
-        "route": "Hà Nội - Ninh Bình - Bái Đình - Tràng An - Hang Múa (1 ngày)",
-        "location": "Ninh Bình",
-        "category": [
-          "domestic"
-        ],
-        "duration": "1 Ngày",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "1.450.000đ",
-        "schedule": "✅ Kh: hằng ngày: 1.450k",
-        "details": [
-          "✅ Kh: hằng ngày: 1.450k"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg"
-      }
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg/960px-Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg",
-    "highlights": [
-      "Phương tiện: 🚌 Xe du lịch trọn gói (+1) • Thời gian: 3N2Đ / 2N1Đ",
-      "🌸 Hà Giang miền đá nở hoa 3n2d",
-      "KH 25/12 (Lễ hội hoa mai anh đào) ==> 2.890k",
-      "KH 1/1 (Tết dương) => 3.190k",
-      "KH: 8,15,22,29/1 => 2.890k"
-    ],
-    "description": "Gồm 8 lựa chọn hành trình (Hà Giang Miền Đá Nở Hoa; Săn Mây Tà Xùa; Mù Cang Chải Mùa Hoa Tớ Dày...), di chuyển bằng Xe du lịch trọn gói.",
-    "fullText": "THIÊN THANH TRAVEL CẬP NHẬT TOUR NỘI ĐỊA LỄ/TẾT.\n🌸 🌸 Hà Giang miền đá nở hoa 3n2d\n- KH 25/12 (Lễ hội hoa mai anh đào) ==> 2.890k\n- KH 1/1 (Tết dương) => 3.190k\n- KH: 8,15,22,29/1 => 2.890k\n- Mùng 2,3 Tết âm lịch => 3.190k\n⛅  ⛅ Săn mây Tà Xùa 2n1d\n- KH: 26/12 => 1.890k\n- KH : 1,2/1 => 2.090k (Tết Dương lịch)\n- KH : 9,16,23,30/1 => 1.890K\n- Mùng 2,3,4 Tết âm lịch => 2.090k\n🌸 🌸  Mù Cang Chải mùa hoa tớ dày 2n1d\n- Khởi hành:  26/12; 1,2/1: 2.090k\n🌸 🌸 Cao Bằng - Bắc Kan 3 ngày 2 đêm\nKH: 1/1 (Tết Dương lịch): 3.090k\nKH: mùng 2,3 Tết: 3.090k\n🌺 🌸   Sapa - Cát Cát  - Fansipan 2n1d (bus giường nằm)\n▶  KH hàng ngày ==> Giá từ 2.650k\n🧧 🧧 Sapa - Cát Cát - Hàm Rồng - Fansipan 3n2d (bus giường nằm)\n▶  KH: hàng ngày ==> Giá từ 3.290k\n🛑 Hà Nội - Ninh Bình - Bái Đình - Tràng An 1 ngày (1 ngày)\n✅ KH hằng ngày: 1.250k\n🛑 Hà Nội - Ninh Bình - Bái Đình - Tràng An - Hang Múa (1 ngày)\n✅ Kh: hằng ngày: 1.450k",
-    "sourceGroup": "NỘI ĐỊA - CTV&ĐỐI TÁC - THIÊN THANH TRAVEL",
-    "senderName": "Thơ Thiên Thanh Travel",
-    "postedDate": "22/12/2026",
-    "postedTime": "15:18:13",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-22T08:18:13.020Z",
-    "expiresAt": "2027-01-30T16:59:59.999Z",
-    "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg/960px-Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/960px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
-    "departureDate": "25/12, 26/12 (+4 ngày)",
-    "dealType": "",
-    "tourCode": "RR-032"
   }
 ]
