@@ -26,9 +26,9 @@ function replaceContacts(text, cfg) {
     ZALO_TOKEN
   );
 
-  // 2. Thay số điện thoại Việt Nam (03x, 05x, 07x, 08x, 09x, +84...)
+  // 2. Thay số điện thoại Việt Nam (03x, 05x, 07x, 08x, 09x, +84...) kể cả khi dính liền chữ/dấu ngoặc
   out = out.replace(
-    /(?:\+?84[\s.\-]*|0)(?:3|5|7|8|9)(?:[\s.\-]*\d){8}\b/g,
+    /(?<!\d)(?:\+?84[\s.\-]*|0)(?:3|5|7|8|9)(?:[\s.\-]*\d){8}(?!\d)/g,
     cfg.contactPhoneDisplay
   );
 
@@ -760,7 +760,32 @@ function detectCategoryAndLocation(
     return { location: bestHit.label, category: [bestHit.cat] };
   }
 
-  if (textLower.includes("trung quốc")) {
+  // Dự phòng khớp không dấu (VD: "WYNDHAM VEDANA NINH BINH" viết hoa không dấu -> vẫn nhận đúng "Ninh Bình")
+  const stripAccents = (s) =>
+    String(s || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/đ/g, "d");
+  const textAscii = stripAccents(textLower);
+  let bestAsciiHit = null;
+  for (const entry of locMap) {
+    const [kw, label, cat] = entry;
+    if (kw === "trung quốc" || kw.length < 5) continue;
+    const kwAscii = stripAccents(kw);
+    if (kwAscii.length < 5) continue;
+    const pos = textAscii.indexOf(kwAscii);
+    if (pos !== -1) {
+      if (!bestAsciiHit || pos < bestAsciiHit.pos || (pos === bestAsciiHit.pos && kwAscii.length > bestAsciiHit.kw.length)) {
+        bestAsciiHit = { pos, kw: kwAscii, label, cat };
+      }
+    }
+  }
+  if (bestAsciiHit) {
+    return { location: bestAsciiHit.label, category: [bestAsciiHit.cat] };
+  }
+
+  if (textLower.includes("trung quốc") || textAscii.includes("trung quoc")) {
     return { location: "Trung Quốc", category: ["china"] };
   }
 

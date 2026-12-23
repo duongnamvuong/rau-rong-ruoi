@@ -18,7 +18,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
+    "image": "assets/covers/tour-zalo-95fb166928.jpg",
     "highlights": [
       "Lộ trình: Seoul – Lotte World – Chùa Tào Khê – Khu trượt tuyết Elysian",
       "Phương tiện: Bay thẳng cùng Jeju Air (7C) hoặc Vietjet Air (WE)",
@@ -38,13 +38,15 @@
     "expiresAt": "2027-02-09T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-95fb166928.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
       "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/960px-NamsanTower_%28Cropped%29.jpeg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jeju_Island.jpg/960px-Jeju_Island.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
-    "tourCode": "RR-027"
+    "tourCode": "RR-027",
+    "aiCover": true
   },
   {
     "id": "zalo-d214a4427c",
@@ -65,7 +67,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg",
+    "image": "assets/covers/tour-zalo-d214a4427c.jpg",
     "highlights": [
       "Lộ trình: Osaka – Kyoto – Núi Phú Sĩ – Tokyo",
       "Phương tiện: Bay thẳng Vietnam Airlines",
@@ -85,6 +87,7 @@
     "expiresAt": "2027-02-26T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-d214a4427c.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg",
       "assets/covers/ai-international-blossom.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
@@ -92,7 +95,8 @@
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
-    "tourCode": "RR-049"
+    "tourCode": "RR-049",
+    "aiCover": true
   },
   {
     "id": "zalo-f9031c4aa2",
@@ -225,7 +229,7 @@
     "id": "zalo-33fde4fd2b",
     "rawTitle": "WYNDHAM VEDANA NINH BINH",
     "title": "Combo Nghỉ Dưỡng Wyndham Vedana Ninh Bình (Tết Dương Lịch)",
-    "location": "Hạ Long",
+    "location": "Ninh Bình",
     "duration": "Lịch trình linh hoạt",
     "departureDate": "02/01/2027",
     "dealType": "",
@@ -240,7 +244,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
     "highlights": [
       "Thời gian: 01/01 - 02/01/2027",
       "Hạng phòng: Deluxe, Family và Villa 4 phòng ngủ",
@@ -260,9 +264,9 @@
     "expiresAt": "2027-01-02T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Cat_Ba_town.JPG/960px-Cat_Ba_town.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg/960px-Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg/960px-M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "tourCode": "RR-047"

@@ -32,15 +32,48 @@ const IMAGE_MODELS = [
 const UA =
   "RoseRongRuoiTravelBot/1.0 (https://duongnamvuong.github.io/rau-rong-ruoi/; contact@roserongruoi.vn)";
 
-function loadApiKey() {
-  if (process.env.AI_API_KEY) return process.env.AI_API_KEY.trim();
-  if (process.env.GEMINI_API_KEY) return process.env.GEMINI_API_KEY.trim();
+const DEFAULT_COVER_PROMPT_TEMPLATE =
+  "Ultra-realistic cinematic wide 16:9 travel magazine cover photograph showcasing {destination} — {scene}. Golden hour sunlight, vibrant natural colors, crisp architectural and landscape details, inviting luxury travel atmosphere, shot on 24mm full-frame lens, National Geographic editorial style. Strictly NO text, NO letters, NO numbers, NO logo, NO watermark, NO collage, NO split frame.";
+
+let lastPollinationsCallAt = 0;
+
+function loadEnvVar(names) {
+  for (const name of names) {
+    if (process.env[name]) return process.env[name].trim();
+  }
   if (fs.existsSync(ENV_PATH)) {
     const content = fs.readFileSync(ENV_PATH, "utf8");
-    const m = content.match(/^(?:AI_API_KEY|GEMINI_API_KEY)\s*=\s*(.+)$/m);
-    if (m) return m[1].trim().replace(/^["']|["']$/g, "");
+    for (const name of names) {
+      const re = new RegExp(`^${name}\\s*=\\s*(.+)$`, "m");
+      const m = content.match(re);
+      if (m) return m[1].trim().replace(/^["']|["']$/g, "");
+    }
   }
   return "";
+}
+
+function loadApiKey() {
+  return loadEnvVar(["AI_API_KEY", "GEMINI_API_KEY"]);
+}
+
+function loadPollinationsKey() {
+  return loadEnvVar(["POLLINATIONS_API_KEY"]);
+}
+
+function isValidImageBuffer(buf) {
+  if (!Buffer.isBuffer(buf) || buf.length < 10240) return false;
+  // JPEG: FF D8 FF
+  if (buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return "jpg";
+  // PNG: 89 50 4E 47
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) return "png";
+  // WEBP: RIFF....WEBP
+  if (
+    buf.slice(0, 4).toString("ascii") === "RIFF" &&
+    buf.slice(8, 12).toString("ascii") === "WEBP"
+  ) {
+    return "webp";
+  }
+  return false;
 }
 
 function slugify(str) {
@@ -199,14 +232,113 @@ Trả về ĐÚNG 1 JSON:
 }
 
 /**
- * 3. TẠO ẢNH BÌA BẰNG AI (Google Gemini Image / Nano Banana API -> lưu vào assets/covers/ & media-catalog.json)
+ * Sinh prompt tạo ảnh bìa du lịch 16:9 bám sát từng tour cụ thể (dựa trên prompt mẫu cấu hình sẵn + Gemini Text API).
  */
-async function generateAICover({ destination, customPrompt = "", targetSlug = "" } = {}) {
-  const apiKey = loadApiKey();
-  if (!apiKey) {
-    throw new Error("Chưa có AI_API_KEY trong file .env");
+async function buildTourCoverPrompt(tour, cfg = {}) {
+  const aiCoverCfg = cfg.aiCover || {};
+  const template = String(aiCoverCfg.promptTemplate || DEFAULT_COVER_PROMPT_TEMPLATE).trim();
+  const destination = tour?.location || "Việt Nam";
+  const title = tour?.title || destination;
+  const desc = (tour?.description || "").slice(0, 260);
+  const highlights = Array.isArray(tour?.highlights) ? tour.highlights.slice(0, 4).join("; ") : "";
+
+  let scene = `iconic scenic landmark of ${destination}, seasonal travel atmosphere`;
+
+  if (loadApiKey()) {
+    try {
+      const promptReq = `You are a travel photography art director for "Rose Rong Ruổi".
+Read this Vietnamese tour summary and return ONLY 1 short English visual scene description (18-32 words, plain text, no quotes, no markdown, no text-in-image instructions) describing the single most iconic, breathtaking real-world landmark, season (winter snow, cherry blossoms, beach resort, ancient town, etc.), and lighting that best represents this specific trip:
+- Title: ${title}
+- Destination: ${destination}
+- Description: ${desc}
+- Highlights: ${highlights}`;
+      const { text } = await askGemini(promptReq, { temperature: 0.35 });
+      const cleaned = String(text || "")
+        .replace(/^["'`]+|["'`]+$/g, "")
+        .replace(/\r?\n+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (cleaned.length >= 15) {
+        scene = cleaned.slice(0, 220);
+      }
+    } catch {
+      // keep default scene fallback
+    }
   }
 
+  const finalPrompt = template
+    .replace(/\{destination\}/gi, destination)
+    .replace(/\{title\}/gi, title)
+    .replace(/\{scene\}/gi, scene)
+    .replace(/\s+/g, " ")
+    .trim();
+
+  return finalPrompt.slice(0, 420);
+}
+
+/**
+ * Dự phòng tạo ảnh AI trực tiếp qua Pollinations Flux (16:9, không logo) khi khóa Gemini ở gói Free Tier (HTTP 429).
+ */
+async function generateImageViaPollinations(prompt, { width = 1280, height = 720 } = {}) {
+  const polKey = loadPollinationsKey();
+  const seed = Math.floor(Math.random() * 2000000000) + 1;
+
+  // Khi dùng miễn phí không có key: Pollinations giới hạn 1 ảnh / 45 giây -> tự động giãn nhịp nếu gọi liên tiếp
+  if (!polKey && lastPollinationsCallAt > 0) {
+    const elapsed = Date.now() - lastPollinationsCallAt;
+    const waitMs = 46000 - elapsed;
+    if (waitMs > 0 && waitMs <= 46000) {
+      await new Promise((r) => setTimeout(r, waitMs));
+    }
+  }
+
+  const baseUrl = polKey
+    ? `https://gen.pollinations.ai/image/${encodeURIComponent(prompt)}?width=${width}&height=${height}&nologo=true&model=flux&seed=${seed}`
+    : `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=${width}&height=${height}&nologo=true&model=flux&seed=${seed}`;
+
+  const headers = { "User-Agent": UA };
+  if (polKey) headers.Authorization = `Bearer ${polKey}`;
+
+  for (let attempt = 0; attempt < 2; attempt++) {
+    lastPollinationsCallAt = Date.now();
+    try {
+      const res = await fetch(baseUrl, { headers, signal: AbortSignal.timeout(45000) });
+      const buf = Buffer.from(await res.arrayBuffer());
+      const ext = res.ok ? isValidImageBuffer(buf) : false;
+      if (ext) {
+        return { ok: true, buffer: buf, ext, source: polKey ? "pollinations-pro" : "pollinations-flux" };
+      }
+      // Nếu dính FREE_LIMIT yêu cầu đợi thêm vài giây -> đợi đúng số giây rồi thử lại 1 lần
+      if (res.status === 402 || res.status === 429) {
+        const errTxt = buf.toString("utf8");
+        const retryMatch = errTxt.match(/Retry after\s+(\d+)\s*s/i);
+        const retrySec = retryMatch ? Math.min(Number(retryMatch[1]) + 2, 50) : 0;
+        if (attempt === 0 && retrySec > 0) {
+          await new Promise((r) => setTimeout(r, retrySec * 1000));
+          continue;
+        }
+      }
+      break;
+    } catch {
+      break;
+    }
+  }
+  return { ok: false };
+}
+
+/**
+ * 3. TẠO ẢNH BÌA BẰNG AI (Google Gemini Image / Nano Banana API -> dự phòng Pollinations Flux AI -> lưu vào assets/covers/ & media-catalog.json)
+ */
+async function generateAICover({
+  destination,
+  customPrompt = "",
+  targetSlug = "",
+  width = 1280,
+  height = 720,
+  useGeminiImageFirst = true,
+  fallbackPollinations = true,
+} = {}) {
+  const apiKey = loadApiKey();
   fs.mkdirSync(COVERS_DIR, { recursive: true });
   const slug = targetSlug || `ai-${slugify(destination)}`;
 
@@ -214,59 +346,83 @@ async function generateAICover({ destination, customPrompt = "", targetSlug = ""
   let finalPrompt = customPrompt;
   let lookupInfo = null;
   if (!finalPrompt) {
-    lookupInfo = await lookupDestination(destination);
+    if (apiKey) {
+      lookupInfo = await lookupDestination(destination).catch(() => null);
+    }
     finalPrompt =
-      lookupInfo.aiCoverPrompt ||
-      `Cinematic wide 16:9 travel cover photography of ${destination}, dramatic golden hour lighting, ultra realistic National Geographic style, no text, no watermark`;
+      lookupInfo?.aiCoverPrompt ||
+      DEFAULT_COVER_PROMPT_TEMPLATE.replace(/\{destination\}/gi, destination || "Vietnam").replace(
+        /\{scene\}/gi,
+        `iconic scenic landmark of ${destination || "Vietnam"} at golden hour`
+      );
   }
 
   // Bước 2: Thử gọi trực tiếp các model tạo ảnh AI của Google (Gemini Flash Image / Nano Banana)
   let quotaBlocked = false;
-  for (const imgModel of IMAGE_MODELS) {
-    try {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${imgModel}:generateContent?key=${encodeURIComponent(
-        apiKey
-      )}`;
-      const res = await fetch(url, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ role: "user", parts: [{ text: finalPrompt }] }],
-          generationConfig: { responseModalities: ["TEXT", "IMAGE"] },
-        }),
-        signal: AbortSignal.timeout(35000),
-      });
+  if (apiKey && useGeminiImageFirst) {
+    for (const imgModel of IMAGE_MODELS) {
+      try {
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${imgModel}:generateContent?key=${encodeURIComponent(
+          apiKey
+        )}`;
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ role: "user", parts: [{ text: finalPrompt }] }],
+            generationConfig: { responseModalities: ["TEXT", "IMAGE"] },
+          }),
+          signal: AbortSignal.timeout(35000),
+        });
 
-      if (res.status === 429) {
-        quotaBlocked = true;
-        continue;
-      }
-      if (!res.ok) continue;
+        if (res.status === 429) {
+          quotaBlocked = true;
+          continue;
+        }
+        if (!res.ok) continue;
 
-      const data = await res.json();
-      const imgPart = (data?.candidates?.[0]?.content?.parts || []).find((p) => p.inlineData?.data);
-      if (imgPart) {
-        const mime = imgPart.inlineData.mimeType || "image/png";
-        const ext = mime.includes("jpeg") || mime.includes("jpg") ? "jpg" : "png";
-        const relPath = `assets/covers/${slug}.${ext}`;
-        const absPath = path.join(ROOT_DIR, relPath);
-        fs.writeFileSync(absPath, Buffer.from(imgPart.inlineData.data, "base64"));
-        registerCoverInCatalog(destination, relPath, lookupInfo);
-        return {
-          ok: true,
-          source: imgModel,
-          relativePath: relPath,
-          prompt: finalPrompt,
-        };
+        const data = await res.json();
+        const imgPart = (data?.candidates?.[0]?.content?.parts || []).find((p) => p.inlineData?.data);
+        if (imgPart) {
+          const buf = Buffer.from(imgPart.inlineData.data, "base64");
+          const validExt = isValidImageBuffer(buf);
+          if (!validExt) continue;
+          const relPath = `assets/covers/${slug}.${validExt}`;
+          const absPath = path.join(ROOT_DIR, relPath);
+          fs.writeFileSync(absPath, buf);
+          registerCoverInCatalog(destination, relPath, lookupInfo);
+          return {
+            ok: true,
+            source: imgModel,
+            relativePath: relPath,
+            prompt: finalPrompt,
+          };
+        }
+      } catch {
+        // try next image model
       }
-    } catch {
-      // try next image model
     }
   }
 
-  // Bước 3: Dự phòng thông minh khi khóa API ở gói Free chưa bật Billing cho endpoint Image (HTTP 429):
+  // Bước 3: Dự phòng AI Image Generator (Pollinations Flux) dùng chính prompt đã soạn từ Gemini
+  if (fallbackPollinations) {
+    const pol = await generateImageViaPollinations(finalPrompt, { width, height });
+    if (pol.ok && pol.buffer) {
+      const relPath = `assets/covers/${slug}.${pol.ext}`;
+      fs.writeFileSync(path.join(ROOT_DIR, relPath), pol.buffer);
+      registerCoverInCatalog(destination, relPath, lookupInfo);
+      return {
+        ok: true,
+        source: pol.source,
+        relativePath: relPath,
+        prompt: finalPrompt,
+      };
+    }
+  }
+
+  // Bước 4: Dự phòng cuối cùng nếu cả 2 endpoint tạo ảnh AI đều không sẵn sàng:
   // Dùng kết quả tra cứu AI (lookupInfo) để tải ảnh danh thắng 1280px thật về lưu cục bộ tại assets/covers/
-  if (!lookupInfo) {
+  if (!lookupInfo && apiKey) {
     lookupInfo = await lookupDestination(destination).catch(() => null);
   }
   if (lookupInfo && Array.isArray(lookupInfo.photos) && lookupInfo.photos.length > 0) {
@@ -275,7 +431,9 @@ async function generateAICover({ destination, customPrompt = "", targetSlug = ""
         const r = await fetch(photoUrl, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(12000) });
         if (r.ok) {
           const buf = Buffer.from(await r.arrayBuffer());
-          const relPath = `assets/covers/${slug}.jpg`;
+          const validExt = isValidImageBuffer(buf);
+          if (!validExt) continue;
+          const relPath = `assets/covers/${slug}.${validExt}`;
           fs.writeFileSync(path.join(ROOT_DIR, relPath), buf);
           registerCoverInCatalog(destination, relPath, lookupInfo);
           return {
@@ -298,9 +456,40 @@ async function generateAICover({ destination, customPrompt = "", targetSlug = ""
     quotaBlocked,
     prompt: finalPrompt,
     reason: quotaBlocked
-      ? "Khóa API đang ở gói Free Tier (quota model ảnh = 0, cần bật Billing trên Google AI Studio để vẽ ảnh trực tiếp)."
+      ? "Khóa API đang ở gói Free Tier (quota model ảnh = 0) và dự phòng tạo ảnh AI tạm bận."
       : "Không tạo được ảnh bìa.",
   };
+}
+
+/**
+ * Tự động tạo ảnh bìa AI riêng cho từng tour cụ thể dựa trên prompt cấu hình sẵn (tool-config.json -> aiCover)
+ * và lưu vào assets/covers/tour-<id>.jpg để gắn làm ảnh bìa trên Web Bio.
+ */
+async function generateTourAICover(tour, cfg = {}) {
+  const aiCoverCfg = cfg.aiCover || {};
+  if (aiCoverCfg.enabled === false) {
+    return { ok: false, skipped: true, reason: "aiCover disabled" };
+  }
+  const slug = `tour-${slugify(tour?.id || `${tour?.location || "tour"}-${Date.now()}`)}`;
+  // Nếu ảnh bìa AI cho đúng tour này đã tồn tại trên đĩa thì tái sử dụng ngay
+  for (const ext of ["jpg", "png", "webp"]) {
+    const rel = `assets/covers/${slug}.${ext}`;
+    const abs = path.join(ROOT_DIR, rel);
+    if (fs.existsSync(abs) && fs.statSync(abs).size >= 10240) {
+      return { ok: true, source: "cached-ai-cover", relativePath: rel, prompt: "" };
+    }
+  }
+
+  const prompt = await buildTourCoverPrompt(tour, cfg);
+  return generateAICover({
+    destination: tour?.location || "Việt Nam",
+    customPrompt: prompt,
+    targetSlug: slug,
+    width: Number(aiCoverCfg.width) || 1280,
+    height: Number(aiCoverCfg.height) || 720,
+    useGeminiImageFirst: aiCoverCfg.useGeminiImageFirst !== false,
+    fallbackPollinations: aiCoverCfg.fallbackPollinations !== false,
+  });
 }
 
 /**
@@ -372,9 +561,39 @@ async function runCli() {
     return;
   }
 
+  if (cmd === "cover-tour") {
+    const { syncToursToWeb } = require("./parser");
+    const cfg = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "tool-config.json"), "utf8"));
+    const toursPath = path.join(ROOT_DIR, "tours-data.json");
+    const tours = JSON.parse(fs.readFileSync(toursPath, "utf8"));
+    const limit = Math.max(1, Number(arg) || 3);
+    let updated = 0;
+    for (let i = 0; i < tours.length && updated < limit; i++) {
+      const t = tours[i];
+      if (t.image && t.image.startsWith("assets/covers/tour-")) continue;
+      console.log(`Đang tạo ảnh bìa AI cho [${t.tourCode || t.id}] "${t.title}"...`);
+      const res = await generateTourAICover(t, cfg);
+      if (res.ok && res.relativePath) {
+        t.image = res.relativePath;
+        t.aiCover = true;
+        t.gallery = [res.relativePath, ...(t.gallery || []).filter((g) => g !== res.relativePath)].slice(0, 8);
+        updated++;
+        console.log(`  ✓ Đã tạo ảnh bìa (${res.source}): ${res.relativePath}`);
+      } else {
+        console.warn(`  ✗ Chưa tạo được ảnh cho "${t.title}": ${res.reason || ""}`);
+      }
+    }
+    if (updated > 0) {
+      syncToursToWeb(tours, ROOT_DIR);
+      console.log(`Hoàn tất cập nhật ảnh bìa AI cho ${updated} tour vào tours-data.json & tours-data.js!`);
+    }
+    return;
+  }
+
   console.log("Cách dùng CLI AI của Rose Rong Ruổi:");
   console.log('  node ai-assistant.js lookup "<tên điểm đến>"   -> Tra cứu thông tin & ảnh thực tế bằng AI');
   console.log('  node ai-assistant.js cover "<tên điểm đến>"    -> Tạo ảnh bìa AI lưu vào assets/covers/');
+  console.log("  node ai-assistant.js cover-tour [số lượng]     -> Tạo ảnh bìa AI cho các tour mới nhất trên web");
   console.log("  node ai-assistant.js rewrite-all               -> Dùng Gemini AI biên tập lại toàn bộ tên & tóm tắt tour");
 }
 
@@ -386,10 +605,14 @@ if (require.main === module) {
 }
 
 module.exports = {
+  DEFAULT_COVER_PROMPT_TEMPLATE,
   loadApiKey,
   askGemini,
   lookupDestination,
   aiRewriteTour,
+  buildTourCoverPrompt,
+  isValidImageBuffer,
   generateAICover,
+  generateTourAICover,
   registerCoverInCatalog,
 };

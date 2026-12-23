@@ -11,7 +11,10 @@
     "sync:sheet": "node report-logger.js --sync-sheet",
     "ai:lookup": "node ai-assistant.js lookup",
     "ai:cover": "node ai-assistant.js cover",
+    "ai:cover-tour": "node ai-assistant.js cover-tour",
     "ai:rewrite": "node ai-assistant.js rewrite-all",
+    "tiktok:login": "node tiktok-poster.js --login",
+    "tiktok:check": "node tiktok-poster.js --check",
     "test": "node parser.test.js"
   },
   "dependencies": {

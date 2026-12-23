@@ -138,11 +138,11 @@ async function enrichTourMedia(tour, enableWebSearch = true) {
     offset > 0 ? [...baseImgs.slice(offset), ...baseImgs.slice(0, offset)] : baseImgs;
 
   const gallery = [];
-  // Nếu bài Zalo có sẵn ảnh thật từ Zalo (không phải ảnh mặc định cũ của Unsplash) thì ưu tiên đứng đầu
+  // Ưu tiên ảnh bìa AI riêng của tour (assets/covers/...) hoặc ảnh thật từ Zalo (không phải ảnh mặc định cũ của Unsplash)
   if (
     tour.image &&
-    tour.image.startsWith("https://") &&
-    !tour.image.includes("images.unsplash.com")
+    (tour.image.startsWith("assets/covers/") ||
+      (tour.image.startsWith("https://") && !tour.image.includes("images.unsplash.com")))
   ) {
     gallery.push(tour.image);
   }

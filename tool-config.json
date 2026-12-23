@@ -11,6 +11,27 @@
   ],
   "pollIntervalSeconds": 300,
   "autoGitPush": true,
+  "aiCover": {
+    "enabled": true,
+    "width": 1280,
+    "height": 720,
+    "useGeminiImageFirst": true,
+    "fallbackPollinations": true,
+    "promptTemplate": "Ultra-realistic 16:9 travel magazine cover photo of {scene}. Golden hour lighting, vibrant natural colors, luxury travel editorial style, National Geographic quality. No text, no watermark, no logo."
+  },
+  "tiktok": {
+    "enabled": true,
+    "handle": "@rose.rongruoi",
+    "chromeProfileName": "RoseRongRuoi",
+    "uploadUrl": "https://www.tiktok.com/tiktokstudio/upload?from=creator_center&tab=photo",
+    "bioText": "Chi tiết trong bio",
+    "autoSound": true,
+    "maxImagesPerPost": 35,
+    "maxPostsPerCycle": 5,
+    "delayBetweenPostsSeconds": 20,
+    "fallbackToWebGallery": false,
+    "headless": true
+  },
   "googleSheetId": "1E4nK4yS537l7NpVU2Ac1V-kF06_yricFZwfsH_XVkEU",
   "googleSheetWebhookUrl": "",
   "googleSheetViewUrl": "https://docs.google.com/spreadsheets/d/1E4nK4yS537l7NpVU2Ac1V-kF06_yricFZwfsH_XVkEU/edit",

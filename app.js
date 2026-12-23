@@ -1,12 +1,12 @@
 (function () {
   const { brand, stats, socials, quickLinks, categories, tours: defaultTours, leadNotification } = BIO_CONFIG;
-  const rawTours = Array.isArray(window.AUTO_TOURS) && window.AUTO_TOURS.length > 0
+  let rawTours = Array.isArray(window.AUTO_TOURS) && window.AUTO_TOURS.length > 0
     ? window.AUTO_TOURS
     : defaultTours;
 
-  function getActiveTours() {
+  function getActiveTours(sourceList = rawTours) {
     const now = Date.now();
-    return rawTours.filter((t) => {
+    return (sourceList || []).filter((t) => {
       if (t.status === "closed" || t.status === "expired") return false;
       if (t.expiresAt) {
         const exp = new Date(t.expiresAt).getTime();
@@ -14,6 +14,26 @@
       }
       return true;
     });
+  }
+
+  async function refreshToursLive() {
+    if (typeof window.fetch !== "function" || window.location.protocol === "file:") return;
+    try {
+      const res = await fetch(`tours-data.json?t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) return;
+      const fresh = await res.json();
+      if (!Array.isArray(fresh) || fresh.length === 0) return;
+      const nextActive = getActiveTours(fresh);
+      const prevSig = tours.map((t) => `${t.id}:${t.image || ""}:${t.title || ""}`).join("|");
+      const nextSig = nextActive.map((t) => `${t.id}:${t.image || ""}:${t.title || ""}`).join("|");
+      if (nextSig !== prevSig) {
+        rawTours = fresh;
+        tours = nextActive;
+        renderTours();
+      }
+    } catch {
+      // keep instant tours-data.js payload if offline
+    }
   }
 
   let tours = getActiveTours();
@@ -824,4 +844,5 @@
   renderCategories();
   renderTours();
   bindEvents();
+  refreshToursLive();
 })();

@@ -13,6 +13,15 @@ const {
 } = require("./parser");
 const { assignTourCodes, updateRealTimeReports } = require("./report-logger");
 const { enrichTourMedia } = require("./media-enricher");
+const {
+  buildTikTokCaption,
+  seedExistingToursIfNeeded,
+  isAlreadyPostedToTikTok,
+  markPostedToTikTok,
+  loadPostedState,
+} = require("./tiktok-poster");
+const { attachAdjacentGroupPhotos } = require("./zalo-monitor");
+const { isValidImageBuffer } = require("./ai-assistant");
 
 const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, "tool-config.json"), "utf8"));
 
@@ -164,8 +173,81 @@ assert.strictEqual(
   "Tour trọn gói thông thường không được nhận nhầm thành thanh lý phòng/vé"
 );
 
-Promise.all([reportPromise, enrichTourMedia(euTour, false)]).then(([, enriched]) => {
+// 9. Test tạo nội dung đăng TikTok: đổi SĐT (kể cả dính liền chữ) & luôn kèm "Chi tiết trong bio"
+const ttCaption = buildTikTokCaption(
+  parsed,
+  "TOUR ĐÀ LẠT 3N2Đ GIÁ 2.990K\nLiên hệ 0912345678zalo hoặc 0988.111.222 để giữ chỗ!",
+  cfg
+);
+assert(!ttCaption.includes("0912345678"), "Caption TikTok không được sót SĐT dính liền chữ");
+assert(!ttCaption.includes("0988.111.222"), "Caption TikTok không được sót SĐT đối tác");
+assert(ttCaption.includes("0936 806 488"), "Caption TikTok phải có SĐT mới 0936 806 488");
+assert(/chi tiết trong bio/i.test(ttCaption), 'Caption TikTok phải đính kèm chữ "Chi tiết trong bio"');
+
+// 10. Test ghép ảnh có sẵn trong nhóm Zalo (album gộp, ảnh gửi rời nhiều tấm, tin nhắn tách đôi, ảnh lazy-load)
+const sampleChat = [
+  { domIdx: 0, msgId: "bb_msg_id_1798011415106", msgTimestampMs: 1798011415106, sender: "Mai Lan", hasExplicitSender: true, text: "TOUR NHẬT BẢN MÙA ĐÔNG 5N4Đ BAY VIETNAM AIRLINES GIÁ 35.900.000đ KHỞI HÀNH 06/01", photoUrls: [] },
+  { domIdx: 1, msgId: "bb_msg_id_1798011416162", msgTimestampMs: 1798011416162, sender: "Mai Lan", hasExplicitSender: false, text: "🏡 SHIRAKAWAGO: Ngôi làng cổ tích nổi tiếng với những mái nhà tranh độc đáo!", photoUrls: [] },
+  { domIdx: 2, msgId: "bb_msg_id_1798011416486", msgTimestampMs: 1798011416486, sender: "Mai Lan", hasExplicitSender: false, text: "", photoUrls: ["blob:https://chat.zalo.me/img1", "blob:https://chat.zalo.me/img2"], hasPhotoContainer: true },
+  // 4 ảnh gửi rời trước bài text (kể cả lặp lại tên người gửi & 1 tấm lazy-load chưa kịp hiện img)
+  { domIdx: 3, msgId: "bb_msg_id_1798012001000", msgTimestampMs: 1798012001000, sender: "Thơ", hasExplicitSender: true, text: "", photoUrls: ["blob:https://chat.zalo.me/single1"], hasPhotoContainer: true },
+  { domIdx: 4, msgId: "bb_msg_id_1798012002000", msgTimestampMs: 1798012002000, sender: "Thơ", hasExplicitSender: true, text: "", photoUrls: [], hasPhotoContainer: true },
+  { domIdx: 5, msgId: "bb_msg_id_1798012003000", msgTimestampMs: 1798012003000, sender: "Thơ", hasExplicitSender: true, text: "", photoUrls: ["blob:https://chat.zalo.me/single3"], hasPhotoContainer: true },
+  { domIdx: 6, msgId: "bb_msg_id_1798012004000", msgTimestampMs: 1798012004000, sender: "Thơ", hasExplicitSender: false, text: "TOUR HẠ LONG DU THUYỀN 5 SAO TRỌN GÓI 2N1Đ GIÁ 1.990.000đ KHỞI HÀNH 28/12", photoUrls: [] },
+];
+const paired = attachAdjacentGroupPhotos(sampleChat, cfg);
+assert(paired[0].text.includes("SHIRAKAWAGO"), "Phải tự động gộp phần văn bản bị Zalo cắt đôi vào bài tour chính");
+assert.deepStrictEqual(paired[0].attachedPhotoDomIdxs, [2], "Bài text bị cắt đôi vẫn phải ghép được ảnh gửi ngay sau đoạn tiếp theo");
+assert.deepStrictEqual(paired[0].attachedPhotoMsgIds, ["bb_msg_id_1798011416486"], "Phải lưu msgId cố định của ảnh đính kèm");
+const haLongMsg = paired.find((m) => m.text.includes("HẠ LONG"));
+assert.deepStrictEqual(
+  haLongMsg.attachedPhotoDomIdxs,
+  [3, 4, 5],
+  "Phải gom đủ cả 3 ảnh gửi rời (kể cả khi lặp tên người gửi & ảnh lazy-load chưa kịp hiện img)"
+);
+
+// 10b. Test nhận diện địa danh viết hoa không dấu (WYNDHAM VEDANA NINH BINH -> Ninh Bình)
+const nbHotel = parseTourMessage(
+  {
+    text: "WYNDHAM VEDANA NINH BINH\nEm sẵn quỹ tết dương lịch 1,2/1/2027 giá phòng Deluxe 2400k/p/đêm",
+    groupName: "TOUR GIỜ CHÓT",
+  },
+  cfg,
+  now
+);
+assert.strictEqual(nbHotel.location, "Ninh Bình", "Phải nhận diện đúng Ninh Bình dù bài viết không dấu");
+
+// 10c. Test bộ kiểm tra ảnh AI hợp lệ (từ chối JSON lỗi, chấp nhận JPEG/PNG thật)
+assert.strictEqual(isValidImageBuffer(Buffer.from('{"status":402,"error":"FREE_LIMIT"}')), false, "Không được nhận JSON lỗi là file ảnh");
+const fakeJpeg = Buffer.alloc(12000, 0);
+fakeJpeg[0] = 0xff;
+fakeJpeg[1] = 0xd8;
+fakeJpeg[2] = 0xff;
+assert.strictEqual(isValidImageBuffer(fakeJpeg), "jpg", "Phải nhận diện đúng magic bytes JPEG hợp lệ");
+
+// 11. Test trạng thái chống đăng trùng TikTok & seed mốc tour cũ
+const tmpTtDir = path.join(__dirname, ".test-tiktok-state");
+fs.rmSync(tmpTtDir, { recursive: true, force: true });
+fs.mkdirSync(tmpTtDir, { recursive: true });
+const seeded = seedExistingToursIfNeeded([parsed], tmpTtDir);
+assert.strictEqual(isAlreadyPostedToTikTok(parsed, seeded), true, "Tour cũ trong mốc ban đầu không được đăng lại");
+assert.strictEqual(isAlreadyPostedToTikTok(cnTour, seeded), false, "Tour mới quét phải được phép đăng TikTok");
+markPostedToTikTok(cnTour, seeded, tmpTtDir, { imageCount: 3, imageSource: "group" });
+const reloaded = loadPostedState(tmpTtDir);
+assert.strictEqual(isAlreadyPostedToTikTok(cnTour, reloaded), true, "Tour đã đăng TikTok phải được lưu chống trùng");
+fs.rmSync(tmpTtDir, { recursive: true, force: true });
+
+Promise.all([
+  reportPromise,
+  enrichTourMedia(euTour, false),
+  enrichTourMedia({ ...euTour, image: "assets/covers/tour-custom-ai.jpg" }, false),
+]).then(([, enriched, enrichedAi]) => {
   assert(Array.isArray(enriched.gallery) && enriched.gallery.length >= 2, "Phải tự động có bộ sưu tập ảnh");
   assert(enriched.videoUrl && enriched.videoUrl.includes("youtube.com/embed"), "Phải tự động có video review");
-  console.log("✅ Tất cả test đổi SĐT/Zalo, Mã Tour RR-001, Google Sheets/CSV, phân loại VN/TQ/Châu Âu/Combo đều PASS!");
+  assert.strictEqual(
+    enrichedAi.image,
+    "assets/covers/tour-custom-ai.jpg",
+    "enrichTourMedia phải giữ nguyên ảnh bìa AI cục bộ (assets/covers/...) ở vị trí đầu tiên"
+  );
+  console.log("✅ Tất cả test đổi SĐT/Zalo, Mã Tour RR-001, Google Sheets/CSV, phân loại, ghép ảnh rời Zalo, ảnh bìa AI & TikTok Auto-Post đều PASS!");
 });
