@@ -1,5 +1,132 @@
 [
   {
+    "id": "zalo-f9031c4aa2",
+    "rawTitle": "🇨🇳 BẮC KINH – CHÙM TOUR BAY AIR CHINA | NHIỀU LỊCH ĐẸP, GIÁ HẤP DẪN",
+    "title": "Chùm 4 Tour Bắc Kinh – Yến tiệc cung đình (5N4Đ & 6N5Đ)",
+    "location": "Bắc Kinh",
+    "duration": "5N4Đ / 6N5Đ",
+    "departureDate": "02/01, 03/01, 05/01",
+    "dealType": "",
+    "transport": "✈️ Máy bay",
+    "category": [
+      "china"
+    ],
+    "tag": "4 LỘ TRÌNH",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "14.990.000đ",
+    "hasMultipleOptions": true,
+    "optionCount": 4,
+    "options": [
+      {
+        "id": "opt-1",
+        "name": "Bắc Kinh – Yến Tiệc Cung Đình – Trượt Tuyết • 5N4Đ",
+        "route": "BẮC KINH – YẾN TIỆC CUNG ĐÌNH – TRƯỢT TUYẾT",
+        "location": "Bắc Kinh",
+        "category": [
+          "china"
+        ],
+        "duration": "5N4Đ",
+        "transport": "✈️ Máy bay",
+        "price": "14.990.000đ",
+        "schedule": "Tháng 01: • Ngày 03, 21, 24, 27: 14.990.000đ (Có shopping) • Ngày 18: 18.990.000đ (No Shop)",
+        "details": [
+          "📅 Tháng 01:",
+          "Ngày 03, 21, 24, 27: 14.990.000đ (Có shopping)",
+          "Ngày 18: 18.990.000đ (No Shop)"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+      },
+      {
+        "id": "opt-2",
+        "name": "Bắc Kinh – Yến Tiệc Cung Đình – Công Viên Olympic Ngắm Hoa Anh Đào • 5N4Đ",
+        "route": "BẮC KINH – YẾN TIỆC CUNG ĐÌNH – CÔNG VIÊN OLYMPIC NGẮM HOA ANH ĐÀO",
+        "location": "Bắc Kinh",
+        "category": [
+          "china"
+        ],
+        "duration": "5N4Đ",
+        "transport": "✈️ Máy bay",
+        "price": "15.990.000đ",
+        "schedule": "Tháng 03: • Ngày 02, 05, 09, 15: 15.990.000đ (Có shopping) • Ngày 21: 18.990.000đ (No Shop)",
+        "details": [
+          "📅 Tháng 03:",
+          "Ngày 02, 05, 09, 15: 15.990.000đ (Có shopping)",
+          "Ngày 21: 18.990.000đ (No Shop)"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+      },
+      {
+        "id": "opt-3",
+        "name": "Bắc Kinh Mono – Cổ Bắc Thủy Trấn – Vạn Lý Trường Thành Tư Mã Đài – Yến Tiệc Cung Đình • ",
+        "route": "BẮC KINH MONO – CỔ BẮC THỦY TRẤN – VẠN LÝ TRƯỜNG THÀNH TƯ MÃ ĐÀI – YẾN TIỆC CUNG ĐÌNH – TH",
+        "location": "Bắc Kinh",
+        "category": [
+          "china"
+        ],
+        "duration": "6N5Đ",
+        "transport": "✈️ Máy bay",
+        "price": "16.990.000đ",
+        "schedule": "Tháng 12: • Ngày 20, 26: 16.990.000đ • Tháng 01: • Ngày 02, 12, 18: 16.990.000đ",
+        "details": [
+          "📅 Tháng 12:",
+          "Ngày 20, 26: 16.990.000đ",
+          "📅 Tháng 01:",
+          "Ngày 02, 12, 18: 16.990.000đ"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg"
+      },
+      {
+        "id": "opt-4",
+        "name": "Bắc Kinh Mono – Cổ Bắc Thủy Trấn – Vạn Lý Trường Thành Tư Mã Đài – Yến Tiệc Cung Đình • ",
+        "route": "BẮC KINH MONO – CỔ BẮC THỦY TRẤN – VẠN LÝ TRƯỜNG THÀNH TƯ MÃ ĐÀI – YẾN TIỆC CUNG ĐÌNH | 5N",
+        "location": "Bắc Kinh",
+        "category": [
+          "china"
+        ],
+        "duration": "5N4Đ",
+        "transport": "✈️ Máy bay",
+        "price": "15.990.000đ",
+        "schedule": "Tháng 12: • Ngày 27: 15.990.000đ • Ngày 30 (Tết Dương lịch): 17.990.000đ • Tháng 02:",
+        "details": [
+          "📅 Tháng 12:",
+          "Ngày 27: 15.990.000đ",
+          "Ngày 30 (Tết Dương lịch): 17.990.000đ",
+          "📅 Tháng 02:",
+          "Ngày 02, 14, 18, 23, 26: 15.990.000đ",
+          "Liên hệ: 0936 806 488 (zalo) - Lan Thiên Thanh Travel"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+    "highlights": [
+      "Lộ trình: Bắc Kinh, Cổ Bắc Thủy Trấn, Vạn Lý Trường Thành, Thiên Đàn.",
+      "Phương tiện: Bay thẳng hãng hàng không Air China.",
+      "Dịch vụ: Yến tiệc cung đình, tùy chọn tour No Shopping hoặc có mua sắm.",
+      "Khởi hành: Nhiều lịch đẹp từ tháng 12 đến tháng 03 năm sau."
+    ],
+    "description": "Khám phá thủ đô Bắc Kinh qua 4 hành trình bay Air China, trải nghiệm yến tiệc cung đình, trượt tuyết, ngắm hoa anh đào và check-in Vạn Lý Trường Thành.",
+    "fullText": "🇨🇳 BẮC KINH – CHÙM TOUR BAY AIR CHINA | NHIỀU LỊCH ĐẸP, GIÁ HẤP DẪN\nKhám phá thủ đô Bắc Kinh với những hành trình cực kỳ hấp dẫn: từ trải nghiệm trượt tuyết mùa đông, thưởng thức yến tiệc cung đình đến check-in Cổ Bắc Thủy Trấn, Vạn Lý Trường Thành và ngắm hoa anh đào mùa xuân. 🌸\n✈️ Hãng hàng không: AIR CHINA (CA)\n\n🌟 1. BẮC KINH – YẾN TIỆC CUNG ĐÌNH – TRƯỢT TUYẾT | 5N4Đ\n📅 Tháng 01:\nNgày 03, 21, 24, 27: 14.990.000đ (Có shopping)\nNgày 18: 18.990.000đ (No Shop)\n\n🌸 2. BẮC KINH – YẾN TIỆC CUNG ĐÌNH – CÔNG VIÊN OLYMPIC NGẮM HOA ANH ĐÀO | 5N4Đ\n📅 Tháng 03:\nNgày 02, 05, 09, 15: 15.990.000đ (Có shopping)\nNgày 21: 18.990.000đ (No Shop)\n\n🏮 3. BẮC KINH MONO – CỔ BẮC THỦY TRẤN – VẠN LÝ TRƯỜNG THÀNH TƯ MÃ ĐÀI – YẾN TIỆC CUNG ĐÌNH – THIÊN ĐÀN | 6N5Đ\n📅 Tháng 12:\nNgày 20, 26: 16.990.000đ\n📅 Tháng 01:\nNgày 02, 12, 18: 16.990.000đ\n\n✨ 4. BẮC KINH MONO – CỔ BẮC THỦY TRẤN – VẠN LÝ TRƯỜNG THÀNH TƯ MÃ ĐÀI – YẾN TIỆC CUNG ĐÌNH | 5N4Đ\n📅 Tháng 12:\nNgày 27: 15.990.000đ\nNgày 30 (Tết Dương lịch): 17.990.000đ\n📅 Tháng 02:\nNgày 02, 14, 18, 23, 26: 15.990.000đ\n️Liên hệ: 0936 806 488 (zalo) - Lan Thiên Thanh Travel",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
+    "postedDate": "23/12/2026",
+    "postedTime": "14:00",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-23T07:01:23.949Z",
+    "expiresAt": "2026-12-30T07:01:23.949Z",
+    "aiPolished": true,
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "tourCode": "RR-048"
+  },
+  {
     "id": "zalo-33fde4fd2b",
     "rawTitle": "WYNDHAM VEDANA NINH BINH",
     "title": "Combo Nghỉ Dưỡng Wyndham Vedana Ninh Bình (Tết Dương Lịch)",
@@ -2741,90 +2868,5 @@
     "departureDate": "06/02, 07/02 (+2 ngày)",
     "dealType": "",
     "tourCode": "RR-027"
-  },
-  {
-    "id": "zalo-a047f1d6c9",
-    "rawTitle": "🇨🇳🔥 BẮC KINH SIÊU KÍCH CẦU – GIÁ CHỈ TỪ 13.990K! 🔥",
-    "title": "Tour Bắc Kinh – Cố Cung – Vạn Lý Trường Thành (4N3Đ / 5N4Đ)",
-    "location": "Bắc Kinh",
-    "duration": "4N3Đ / 5N4Đ",
-    "transport": "🚌 Xe du lịch trọn gói",
-    "category": [
-      "china"
-    ],
-    "tag": "2 LỘ TRÌNH",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "13.990.000đ",
-    "hasMultipleOptions": true,
-    "optionCount": 2,
-    "options": [
-      {
-        "id": "opt-1",
-        "name": "Bắc Kinh – Cố Cung – Vạn Lý Trường Thành – Thiên Đàn 3 Đêm Khách Sạn • 4N3Đ",
-        "route": "HÀ NỘI – BẮC KINH – CỐ CUNG – VẠN LÝ TRƯỜNG THÀNH – THIÊN ĐÀN",
-        "location": "Bắc Kinh",
-        "category": [
-          "china"
-        ],
-        "duration": "4N3Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "13.990.000đ",
-        "schedule": "Tháng 12: • Ngày 22, 29: 13.990K // 14.990K",
-        "details": [
-          "📅 Tháng 12:",
-          "Ngày 22, 29: 13.990K // 14.990K"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
-      },
-      {
-        "id": "opt-2",
-        "name": "Bắc Kinh – Cố Cung – Vạn Lý Trường Thành – Thiên Đàn 4 Đêm Khách Sạn • 5N4Đ",
-        "route": "HÀ NỘI – BẮC KINH – CỐ CUNG – VẠN LÝ TRƯỜNG THÀNH – THIÊN ĐÀN",
-        "location": "Bắc Kinh",
-        "category": [
-          "china"
-        ],
-        "duration": "5N4Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "14.990.000đ",
-        "schedule": "Tháng 12: • Ngày 27: 14.990K // 15.990K (No Shop) • Ngày 27: 15.990K // 16.990K (No Shop) • Ngày 30: 16.990K",
-        "details": [
-          "📅 Tháng 12:",
-          "Ngày 27: 14.990K // 15.990K (No Shop)",
-          "Ngày 27: 15.990K // 16.990K (No Shop)",
-          "Ngày 30: 16.990K"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
-      }
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg",
-    "highlights": [
-      "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 4N3Đ / 5N4Đ",
-      "Một hành trình khám phá thủ đô Trung Hoa với những công trình lịch sử nổi tiếng thế giới: Cố Cung, Vạn Lý Trường Thành, Thiên Đàn...",
-      "Đặc biệt có 2 chương trình NO SHOP & SHOPPING, nhiều lựa chọn với mức tài chính cực hấp dẫn!",
-      "1. HÀ NỘI – BẮC KINH – CỐ CUNG – VẠN LÝ TRƯỜNG THÀNH – THIÊN ĐÀN | 4N3Đ  (3 đêm khách sạn)",
-      "Ngày 22, 29: 13.990K // 14.990K"
-    ],
-    "description": "Gồm 2 lựa chọn hành trình (Bắc Kinh – Cố Cung – Vạn Lý Trường Thành – Thiên Đàn 3 Đêm Khách Sạn; Bắc Kinh – Cố Cung – Vạn Lý Trường Thành – Thiên Đàn 4 Đêm Khách Sạn), di chuyển bằng Xe du lịch trọn gói. Điểm nhấn: cam kết No Shopping.",
-    "fullText": "🇨🇳🔥 BẮC KINH SIÊU KÍCH CẦU – GIÁ CHỈ TỪ 13.990K! 🔥\n🏯 Một hành trình khám phá thủ đô Trung Hoa với những công trình lịch sử nổi tiếng thế giới: Cố Cung, Vạn Lý Trường Thành, Thiên Đàn...\nĐặc biệt có 2 chương trình NO SHOP & SHOPPING, nhiều lựa chọn với mức tài chính cực hấp dẫn!\n\n🌸 1. HÀ NỘI – BẮC KINH – CỐ CUNG – VẠN LÝ TRƯỜNG THÀNH – THIÊN ĐÀN | 4N3Đ  (3 đêm khách sạn)\n📅 Tháng 12:\nNgày 22, 29: 13.990K // 14.990K\n\n🏮 2. HÀ NỘI – BẮC KINH – CỐ CUNG – VẠN LÝ TRƯỜNG THÀNH – THIÊN ĐÀN | 5N4Đ (4 đêm khách sạn)\n📅 Tháng 12:\nNgày 27: 14.990K // 15.990K (No Shop)\nNgày 27: 15.990K // 16.990K (No Shop)\nNgày 30: 16.990K\n\n✨ ĐI BẮC KINH – NHẤT ĐỊNH PHẢI MỘT LẦN GHÉ THĂM:\n🏯 Cố Cung – quần thể cung điện hoàng gia nguy nga.\n🧱 Vạn Lý Trường Thành – kỳ quan kiến trúc nổi tiếng thế giới.\n⛩️ Thiên Đàn – công trình văn hóa, lịch sử đặc sắc.\n📸 Khám phá vẻ đẹp cổ kính xen lẫn nhịp sống hiện đại của thủ đô Bắc Kinh.\n\n💥 Giá kích cầu cực kì tốt, nhiều ngày khởi hành để lựa chọn. Anh chị em đang muốn đi Trung Quốc mà chưa biết chọn tour nào thì cứ mạnh dạn chọn Bắc Kinh bên em nha, hành trình rất đáng cân nhắc và đồng hành ạ!",
-    "sourceGroup": "NỘI ĐỊA - CTV&ĐỐI TÁC - THIÊN THANH TRAVEL",
-    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
-    "postedDate": "22/12/2026",
-    "postedTime": "15:18:13",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-22T08:18:13.020Z",
-    "expiresAt": "2026-12-29T08:18:13.020Z",
-    "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "departureDate": "22/12, 27/12, 29/12",
-    "dealType": "",
-    "tourCode": "RR-028"
   }
 ]
