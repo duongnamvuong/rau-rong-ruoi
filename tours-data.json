@@ -1420,7 +1420,7 @@
           "🇰🇷 THÁNG 2/2027:  TẾT RỘN RÀNG",
           "✅ 03,04 - 17.990K - BAY WE - 27,28 TẾT"
         ],
-        "image": "assets/covers/tour-zalo-95fb166928.jpg"
+        "image": "assets/covers/tour-zalo-973a68cbd9.jpg"
       },
       {
         "id": "opt-2",
@@ -1442,10 +1442,10 @@
           "✅ 05 - 24.990K - BAY VJ - 29 TẾT",
           "✅ 20 - 18.990K - BAY VNA"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
+        "image": "assets/covers/tour-zalo-95fb166928.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/960px-NamsanTower_%28Cropped%29.jpeg",
+    "image": "assets/covers/tour-zalo-973a68cbd9.jpg",
     "highlights": [
       "Lộ trình: Seoul - Nami - Everland hoặc Busan - Seoul - Nami.",
       "Phương tiện: Bay hàng không quốc tế (VNA, WE, 9G, VJ, SUN).",
@@ -1464,12 +1464,13 @@
     "createdAt": "2026-12-25T05:54:36.159Z",
     "expiresAt": "2027-01-01T05:54:36.159Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/960px-NamsanTower_%28Cropped%29.jpeg",
-      "assets/covers/tour-zalo-95fb166928.jpg",
+      "assets/covers/tour-zalo-973a68cbd9.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/960px-NamsanTower_%28Cropped%29.jpeg",
+      "assets/covers/tour-zalo-95fb166928.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "tourCode": "RR-061"
@@ -1493,7 +1494,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG",
+    "image": "assets/covers/tour-zalo-0faf25bd0b.jpg",
     "highlights": [
       "Lộ trình: Tham quan các đồi chè và thung lũng hoa mận",
       "Phương tiện: Ô tô đưa đón chất lượng suốt hành trình",
@@ -1512,8 +1513,9 @@
     "createdAt": "2026-12-25T05:54:36.159Z",
     "expiresAt": "2027-01-01T05:54:36.159Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
+      "assets/covers/tour-zalo-0faf25bd0b.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
     ],
     "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",

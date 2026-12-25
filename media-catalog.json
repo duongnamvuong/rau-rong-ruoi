@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-25T12:53:59.345Z"
+    "updatedAt": "2026-12-25T13:03:56.611Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -284,6 +284,7 @@
     "Mộc Châu": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-0faf25bd0b.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
@@ -311,6 +312,7 @@
     "Hàn Quốc": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-973a68cbd9.jpg",
         "assets/covers/tour-zalo-95fb166928.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
