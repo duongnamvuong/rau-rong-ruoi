@@ -1298,7 +1298,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
+    "image": "assets/covers/tour-zalo-58d647a365.jpg",
     "highlights": [
       "Lộ trình: Côn Minh – Kiệu Tử Tuyết Sơn – Hồ Điền Trì.",
       "Di chuyển: Tàu cao tốc Charter hiện đại, đường bộ.",
@@ -1317,12 +1317,13 @@
     "createdAt": "2026-12-25T06:15:11.415Z",
     "expiresAt": "2026-12-31T16:59:59.999Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg",
+      "assets/covers/tour-zalo-58d647a365.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-068"
@@ -1346,7 +1347,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Three_Pagodas_of_the_Chongsheng_Temple.jpg/960px-Three_Pagodas_of_the_Chongsheng_Temple.jpg",
+    "image": "assets/covers/tour-zalo-c76dce0cbe.jpg",
     "highlights": [
       "Lộ trình: Côn Minh – Đại Lý – Hồ Điền Trì",
       "Di chuyển: Tàu cao tốc Trung Quốc",
@@ -1365,8 +1366,9 @@
     "createdAt": "2026-12-25T06:15:11.415Z",
     "expiresAt": "2026-12-31T16:59:59.999Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
+      "assets/covers/tour-zalo-c76dce0cbe.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Three_Pagodas_of_the_Chongsheng_Temple.jpg/960px-Three_Pagodas_of_the_Chongsheng_Temple.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_02.jpg/960px-%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_02.jpg",

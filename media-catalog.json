@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-25T12:33:57.559Z"
+    "updatedAt": "2026-12-25T12:47:52.173Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -76,6 +76,7 @@
     "Đại Lý": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-c76dce0cbe.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Three_Pagodas_of_the_Chongsheng_Temple.jpg/960px-Three_Pagodas_of_the_Chongsheng_Temple.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
@@ -86,6 +87,7 @@
     "Kiệu Tử Sơn": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-58d647a365.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG",
