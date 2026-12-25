@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-25T12:47:52.173Z"
+    "updatedAt": "2026-12-25T12:53:59.345Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -46,6 +46,7 @@
     "Cửu Trại Câu": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-446591571b.jpg",
         "assets/covers/tour-zalo-8899c1d795.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
@@ -109,6 +110,7 @@
     "Vân Nam": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-af0a34578e.jpg",
         "assets/covers/tour-zalo-4476843357.jpg",
         "assets/covers/tour-zalo-6804abf804.jpg",
         "assets/covers/ai-china-ancient-snow.jpg",

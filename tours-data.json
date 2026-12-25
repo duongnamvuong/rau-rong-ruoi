@@ -1139,7 +1139,7 @@
           "📅 30/12/2026 (Tết Dương)",
           "💰 Giá chỉ 20.990K"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
+        "image": "assets/covers/tour-zalo-446591571b.jpg"
       },
       {
         "id": "opt-2",
@@ -1159,7 +1159,7 @@
           "📅 06/01/2027",
           "💰 Giá chỉ từ 15.990K"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg"
+        "image": "assets/covers/tour-zalo-8899c1d795.jpg"
       },
       {
         "id": "opt-3",
@@ -1179,7 +1179,7 @@
           "📅 13/01/2027; 05/02/2027 (29 Tết)",
           "💰 Giá chỉ từ 19.990K"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
       },
       {
         "id": "opt-4",
@@ -1201,10 +1201,10 @@
           "📩 Lịch khởi hành đã có, chọn ngay hành trình phù hợp và inbox em để được tư vấn chi tiết nhé!",
           "#CuuTraiCau #ThanhDo #GiaCoSon #DuLichTrungQuoc"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+    "image": "assets/covers/tour-zalo-446591571b.jpg",
     "highlights": [
       "Lộ trình: Thành Đô – Cửu Trại Câu – Đô Giang Yển – Gia Cô Sơn",
       "Phương tiện: Bay thẳng Sichuan Airlines, trải nghiệm tàu cao tốc",
@@ -1224,12 +1224,15 @@
     "expiresAt": "2027-03-31T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+      "assets/covers/tour-zalo-446591571b.jpg",
+      "assets/covers/tour-zalo-8899c1d795.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-072"
+    "tourCode": "RR-072",
+    "aiCover": true
   },
   {
     "id": "zalo-af0a34578e",
@@ -1250,7 +1253,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
+    "image": "assets/covers/tour-zalo-af0a34578e.jpg",
     "highlights": [
       "Lộ trình đa dạng: Côn Minh, Lệ Giang, Đại Lý, Shangrila",
       "Di chuyển bằng xe du lịch chất lượng cao từ Hà Nội",
@@ -1269,12 +1272,13 @@
     "createdAt": "2026-12-25T06:15:11.415Z",
     "expiresAt": "2027-02-15T16:59:59.999Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
+      "assets/covers/tour-zalo-af0a34578e.jpg",
       "assets/covers/tour-zalo-4476843357.jpg",
       "assets/covers/tour-zalo-6804abf804.jpg",
-      "assets/covers/ai-china-ancient-snow.jpg"
+      "assets/covers/ai-china-ancient-snow.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-067"
