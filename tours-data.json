@@ -1,5 +1,201 @@
 [
   {
+    "id": "zalo-faafccf930",
+    "rawTitle": "Rose Rong Ruổi CẬP NHẬT TOUR NỘI ĐỊA LỄ/TẾT.",
+    "title": "Chùm 8 Tour Đông Bắc - Tây Bắc - Ninh Bình Lễ Tết (1-3 Ngày)",
+    "location": "Hà Giang",
+    "duration": "3N2Đ / 2N1Đ",
+    "departureDate": "25/12, 26/12 (+4 ngày)",
+    "dealType": "",
+    "transport": "🚌 Xe du lịch trọn gói (+1)",
+    "category": [
+      "domestic"
+    ],
+    "tag": "8 LỘ TRÌNH",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "1.250.000đ",
+    "hasMultipleOptions": true,
+    "optionCount": 8,
+    "options": [
+      {
+        "id": "opt-1",
+        "name": "Hà Giang Miền Đá Nở Hoa • 3N2Đ",
+        "route": "Hà Giang miền đá nở hoa 3n2d",
+        "location": "Hà Giang",
+        "category": [
+          "domestic"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "2.890.000đ",
+        "schedule": "KH 25/12 (Lễ hội hoa mai anh đào) ==> 2.890k • KH 1/1 (Tết dương) => 3.190k • KH: 8,15,22,29/1 => 2.890k • Mùng 2,3 Tết âm lịch => 3.190k",
+        "details": [
+          "KH 25/12 (Lễ hội hoa mai anh đào) ==> 2.890k",
+          "KH 1/1 (Tết dương) => 3.190k",
+          "KH: 8,15,22,29/1 => 2.890k",
+          "Mùng 2,3 Tết âm lịch => 3.190k"
+        ],
+        "image": "assets/covers/tour-zalo-faafccf930.jpg"
+      },
+      {
+        "id": "opt-2",
+        "name": "Săn Mây Tà Xùa • 2N1Đ",
+        "route": "Săn mây Tà Xùa 2n1d",
+        "location": "Tà Xùa",
+        "category": [
+          "domestic"
+        ],
+        "duration": "2N1Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "1.890.000đ",
+        "schedule": "KH: 26/12 => 1.890k • KH : 1,2/1 => 2.090k (Tết Dương lịch) • KH : 9,16,23,30/1 => 1.890K • Mùng 2,3,4 Tết âm lịch => 2.090k",
+        "details": [
+          "KH: 26/12 => 1.890k",
+          "KH : 1,2/1 => 2.090k (Tết Dương lịch)",
+          "KH : 9,16,23,30/1 => 1.890K",
+          "Mùng 2,3,4 Tết âm lịch => 2.090k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg"
+      },
+      {
+        "id": "opt-3",
+        "name": "Mù Cang Chải Mùa Hoa Tớ Dày • 2N1Đ",
+        "route": "Mù Cang Chải mùa hoa tớ dày 2n1d",
+        "location": "Mù Cang Chải",
+        "category": [
+          "domestic"
+        ],
+        "duration": "2N1Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "2.090.000đ",
+        "schedule": "Khởi hành:  26/12; 1,2/1: 2.090k",
+        "details": [
+          "Khởi hành:  26/12; 1,2/1: 2.090k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
+      },
+      {
+        "id": "opt-4",
+        "name": "Cao Bằng – Bắc Kạn • 3N2Đ",
+        "route": "Cao Bằng - Bắc Kan 3 ngày 2 đêm",
+        "location": "Hà Giang",
+        "category": [
+          "domestic"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "3.090.000đ",
+        "schedule": "KH: 1/1 (Tết Dương lịch): 3.090k • KH: mùng 2,3 Tết: 3.090k",
+        "details": [
+          "KH: 1/1 (Tết Dương lịch): 3.090k",
+          "KH: mùng 2,3 Tết: 3.090k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/960px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg"
+      },
+      {
+        "id": "opt-5",
+        "name": "Sapa – Cát Cát – Fansipan • 2N1Đ (bus giường nằm)",
+        "route": "Sapa - Cát Cát  - Fansipan 2n1d (bus giường nằm)",
+        "location": "Sapa",
+        "category": [
+          "domestic"
+        ],
+        "duration": "2N1Đ",
+        "transport": "🚌 Xe giường nằm",
+        "price": "2.650.000đ",
+        "schedule": "KH hàng ngày ==> Giá từ 2.650k",
+        "details": [
+          "KH hàng ngày ==> Giá từ 2.650k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
+      },
+      {
+        "id": "opt-6",
+        "name": "Sapa – Cát Cát – Hàm Rồng – Fansipan • 3N2Đ (bus giường nằm)",
+        "route": "Sapa - Cát Cát - Hàm Rồng - Fansipan 3n2d (bus giường nằm)",
+        "location": "Sapa",
+        "category": [
+          "domestic"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe giường nằm",
+        "price": "3.290.000đ",
+        "schedule": "KH: hàng ngày ==> Giá từ 3.290k",
+        "details": [
+          "KH: hàng ngày ==> Giá từ 3.290k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg"
+      },
+      {
+        "id": "opt-7",
+        "name": "Ninh Bình – Bái Đính – Tràng An • 1 Ngày",
+        "route": "Hà Nội - Ninh Bình - Bái Đình - Tràng An 1 ngày (1 ngày)",
+        "location": "Ninh Bình",
+        "category": [
+          "domestic"
+        ],
+        "duration": "1 Ngày",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "1.250.000đ",
+        "schedule": "✅ KH hằng ngày: 1.250k",
+        "details": [
+          "✅ KH hằng ngày: 1.250k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg"
+      },
+      {
+        "id": "opt-8",
+        "name": "Ninh Bình – Bái Đính – Tràng An – Hang Múa • 1 Ngày",
+        "route": "Hà Nội - Ninh Bình - Bái Đình - Tràng An - Hang Múa (1 ngày)",
+        "location": "Ninh Bình",
+        "category": [
+          "domestic"
+        ],
+        "duration": "1 Ngày",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "1.450.000đ",
+        "schedule": "✅ Kh: hằng ngày: 1.450k",
+        "details": [
+          "✅ Kh: hằng ngày: 1.450k"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg/960px-M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg"
+      }
+    ],
+    "image": "assets/covers/tour-zalo-faafccf930.jpg",
+    "highlights": [
+      "Lộ trình đa dạng: Hà Giang, Tà Xùa, Mù Cang Chải, Sapa, Cao Bằng, Ninh Bình.",
+      "Phương tiện: Xe giường nằm đời mới, đưa đón thuận tiện theo lịch trình.",
+      "Dịch vụ: Bao gồm lưu trú, vé tham quan, hướng dẫn viên chuyên nghiệp.",
+      "Khởi hành: Lịch linh hoạt hàng ngày, dịp Tết Dương lịch và Tết Nguyên đán."
+    ],
+    "description": "Khám phá vẻ đẹp hùng vĩ miền Bắc qua các hành trình Hà Giang, Tà Xùa, Sapa, Cao Bằng và Ninh Bình. Dịch vụ trọn gói, xe giường nằm chất lượng cao.",
+    "fullText": "Rose Rong Ruổi CẬP NHẬT TOUR NỘI ĐỊA LỄ/TẾT.\n🌸 🌸 Hà Giang miền đá nở hoa 3n2d\n- KH 25/12 (Lễ hội hoa mai anh đào) ==> 2.890k\n- KH 1/1 (Tết dương) => 3.190k\n- KH: 8,15,22,29/1 => 2.890k\n- Mùng 2,3 Tết âm lịch => 3.190k\n⛅  ⛅ Săn mây Tà Xùa 2n1d\n- KH: 26/12 => 1.890k\n- KH : 1,2/1 => 2.090k (Tết Dương lịch)\n- KH : 9,16,23,30/1 => 1.890K\n- Mùng 2,3,4 Tết âm lịch => 2.090k\n🌸 🌸  Mù Cang Chải mùa hoa tớ dày 2n1d\n- Khởi hành:  26/12; 1,2/1: 2.090k\n🌸 🌸 Cao Bằng - Bắc Kan 3 ngày 2 đêm\nKH: 1/1 (Tết Dương lịch): 3.090k\nKH: mùng 2,3 Tết: 3.090k\n🌺 🌸   Sapa - Cát Cát  - Fansipan 2n1d (bus giường nằm)\n▶  KH hàng ngày ==> Giá từ 2.650k\n🧧 🧧 Sapa - Cát Cát - Hàm Rồng - Fansipan 3n2d (bus giường nằm)\n▶  KH: hàng ngày ==> Giá từ 3.290k\n🛑 Hà Nội - Ninh Bình - Bái Đình - Tràng An 1 ngày (1 ngày)\n✅ KH hằng ngày: 1.250k\n🛑 Hà Nội - Ninh Bình - Bái Đình - Tràng An - Hang Múa (1 ngày)\n✅ Kh: hằng ngày: 1.450k",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Thơ Thiên Thanh Travel",
+    "postedDate": "25/12/2026",
+    "postedTime": "19:07:02",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-25T12:07:02.098Z",
+    "expiresAt": "2027-01-30T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-faafccf930.jpg",
+      "assets/covers/tour-zalo-f86efab4d4.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg/960px-Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/960px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg/960px-Area_around_BPNM%2C_Ban_Phuc_-_panoramio_%281%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
+    "tourCode": "RR-088"
+  },
+  {
     "id": "zalo-d7e713c030",
     "rawTitle": "Anh chị nào có tour HongKong khởi hành từ HCM em xin chương trình với ạ",
     "title": "Tour Hong Kong Trọn Gói từ TP.HCM (4N3Đ)",
@@ -640,7 +836,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Shilin%2C_Yunnan_24740.jpg/960px-Shilin%2C_Yunnan_24740.jpg",
+    "image": "assets/covers/tour-zalo-412d78db15.jpg",
     "highlights": [
       "Lộ trình: Hà Khẩu – Côn Minh – Kiệu Tử Sơn.",
       "Di chuyển: Tàu cao tốc hiện đại và xe du lịch đời mới.",
@@ -660,12 +856,15 @@
     "expiresAt": "2027-02-24T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Shilin%2C_Yunnan_24740.jpg/960px-Shilin%2C_Yunnan_24740.jpg",
+      "assets/covers/tour-zalo-412d78db15.jpg",
+      "assets/covers/tour-zalo-5cf279fd74.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Shilin%2C_Yunnan_24740.jpg/960px-Shilin%2C_Yunnan_24740.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-081"
+    "tourCode": "RR-081",
+    "aiCover": true
   },
   {
     "id": "zalo-8899c1d795",
@@ -735,7 +934,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg/960px-Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg",
+    "image": "assets/covers/tour-zalo-30c5c6c5b6.jpg",
     "highlights": [
       "Villa 5 phòng ngủ, sức chứa tiêu chuẩn 15 người lớn.",
       "Tiện ích giải trí: Bể bơi, karaoke, bi-a, bi lắc, xe đạp.",
@@ -755,12 +954,14 @@
     "expiresAt": "2027-01-01T08:07:53.591Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-30c5c6c5b6.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg/960px-Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg/960px-Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg/960px-Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
-    "tourCode": "RR-074"
+    "tourCode": "RR-074",
+    "aiCover": true
   },
   {
     "id": "zalo-606203459b",
@@ -2388,56 +2589,6 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "tourCode": "RR-027",
-    "aiCover": true
-  },
-  {
-    "id": "zalo-d214a4427c",
-    "rawTitle": "🇯🇵 NHẬT BẢN MÙA ĐÔNG 2027 – ĐÓN TẾT XỨ PHÙ TANG, TRẢI NGHIỆM MỘT MÙA ĐÔNG ĐÁNG NHỚ! ❄️",
-    "title": "Tour Nhật Bản Cung Đường Vàng: Osaka – Kyoto – Phú Sĩ – Tokyo (5N4Đ)",
-    "location": "Nhật Bản",
-    "duration": "5N4Đ",
-    "departureDate": "06/01, 13/01 (+3 ngày)",
-    "dealType": "",
-    "transport": "✈️ Vietnam Airlines",
-    "category": [
-      "international"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "35.900.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-d214a4427c.jpg",
-    "highlights": [
-      "Lộ trình: Osaka – Kyoto – Núi Phú Sĩ – Tokyo",
-      "Phương tiện: Bay thẳng Vietnam Airlines",
-      "Dịch vụ: Khách sạn tiêu chuẩn, trọn gói tham quan",
-      "Khởi hành: Nhiều lịch tháng 01 và tháng 02/2027"
-    ],
-    "description": "Khám phá Nhật Bản mùa đông cùng Vietnam Airlines. Trải nghiệm trọn vẹn cung đường vàng, ngắm núi Phú Sĩ và đón Tết Nguyên đán tại xứ sở Phù Tang.",
-    "fullText": "🇯🇵 NHẬT BẢN MÙA ĐÔNG 2027 – ĐÓN TẾT XỨ PHÙ TANG, TRẢI NGHIỆM MỘT MÙA ĐÔNG ĐÁNG NHỚ! ❄️\nCó những chuyến đi không chỉ để ngắm cảnh, mà còn để lưu giữ những khoảnh khắc thật đẹp bên gia đình và người thân. Nhật Bản mùa đông chính là một hành trình như thế!\nTháng 1 ngắm xứ Phù Tang trong sắc đông lãng mạn, tháng 2 đón năm mới giữa khung cảnh tuyệt đẹp của đất nước mặt trời mọc. Cùng khám phá cung đường vàng được yêu thích nhất: OSAKA – KYOTO – PHÚ SĨ – TOKYO. 🇯🇵\n✈️ Bay cùng Vietnam Airlines, nhiều lịch khởi hành và mức giá để lựa chọn.\n\n❄️ THÁNG 01/2027 – SĂN SẮC ĐÔNG NHẬT BẢN\n06/01: 35.900.000đ – Kansai Mono, bay sáng, 5N4Đ.\n06/01: 37.900.000đ – CĐV, về chiều.\n13/01: 38.900.000đ – CĐV, về chiều.\n\n🧧 THÁNG 02/2027 – DU XUÂN NHẬT BẢN, ĐÓN TẾT NGUYÊN ĐÁN\n06/02: 49.900.000đ – CĐV, bay sáng, Mùng 1 Tết.\n06, 07, 08/02: 45.900.000đ – CĐV, khởi hành Mùng 1, 2, 3 Tết.\n06/02: 48.900.000đ – Khám phá làng cổ Shirakawago, Mùng 1 Tết.\n08/02: 48.900.000đ – CĐV, về chiều, Mùng 3 Tết.\n26/02: 38.900.000đ – 39.900.000đ (tùy chương trình).\n\n🌸 ĐI NHẬT BẢN, NHẤT ĐỊNH KHÔNG THỂ BỎ LỠ:\n🏯 OSAKA: Thành phố sôi động, náo nhiệt với những khu phố mua sắm và ẩm thực đặc trưng.\n🍁 KYOTO: Vẻ đẹp cổ kính của những ngôi chùa, con phố truyền thống và nét văn hóa Nhật Bản lâu đời.\n🗻 PHÚ SĨ: Chiêm ngưỡng biểu tượng của Nhật Bản giữa khung cảnh mùa đông hùng vĩ.\n🌃 TOKYO: Thủ đô hiện đại, rực rỡ ánh đèn, nơi giao thoa giữa truyền thống và nhịp sống thời thượng.",
-    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
-    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
-    "postedDate": "23/12/2026",
-    "postedTime": "14:37:12",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-23T07:37:12.965Z",
-    "expiresAt": "2027-02-26T16:59:59.999Z",
-    "aiPolished": true,
-    "gallery": [
-      "assets/covers/tour-zalo-d214a4427c.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg",
-      "assets/covers/ai-international-blossom.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
-    "tourCode": "RR-049",
     "aiCover": true
   }
 ]

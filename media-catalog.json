@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-25T11:48:17.690Z"
+    "updatedAt": "2026-12-25T12:09:44.630Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -95,6 +95,7 @@
     "Côn Minh": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-412d78db15.jpg",
         "assets/covers/tour-zalo-5cf279fd74.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg",
@@ -188,6 +189,7 @@
     "Hà Giang": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-faafccf930.jpg",
         "assets/covers/tour-zalo-f86efab4d4.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg/960px-Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/960px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg"
@@ -221,6 +223,7 @@
     "Vân Đồn": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-30c5c6c5b6.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg/960px-Bai_Tu_Long_Bay_-_Quang_Ninh_-_Vietnam_%2835892945123%29.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg/960px-Quan_Lan_Island%2C_V%C3%A2n_%C4%90%E1%BB%93n_District.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg"
