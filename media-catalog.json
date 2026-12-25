@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-25T06:25:30.090Z"
+    "updatedAt": "2026-12-25T11:04:33.675Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -129,6 +129,8 @@
     "Trung Quốc": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-76f2e8b033.jpg",
+        "assets/covers/tour-zalo-af3149d6d7.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"

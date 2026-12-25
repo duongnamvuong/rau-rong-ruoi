@@ -18,7 +18,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+    "image": "assets/covers/tour-zalo-af3149d6d7.jpg",
     "highlights": [
       "Lộ trình: Thâm Quyến – Chu Hải – Quảng Châu",
       "Phương tiện: Bay thẳng hãng hàng không ZH",
@@ -38,12 +38,14 @@
     "expiresAt": "2027-01-06T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-af3149d6d7.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-075"
+    "tourCode": "RR-075",
+    "aiCover": true
   },
   {
     "id": "zalo-76f2e8b033",
@@ -64,7 +66,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+    "image": "assets/covers/tour-zalo-76f2e8b033.jpg",
     "highlights": [
       "Lộ trình: Hong Kong – Thâm Quyến – Quảng Châu",
       "Hàng không: Vietnam Airlines khứ hồi",
@@ -84,12 +86,15 @@
     "expiresAt": "2027-03-17T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-76f2e8b033.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
+      "assets/covers/tour-zalo-af3149d6d7.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-076"
+    "tourCode": "RR-076",
+    "aiCover": true
   },
   {
     "id": "zalo-20453926ef",
@@ -1117,7 +1122,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg/960px-M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg",
+    "image": "assets/covers/tour-zalo-8a8da03c13.jpg",
     "highlights": [
       "Lộ trình: Hoa Lư – Tam Cốc – Hang Múa – Tràng An",
       "Phương tiện: Xe du lịch đưa đón tận nơi",
@@ -1136,8 +1141,9 @@
     "createdAt": "2026-12-25T05:54:36.159Z",
     "expiresAt": "2027-01-01T05:54:36.159Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
+      "assets/covers/tour-zalo-8a8da03c13.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg/960px-M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg",
       "assets/covers/tour-zalo-76e6437327.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
