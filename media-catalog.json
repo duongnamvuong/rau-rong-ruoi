@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-24T10:32:37.186Z"
+    "updatedAt": "2026-12-25T05:57:02.229Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -44,6 +44,7 @@
     "Cửu Trại Câu": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-7a9d173349.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg"
@@ -130,6 +131,7 @@
     "Trung Quốc": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-41dfe288f6.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fenghuang_hunan.jpg/960px-Fenghuang_hunan.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
@@ -234,6 +236,7 @@
     "Ninh Bình": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-8a8da03c13.jpg",
         "assets/covers/tour-zalo-76e6437327.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg",
@@ -269,6 +272,7 @@
     "Mộc Châu": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-0faf25bd0b.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
@@ -296,17 +300,18 @@
     "Hàn Quốc": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-973a68cbd9.jpg",
         "assets/covers/tour-zalo-95fb166928.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
-        "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/960px-NamsanTower_%28Cropped%29.jpeg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jeju_Island.jpg/960px-Jeju_Island.jpg"
+        "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/960px-NamsanTower_%28Cropped%29.jpeg"
       ],
       "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
     },
     "Đài Loan": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-9c293640d2.jpg",
         "assets/covers/tour-zalo-d3b93d5037.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/A-mei_Tea_House.jpg/960px-A-mei_Tea_House.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Alishan%2C_Part_IV_-_Alishan5348.jpg/960px-Alishan%2C_Part_IV_-_Alishan5348.jpg"
