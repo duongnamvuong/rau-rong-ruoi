@@ -133,7 +133,7 @@
           "Ngày 03, 21, 24, 27: 14.990K (Có Shop)",
           "Ngày 18: 18.990K (NO SHOP)"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+        "image": "assets/covers/tour-zalo-20453926ef.jpg"
       },
       {
         "id": "opt-2",
@@ -155,10 +155,10 @@
           "Tháng 2: Ngày 15, 22: 18.990K",
           "━━━━━━ 🌿🌿🌿 ━━━━━"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+    "image": "assets/covers/tour-zalo-20453926ef.jpg",
     "highlights": [
       "Lộ trình: Bắc Kinh, Thiên Đàn, Ung Hòa Cung, khu trượt tuyết.",
       "Trải nghiệm: Trượt tuyết, yến tiệc cung đình, kiến trúc cổ.",
@@ -178,12 +178,14 @@
     "expiresAt": "2027-01-01T09:37:53.724Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-20453926ef.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-077"
+    "tourCode": "RR-077",
+    "aiCover": true
   },
   {
     "id": "zalo-5cf279fd74",
@@ -388,7 +390,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
+    "image": "assets/covers/tour-zalo-8899c1d795.jpg",
     "highlights": [
       "Lộ trình: Hà Nội – Trùng Khánh 4N3Đ",
       "Phương tiện: Bay thẳng hãng West Air",
@@ -408,12 +410,14 @@
     "expiresAt": "2027-01-02T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
+      "assets/covers/tour-zalo-8899c1d795.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-073"
+    "tourCode": "RR-073",
+    "aiCover": true
   },
   {
     "id": "zalo-30c5c6c5b6",
