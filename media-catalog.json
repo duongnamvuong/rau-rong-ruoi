@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-25T12:09:44.630Z"
+    "updatedAt": "2026-12-25T12:33:57.559Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -17,6 +17,7 @@
     "Thượng Hải": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-0c73acb4c2.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Shanghai_skyline_from_the_bund.jpg/960px-Shanghai_skyline_from_the_bund.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1_wuzhen_aerial_2023.jpg/960px-1_wuzhen_aerial_2023.jpg",
@@ -295,11 +296,11 @@
     "Nhật Bản": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-606203459b.jpg",
         "assets/covers/tour-zalo-d214a4427c.jpg",
         "assets/covers/ai-international-blossom.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
     },

@@ -982,7 +982,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+    "image": "assets/covers/tour-zalo-606203459b.jpg",
     "highlights": [
       "Lộ trình: Osaka – Kyoto – Nagoya – Núi Phú Sĩ – Tokyo",
       "Bay Vietnam Airlines, trải nghiệm tàu cao tốc Shinkansen",
@@ -1002,14 +1002,15 @@
     "expiresAt": "2027-02-07T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-606203459b.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg",
       "assets/covers/tour-zalo-d214a4427c.jpg",
-      "assets/covers/ai-international-blossom.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+      "assets/covers/ai-international-blossom.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
-    "tourCode": "RR-070"
+    "tourCode": "RR-070",
+    "aiCover": true
   },
   {
     "id": "zalo-0c73acb4c2",
@@ -1045,7 +1046,7 @@
         "details": [
           "30/12: 21.990K (giá gốc 23.990K) – COM 1.200K"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg"
+        "image": "assets/covers/tour-zalo-0c73acb4c2.jpg"
       },
       {
         "id": "opt-2",
@@ -1067,10 +1068,10 @@
           "12/01: 29.990K  (giá gốc 32.990K)",
           "🏯 THƯỢNG HẢI – BẮC KINH noshop 7N6Đ bay CA"
         ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg",
+    "image": "assets/covers/tour-zalo-0c73acb4c2.jpg",
     "highlights": [
       "Lộ trình đa dạng: Thượng Hải, Thành Đô, Cáp Nhĩ Tân, Bắc Kinh.",
       "Phương tiện: Bay hàng không quốc gia (VNA, 3U, CZ, CA).",
@@ -1090,14 +1091,16 @@
     "expiresAt": "2027-01-26T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg",
+      "assets/covers/tour-zalo-0c73acb4c2.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Shanghai_skyline_from_the_bund.jpg/960px-Shanghai_skyline_from_the_bund.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1_wuzhen_aerial_2023.jpg/960px-1_wuzhen_aerial_2023.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-071"
+    "tourCode": "RR-071",
+    "aiCover": true
   },
   {
     "id": "zalo-446591571b",
