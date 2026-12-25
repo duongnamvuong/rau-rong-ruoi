@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-25T13:30:15.895Z"
+    "updatedAt": "2026-12-25T14:14:31.217Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -259,6 +259,7 @@
     "Miền Tây": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-df92a16bf3.jpg",
         "assets/covers/tour-zalo-f6982567aa.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/C%E1%BA%A7u_Cao_L%C3%A3nh.jpg/960px-C%E1%BA%A7u_Cao_L%C3%A3nh.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg",

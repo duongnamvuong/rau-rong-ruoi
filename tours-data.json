@@ -1733,7 +1733,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/ConDao_park_dam.jpg/960px-ConDao_park_dam.jpg",
+    "image": "assets/covers/tour-zalo-df92a16bf3.jpg",
     "highlights": [
       "Lộ trình: Cần Thơ – Đồng Tháp – Châu Đốc",
       "Phương tiện: Máy bay khứ hồi",
@@ -1753,14 +1753,15 @@
     "expiresAt": "2027-03-24T16:59:59.999Z",
     "aiPolished": true,
     "gallery": [
+      "assets/covers/tour-zalo-df92a16bf3.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/ConDao_park_dam.jpg/960px-ConDao_park_dam.jpg",
       "assets/covers/tour-zalo-f6982567aa.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/C%E1%BA%A7u_Cao_L%C3%A3nh.jpg/960px-C%E1%BA%A7u_Cao_L%C3%A3nh.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/C%E1%BA%A7u_Cao_L%C3%A3nh.jpg/960px-C%E1%BA%A7u_Cao_L%C3%A3nh.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "tourCode": "RR-060",
-    "aiCover": false
+    "aiCover": true
   },
   {
     "id": "zalo-f6982567aa",
