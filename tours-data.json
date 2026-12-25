@@ -1587,7 +1587,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG",
+    "image": "assets/covers/tour-zalo-41dfe288f6.jpg",
     "highlights": [
       "Hành trình săn hoa Tớ Dày tại Mù Cang Chải thơ mộng.",
       "Xe du lịch đời mới đưa đón từ Hà Nội suốt tuyến.",
@@ -1606,11 +1606,12 @@
     "createdAt": "2026-12-25T05:54:36.159Z",
     "expiresAt": "2026-12-26T16:59:59.999Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG",
+      "assets/covers/tour-zalo-41dfe288f6.jpg",
       "assets/covers/ai-vietnam-cloud-sea.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-064"
@@ -1683,7 +1684,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
+    "image": "assets/covers/tour-zalo-7a9d173349.jpg",
     "highlights": [
       "Lộ trình: Thành Đô – Phố cổ Cẩm Lý – Tháp Đôi",
       "Phương tiện: Bay thẳng Air China",
@@ -1702,11 +1703,13 @@
     "createdAt": "2026-12-25T05:54:36.159Z",
     "expiresAt": "2027-01-14T16:59:59.999Z",
     "aiPolished": true,
-    "aiCover": false,
+    "aiCover": true,
     "gallery": [
+      "assets/covers/tour-zalo-7a9d173349.jpg",
+      "assets/covers/tour-zalo-8899c1d795.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg"
+      "assets/covers/tour-zalo-446591571b.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-066"
