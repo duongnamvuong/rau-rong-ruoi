@@ -2397,7 +2397,7 @@
     "hasMultipleOptions": false,
     "optionCount": 0,
     "options": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+    "image": "assets/covers/tour-zalo-334b02abea.jpg",
     "highlights": [
       "Lộ trình: Thành Đô – Cửu Trại Câu – Trùng Khánh/Đô Giang Yển",
       "Phương tiện: Bay thẳng khứ hồi",
@@ -2417,12 +2417,15 @@
     "expiresAt": "2026-12-30T08:47:38.750Z",
     "aiPolished": true,
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1_huanglong_pools_aerial_2011.jpg/960px-1_huanglong_pools_aerial_2011.jpg"
+      "assets/covers/tour-zalo-334b02abea.jpg",
+      "assets/covers/tour-zalo-7a9d173349.jpg",
+      "assets/covers/tour-zalo-446591571b.jpg",
+      "assets/covers/tour-zalo-8899c1d795.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-052"
+    "tourCode": "RR-052",
+    "aiCover": true
   },
   {
     "id": "zalo-d3b93d5037",
