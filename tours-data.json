@@ -1,5 +1,53 @@
 [
   {
+    "id": "zalo-3330a8c516",
+    "rawTitle": "🎉 Những hình ảnh đón noel lung linh của đoàn Nam Pháp - Tây Ban Nha - Bồ Đào Nha - KH 22/12 🥰",
+    "title": "Tour Liên Tuyến Nam Pháp – Tây Ban Nha – Bồ Đào Nha (12N11Đ)",
+    "location": "Châu Âu",
+    "duration": "Lịch trình linh hoạt",
+    "departureDate": "06/02/2027",
+    "dealType": "",
+    "transport": "🚌 Xe du lịch trọn gói",
+    "category": [
+      "europe"
+    ],
+    "tag": "GIỜ CHÓT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "Liên hệ giá tốt",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-3330a8c516.jpg",
+    "highlights": [
+      "Lộ trình: Nam Pháp – Tây Ban Nha – Bồ Đào Nha",
+      "Phương tiện: Hàng không quốc tế 5 sao",
+      "Dịch vụ: Khách sạn 4-5 sao, trọn gói visa",
+      "Khởi hành: 06/02 (còn 8 chỗ cuối)"
+    ],
+    "description": "Khám phá vẻ đẹp châu Âu cổ kính qua hành trình 3 quốc gia. Trải nghiệm dịch vụ đẳng cấp, khách sạn 4-5 sao và lịch trình tối ưu cho kỳ nghỉ xuân.",
+    "fullText": "🎉 Những hình ảnh đón noel lung linh của đoàn Nam Pháp - Tây Ban Nha - Bồ Đào Nha - KH 22/12 🥰\n💥 TL Hoàng Trung xịn xò ❤️\n👉 Em vẫn còn 8 chỗ cuối đoàn Khởi hành 6/2 đón xuân Đinh Mùi mời quý khách với mức giảm ưu đãi đậm sâu ❤️",
+    "sourceGroup": "ĐỐI TÁC EM KHÁNH HANOI SKYTOURS",
+    "senderName": "Mr Khánh Du Lịch",
+    "postedDate": "28/12/2026",
+    "postedTime": "08:55",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-28T01:58:47.143Z",
+    "expiresAt": "2027-02-06T16:59:59.999Z",
+    "aiPolished": true,
+    "gallery": [
+      "assets/covers/tour-zalo-3330a8c516.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "tourCode": "RR-092",
+    "aiCover": true
+  },
+  {
     "id": "zalo-b23c2ea1ff",
     "rawTitle": "✈️ CHÀO ĐÓN CHUYẾN BAY ĐẦU TIÊN HÀ NỘI – THÀNH ĐÔ | 28/01/2027 -  SUN CHƠI LỚN",
     "title": "Tour Bay Thẳng Thành Đô – Cửu Trại Câu (6N5Đ)",
@@ -2526,89 +2574,5 @@
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-052",
     "aiCover": true
-  },
-  {
-    "id": "zalo-d3b93d5037",
-    "rawTitle": "🔥🇹🇼 LỊCH TOUR TẾT ĐÀI LOAN – KHỞI HÀNH MÙNG 1 & MÙNG 5! 🇹🇼 🧧",
-    "title": "Chùm 2 Tour Đài Loan Tết Nguyên Đán (5N4Đ)",
-    "location": "Đài Loan",
-    "duration": "5N4Đ",
-    "departureDate": "06/02, 10/02",
-    "dealType": "",
-    "transport": "✈️ Máy bay",
-    "category": [
-      "international"
-    ],
-    "tag": "2 LỘ TRÌNH",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "17.900.000đ",
-    "hasMultipleOptions": true,
-    "optionCount": 2,
-    "options": [
-      {
-        "id": "opt-1",
-        "name": "Đài Bắc – Đài Trung – Nam Đầu – Cao Hùng • 5N4Đ",
-        "route": "ĐÀI BẮC – ĐÀI TRUNG – NAM ĐẦU – CAO HÙNG",
-        "location": "Đài Loan",
-        "category": [
-          "international"
-        ],
-        "duration": "5N4Đ",
-        "transport": "✈️ Máy bay",
-        "price": "17.900.000đ",
-        "schedule": "10/02 (Mùng 5 Tết): 17.900K",
-        "details": [
-          "📅 10/02 (Mùng 5 Tết): 17.900K"
-        ],
-        "image": "assets/covers/tour-zalo-d3b93d5037.jpg"
-      },
-      {
-        "id": "opt-2",
-        "name": "Cao Hùng – Nam Đầu – Đài Trung – Đài Bắc • 5N4Đ",
-        "route": "CAO HÙNG – NAM ĐẦU – ĐÀI TRUNG – ĐÀI BẮC",
-        "location": "Đài Loan",
-        "category": [
-          "international"
-        ],
-        "duration": "5N4Đ",
-        "transport": "✈️ Máy bay",
-        "price": "20.900.000đ",
-        "schedule": "06/02 (Mùng 1 Tết): 20.900K • 🎊 Hai hành trình hấp dẫn, hai lịch khởi hành ngay dịp Tết Nguyên Đán. Chọn ngày phù hợp và lên lịch vi vu xứ Đài để khởi đầu năm mới thật nhiều niềm vui nhé cả nhà!",
-        "details": [
-          "📅 06/02 (Mùng 1 Tết): 20.900K",
-          "🎊 Hai hành trình hấp dẫn, hai lịch khởi hành ngay dịp Tết Nguyên Đán. Chọn ngày phù hợp và lên lịch vi vu xứ Đài để khởi đầu năm mới thật nhiều niềm vui nhé cả nhà!",
-          "Liên hệ: 0936 806 488 (zalo) - Lan Thiên Thanh Travel"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/A-mei_Tea_House.jpg/960px-A-mei_Tea_House.jpg"
-      }
-    ],
-    "image": "assets/covers/tour-zalo-d3b93d5037.jpg",
-    "highlights": [
-      "Lộ trình: Đài Bắc - Đài Trung - Nam Đầu - Cao Hùng",
-      "Phương tiện: Bay Vietjet khứ hồi",
-      "Dịch vụ: Trọn gói tiêu chuẩn du lịch Tết",
-      "Khởi hành: Mùng 1 và Mùng 5 Tết"
-    ],
-    "description": "Khám phá trọn vẹn Đài Bắc - Đài Trung - Cao Hùng dịp Tết. Hành trình bay Vietjet trọn gói, trải nghiệm văn hóa và ẩm thực đặc sắc xứ Đài.",
-    "fullText": "🔥🇹🇼 LỊCH TOUR TẾT ĐÀI LOAN – KHỞI HÀNH MÙNG 1 & MÙNG 5! 🇹🇼 🧧\nTết này, thay vì chỉ quanh quẩn ở nhà, hãy tự thưởng cho mình một chuyến du xuân đến Đài Loan! Khám phá những thành phố sôi động, check-in cảnh đẹp nổi tiếng và trải\nnghiệm văn hóa, ẩm thực đặc sắc của xứ Đài trong hành trình 5N4Đ.🌸\n\n✈️ 1. ĐÀI BẮC – ĐÀI TRUNG – NAM ĐẦU – CAO HÙNG | 5N4Đ| Bay VJ\n📅 10/02 (Mùng 5 Tết): 17.900K\n✈️ 2. CAO HÙNG – NAM ĐẦU – ĐÀI TRUNG – ĐÀI BẮC | 5N4Đ| Bay VJ\n📅 06/02 (Mùng 1 Tết): 20.900K\n\n🎊 Hai hành trình hấp dẫn, hai lịch khởi hành ngay dịp Tết Nguyên Đán. Chọn ngày phù hợp và lên lịch vi vu xứ Đài để khởi đầu năm mới thật nhiều niềm vui nhé cả nhà!\nLiên hệ: 0936 806 488 (zalo) - Rose Rong Ruổi",
-    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
-    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
-    "postedDate": "23/12/2026",
-    "postedTime": "15:15:23",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-23T08:15:23.379Z",
-    "expiresAt": "2027-02-10T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-d3b93d5037.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/A-mei_Tea_House.jpg/960px-A-mei_Tea_House.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Alishan%2C_Part_IV_-_Alishan5348.jpg/960px-Alishan%2C_Part_IV_-_Alishan5348.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
-    "tourCode": "RR-050"
   }
 ]
