@@ -1,5 +1,53 @@
 [
   {
+    "id": "zalo-64e364d26f",
+    "rawTitle": "❄️⛄ TRÙNG KHÁNH MÙA TUYẾT – ĐI LÀ MÊ, CHECK-IN LÀ GHIỀN! 💙",
+    "title": "Tour Trùng Khánh: Chơi Tuyết & Khám Phá Thành Phố 8D (4N3Đ)",
+    "location": "Cửu Trại Câu",
+    "duration": "4N3Đ",
+    "departureDate": "16/01/2027",
+    "dealType": "",
+    "transport": "✈️ Máy bay",
+    "category": [
+      "china"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "10.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-7a9d173349.jpg",
+    "highlights": [
+      "Bay thẳng từ Hà Nội bằng West Air tiện lợi.",
+      "Trải nghiệm trượt tuyết và thưởng thức tiệc Cung Yến đặc sắc.",
+      "Khám phá các điểm check-in biểu tượng của thành phố 8D.",
+      "Khởi hành: 16/01. Giá trọn gói chỉ từ 10.990.000 VNĐ."
+    ],
+    "description": "Bay thẳng West Air khám phá Trùng Khánh mùa tuyết trắng. Trải nghiệm trượt tuyết, thưởng thức Cung Yến và check-in thành phố 8D kỳ ảo.",
+    "fullText": "❄️⛄ TRÙNG KHÁNH MÙA TUYẾT – ĐI LÀ MÊ, CHECK-IN LÀ GHIỀN! 💙\n✈️ HÀ NỘI – TRÙNG KHÁNH 4N3Đ | BAY THẲNG WEST AIR\n📅 Khởi hành: 16/01\n💗 3 lựa chọn cực hấp dẫn:\n❄️ Chơi tuyết 1 shop: 10.990.000 VNĐ\nLink: https://docs.google.com/document/d/1lSIKVVKD_KYH71n-aHdREuD8w1OgQofmkGFrVUtqsZI/edit?tab=t.0\n⛷️ Trượt tuyết 1 shop: 11.990.000 VNĐ\nLink: https://docs.google.com/document/d/1RFgIxA5ANKXEZsWkJCaU1uSz5YTocVoGshnPF9AgsCc/edit?tab=t.0\n👑 Trượt tuyết + Cung Yến 1 shop: 12.990.000 VNĐ\nLink: https://docs.google.com/document/d/1GF0q03mqin7AfnSXlBYm3Tr-5mMg4BLlAtGi90W8VMo/edit?tab=t.0\n🏔️ Đến Trùng Khánh để tận hưởng mùa đông tuyết trắng, trải nghiệm các hoạt động trên tuyết và khám phá thành phố 8D độc đáo!",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Loan Thiên Thanh Travel",
+    "postedDate": "28/12/2026",
+    "postedTime": "19:33:48",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-28T12:33:48.041Z",
+    "expiresAt": "2027-01-16T16:59:59.999Z",
+    "aiPolished": true,
+    "gallery": [
+      "assets/covers/tour-zalo-7a9d173349.jpg",
+      "assets/covers/tour-zalo-446591571b.jpg",
+      "assets/covers/tour-zalo-b23c2ea1ff.jpg",
+      "assets/covers/tour-zalo-b5a028be12.jpg",
+      "assets/covers/tour-zalo-334b02abea.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "tourCode": "RR-103"
+  },
+  {
     "id": "zalo-e169074c8e",
     "rawTitle": "🚌 ĐƯỜNG BỘ TỪ HÀ NỘI – ĐÓN TRẢ TẠI CỬA KHẨU",
     "title": "Chùm Tour Trung Quốc Đường Bộ: Vân Nam, Quảng Tây, Quảng Đông (3N-6N)",
@@ -2293,54 +2341,5 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "tourCode": "RR-063"
-  },
-  {
-    "id": "zalo-8a8da03c13",
-    "rawTitle": "🌿 TRỐN PHỐ VỀ VỚI NON NƯỚC NINH BÌNH – 2N1Đ 🌿",
-    "title": "Tour Ninh Bình: Hoa Lư – Tam Cốc – Hang Múa – Tràng An (2N1Đ)",
-    "location": "Ninh Bình",
-    "duration": "2N1Đ",
-    "departureDate": "Ngày 1",
-    "dealType": "",
-    "transport": "🚌 Xe du lịch trọn gói",
-    "category": [
-      "domestic"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "3.250.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-8a8da03c13.jpg",
-    "highlights": [
-      "Lộ trình: Hoa Lư – Tam Cốc – Hang Múa – Tràng An",
-      "Phương tiện: Xe du lịch đưa đón tận nơi",
-      "Dịch vụ: Trọn gói lưu trú, vé tham quan và ăn uống",
-      "Khởi hành: Hằng ngày"
-    ],
-    "description": "Khám phá trọn vẹn vẻ đẹp cố đô bằng xe du lịch đời mới. Trải nghiệm ngồi thuyền ngắm cảnh và chinh phục đỉnh Hang Múa với dịch vụ trọn gói chất lượng.",
-    "fullText": "🌿 TRỐN PHỐ VỀ VỚI NON NƯỚC NINH BÌNH – 2N1Đ 🌿\n✨ Một hành trình khám phá vẻ đẹp cố đô với núi non hùng vĩ, dòng sông xanh uốn lượn và những danh thắng nổi tiếng của Ninh Bình.\n📍 HÀ NỘI – HOA LƯ – TAM CỐC – HANG MÚA – TRÀNG AN\n🗓️ Khởi hành: HẰNG NGÀY\n⏳ Thời gian: 2 ngày 1 đêm\n💰 Giá tour: 3.250.000đ/khách\n🌸 Điểm nhấn hành trình:\nKhám phá cố đô Hoa Lư, tìm hiểu lịch sử hào hùng dân tộc.\nNgồi thuyền ngắm cảnh non nước hữu tình tại Tam Cốc.\nChinh phục Hang Múa, thu trọn khung cảnh Tam Cốc từ trên cao.\nKhám phá Tràng An – di sản văn hóa và thiên nhiên thế giới.\n📩 Lịch khởi hành hằng ngày, thích ngày nào đi ngày đó! Nhắn ngay để được tư vấn và giữ chỗ nhé!\n━━━━━━━━━━━━",
-    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
-    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
-    "postedDate": "25/12/2026",
-    "postedTime": "12:54:36",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-25T05:54:36.159Z",
-    "expiresAt": "2027-01-01T05:54:36.159Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-8a8da03c13.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg/960px-M%E1%BB%98T_G%C3%93C_CH%C3%99A_B%C3%81I_%C4%90%C3%8DNH_-_panoramio.jpg",
-      "assets/covers/tour-zalo-76e6437327.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
-    "tourCode": "RR-065"
   }
 ]
