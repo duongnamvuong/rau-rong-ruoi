@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-28T07:15:13.965Z"
+    "updatedAt": "2026-12-28T07:24:44.113Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -111,11 +111,11 @@
     "Vân Nam": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-8c8bcd8e37.jpg",
         "assets/covers/tour-zalo-896ff0d8d6.jpg",
         "assets/covers/tour-zalo-af0a34578e.jpg",
         "assets/covers/tour-zalo-4476843357.jpg",
-        "assets/covers/tour-zalo-6804abf804.jpg",
-        "assets/covers/ai-china-ancient-snow.jpg"
+        "assets/covers/tour-zalo-6804abf804.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },

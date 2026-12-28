@@ -1,5 +1,54 @@
 [
   {
+    "id": "zalo-8c8bcd8e37",
+    "rawTitle": "🔥 DUY NHẤT 2 TOUR TẾT DƯƠNG LỊCH CÒN NHẬN KHÁCH! 🔥",
+    "title": "Chùm 2 Tour Tết Dương Lịch: Vân Nam & Quảng Tây (3N)",
+    "location": "Vân Nam",
+    "duration": "3N3Đ / 3N2Đ",
+    "departureDate": "01/01/2027",
+    "dealType": "",
+    "transport": "🚌 Xe du lịch trọn gói",
+    "category": [
+      "china"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "3.799.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-8c8bcd8e37.jpg",
+    "highlights": [
+      "Lộ trình: Bình Biên - Kiến Thủy - Mông Tự hoặc Nam Ninh - Thái Bình Cổ Trấn",
+      "Phương tiện: Xe du lịch chất lượng cao",
+      "Dịch vụ: Trọn gói ăn ở, tham quan, visa đoàn",
+      "Khởi hành: Duy nhất ngày 01/01/2025"
+    ],
+    "description": "Khám phá cung đường di sản Vân Nam hoặc Quảng Tây dịp Tết Dương lịch. Dịch vụ trọn gói, lịch trình tối ưu, khởi hành duy nhất ngày 01/01.",
+    "fullText": "🔥 DUY NHẤT 2 TOUR TẾT DƯƠNG LỊCH CÒN NHẬN KHÁCH! 🔥\nSố lượng chỗ còn lại cực kỳ ít, anh chị đang có kế hoạch du lịch dịp nghỉ lễ thì tranh thủ chốt ngay nhé!\n🌿 Bình Biên- Kiến Thủy- Khai Viễn- Mông Tự 3N3D (Còn nhận 16s)\nKh: 1/1 👉 Giá chỉ: 3.799k\n\n🌿 Nam Ninh- Thái Bình Cổ Trấn- Công Viên Thanh Tú Sơn- Tương Tư Hồ Trấn 3N2D (Còn nhận 5s)\nKH: 1/1 👉 Giá chỉ 4.090k",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Thơ Thiên Thanh Travel",
+    "postedDate": "28/12/2026",
+    "postedTime": "14:23:47",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-28T07:23:47.649Z",
+    "expiresAt": "2027-01-01T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-8c8bcd8e37.jpg",
+      "assets/covers/tour-zalo-6804abf804.jpg",
+      "assets/covers/tour-zalo-896ff0d8d6.jpg",
+      "assets/covers/tour-zalo-af0a34578e.jpg",
+      "assets/covers/tour-zalo-4476843357.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "tourCode": "RR-099"
+  },
+  {
     "id": "zalo-7d29f109a2",
     "rawTitle": "🌸 MÙ CANG CHẢI – MÙA HOA TỚ DÀY | 2N1Đ 🌸",
     "title": "Tour Mù Cang Chải – Săn Hoa Tớ Dày (2N1Đ)",
@@ -2295,143 +2344,5 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
     "tourCode": "RR-059"
-  },
-  {
-    "id": "zalo-4476843357",
-    "rawTitle": "Tổng hợp tour Tết Dương đường bộ Vân Nam",
-    "title": "Chùm 5 Tour Vân Nam Tết Dương Lịch (4N4Đ - 5N5Đ)",
-    "location": "Vân Nam",
-    "duration": "4N4Đ / 5N5Đ",
-    "departureDate": "30/12/2026",
-    "dealType": "",
-    "transport": "🚌 Xe du lịch trọn gói",
-    "category": [
-      "china"
-    ],
-    "tag": "5 LỘ TRÌNH",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "6.850.000đ",
-    "hasMultipleOptions": true,
-    "optionCount": 5,
-    "options": [
-      {
-        "id": "opt-1",
-        "name": "Côn Minh – Đại Lý • 4N4Đ",
-        "route": "Côn Minh - Đại Lý - 4 ngày 4 đêm",
-        "location": "Côn Minh",
-        "category": [
-          "china"
-        ],
-        "duration": "4N4Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "7.290.000đ",
-        "schedule": "Khởi hành: tối 30/12 👉7.290.000",
-        "details": [
-          "📅 Khởi hành: tối 30/12 👉7.290.000"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
-      },
-      {
-        "id": "opt-2",
-        "name": "Côn Minh – Đại Lý – Cung Yến (No Shop) • 4N4Đ",
-        "route": "Côn Minh - Đại Lý - Noshop - Cung Yến - 4 ngày 4 đêm",
-        "location": "Côn Minh",
-        "category": [
-          "china"
-        ],
-        "duration": "4N4Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "7.690.000đ",
-        "schedule": "Khởi hành: tối 30/12 👉7.690.000",
-        "details": [
-          "📅 Khởi hành: tối 30/12 👉7.690.000"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
-      },
-      {
-        "id": "opt-3",
-        "name": "Đại Lý – Lệ Giang – Côn Minh (No Shop) • 5N5Đ",
-        "route": "Đại Lý - Lệ Giang - Côn Minh - Noshop - 5 ngày 5 đêm",
-        "location": "Đại Lý",
-        "category": [
-          "china"
-        ],
-        "duration": "5N5Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "10.590.000đ",
-        "schedule": "Khởi hành: tối 29, 30/12 👉10.590.000",
-        "details": [
-          "📅 Khởi hành: tối 29, 30/12 👉10.590.000"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg"
-      },
-      {
-        "id": "opt-4",
-        "name": "Côn Minh – Đại Hải Thảo Sơn • 4N4Đ",
-        "route": "Côn Minh - Đại Hải Thảo Sơn - 4 ngày 4 đêm",
-        "location": "Côn Minh",
-        "category": [
-          "china"
-        ],
-        "duration": "4N4Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "6.850.000đ",
-        "schedule": "Khởi hành: tối 30/12 👉6.850.000",
-        "details": [
-          "📅 Khởi hành: tối 30/12 👉6.850.000"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
-      },
-      {
-        "id": "opt-5",
-        "name": "Côn Minh – Kiệu Tử Sơn – Cung Yến (No Shop) • 4N4Đ",
-        "route": "Côn Minh - Kiệu Tử Sơn - Noshop - Cung Yến - 4 ngày 4 đêm",
-        "location": "Côn Minh",
-        "category": [
-          "china"
-        ],
-        "duration": "4N4Đ",
-        "transport": "🚌 Xe du lịch trọn gói",
-        "price": "7.290.000đ",
-        "schedule": "Khởi hành: tối 30/12 👉7.290.000",
-        "details": [
-          "📅 Khởi hành: tối 30/12 👉7.290.000",
-          "12A5 Lý Nam Đế, Hoàn Kiếm, Hà Nội"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
-      }
-    ],
-    "image": "assets/covers/tour-zalo-4476843357.jpg",
-    "highlights": [
-      "Lộ trình: Côn Minh, Đại Lý, Lệ Giang, Kiệu Tử Sơn, Đại Hải Thảo Sơn.",
-      "Phương tiện: Xe giường nằm chất lượng cao đón tại Hà Nội.",
-      "Dịch vụ: Khách sạn tiêu chuẩn, bao gồm các bữa ăn đặc sắc (Cung yến).",
-      "Khởi hành: Các ngày 29/12 và 30/12/2024."
-    ],
-    "description": "Khám phá Vân Nam qua 5 hành trình đường bộ từ Hà Nội. Trải nghiệm dịch vụ cao cấp, không shopping, thưởng thức cung yến và khách sạn tiêu chuẩn.",
-    "fullText": "Tổng hợp tour Tết Dương đường bộ Vân Nam\nLKH và giá đón tại Hà Nội:\n\n🎉 Côn Minh - Đại Lý - 4 ngày 4 đêm\n📅 Khởi hành: tối 30/12 👉7.290.000\n\n🎉 Côn Minh - Đại Lý - Noshop - Cung Yến - 4 ngày 4 đêm\n📅 Khởi hành: tối 30/12 👉7.690.000\n\n🎉 Đại Lý - Lệ Giang - Côn Minh - Noshop - 5 ngày 5 đêm\n📅 Khởi hành: tối 29, 30/12 👉10.590.000\n\n🎉 Côn Minh - Đại Hải Thảo Sơn - 4 ngày 4 đêm\n📅 Khởi hành: tối 30/12 👉6.850.000\n\n🎉 Côn Minh - Kiệu Tử Sơn - Noshop - Cung Yến - 4 ngày 4 đêm\n📅 Khởi hành: tối 30/12 👉7.290.000",
-    "sourceGroup": "ĐỐI TÁC EM KHÁNH HANOI SKYTOURS",
-    "senderName": "Mr Khánh Du Lịch",
-    "postedDate": "24/12/2026",
-    "postedTime": "17:33",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-24T07:58:27.544Z",
-    "expiresAt": "2026-12-30T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-4476843357.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
-      "assets/covers/tour-zalo-6804abf804.jpg",
-      "assets/covers/ai-china-ancient-snow.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-058"
   }
 ]
