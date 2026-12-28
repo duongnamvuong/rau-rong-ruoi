@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-28T07:24:44.113Z"
+    "updatedAt": "2026-12-28T08:11:24.738Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -122,6 +122,7 @@
     "Nam Ninh": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-e169074c8e.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg/960px-Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
       ],
@@ -186,6 +187,7 @@
     "Sapa": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-c68af50816.jpg",
         "assets/covers/ai-vietnam-cloud-sea.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg"
@@ -373,11 +375,11 @@
     "Mù Cang Chải": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-226333f3a1.jpg",
         "assets/covers/tour-zalo-7d29f109a2.jpg",
         "assets/covers/tour-zalo-41dfe288f6.jpg",
         "assets/covers/ai-vietnam-cloud-sea.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
     }
