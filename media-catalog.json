@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-28T07:00:11.553Z"
+    "updatedAt": "2026-12-28T07:15:13.965Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -373,6 +373,7 @@
     "Mù Cang Chải": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-7d29f109a2.jpg",
         "assets/covers/tour-zalo-41dfe288f6.jpg",
         "assets/covers/ai-vietnam-cloud-sea.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
