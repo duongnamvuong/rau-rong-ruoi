@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-26T05:42:30.519Z"
+    "updatedAt": "2026-12-28T00:39:50.781Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -46,11 +46,11 @@
     "Cửu Trại Câu": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-b23c2ea1ff.jpg",
         "assets/covers/tour-zalo-b5a028be12.jpg",
         "assets/covers/tour-zalo-334b02abea.jpg",
         "assets/covers/tour-zalo-7a9d173349.jpg",
-        "assets/covers/tour-zalo-446591571b.jpg",
-        "assets/covers/tour-zalo-8899c1d795.jpg"
+        "assets/covers/tour-zalo-446591571b.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
