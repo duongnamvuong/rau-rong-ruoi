@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-28T04:24:31.598Z"
+    "updatedAt": "2026-12-28T07:00:11.553Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -57,6 +57,7 @@
     "Cáp Nhĩ Tân": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-d01bea0a41.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Harbin_Ice_Festival.jpg/960px-Harbin_Ice_Festival.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/West_facade_of_St._Sophia_Cathedral%2C_Harbin_%2820230721150450%29.jpg/960px-West_facade_of_St._Sophia_Cathedral%2C_Harbin_%2820230721150450%29.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Morning_in_China_Snow_Town.jpg/960px-Morning_in_China_Snow_Town.jpg"
