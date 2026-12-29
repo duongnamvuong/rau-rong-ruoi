@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-29T02:23:34.923Z"
+    "updatedAt": "2026-12-29T02:33:42.672Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -362,6 +362,8 @@
     "Singapore": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-ad647b3823.jpg",
+        "assets/covers/tour-zalo-b4ccc799aa.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/960px-Marina_Bay_Sands_%28I%29.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg"
       ],
