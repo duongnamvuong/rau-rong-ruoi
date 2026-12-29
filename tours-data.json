@@ -1,5 +1,159 @@
 [
   {
+    "id": "zalo-11067079fe",
+    "rawTitle": "🇦🇪  DUBAI – GHÉP LẺ CUỐI NĂM 2027",
+    "title": "Tour Dubai (6N5Đ) & Thổ Nhĩ Kỳ (8N7Đ) Khởi hành cuối năm",
+    "location": "Thổ Nhĩ Kỳ",
+    "duration": "8N7Đ",
+    "departureDate": "05/02, 06/02, 07/02",
+    "dealType": "",
+    "transport": "✈️ Turkish Airlines",
+    "category": [
+      "international"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "28.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-11067079fe.jpg",
+    "highlights": [
+      "Lộ trình: Dubai hoặc Thổ Nhĩ Kỳ (Istanbul, Cappadocia, Pamukkale)",
+      "Phương tiện: Bay thẳng Emirates Airlines hoặc Turkish Airlines",
+      "Dịch vụ: Khách sạn tiêu chuẩn quốc tế, trọn gói tham quan",
+      "Khởi hành: Các đợt Noel, Tết Dương lịch và Tết Âm lịch 2027"
+    ],
+    "description": "Khám phá Dubai xa hoa hoặc Thổ Nhĩ Kỳ huyền bí với đường bay thẳng đẳng cấp. Dịch vụ trọn gói, cam kết khởi hành 100% dịp lễ Tết.",
+    "fullText": "🇦🇪  DUBAI – GHÉP LẺ CUỐI NĂM 2027\n✨ Thành phố xa hoa – trải nghiệm đẳng cấp\n✈️ Bay thẳng Emirates Airlines\u0000\n📅  Noel -  21/12  : 28.990.000đ\n💰 Giá chỉ từ :  33.990.000 VNĐ\n📅   05/02/2027  ( 29 Tết âm )\n📅   06/02/2027  ( Mùng 1 Tết âm )\n📅   07/02/2027  ( Mùng 2 Tết âm )\n🇹🇷  THỔ NHĨ KỲ – 8 NGÀY 7 ĐÊM ,  Bay thẳng Turkish Airlines (có chặng nội địa)\n💰  Giá từ : 45.990.000VNĐ\n📅   Tháng 12: 18/12, 22/12/2026\nTết Dương lịch:  27/12/2026 ----- > 48.900.000đ/khách\nTết Âm Lịch:  05/02/2027 ----- > 58.900.000đ/khách\nMùng 1 Tết Âm : 06/02 ---- >  55.990.000đ/khách\u0000\u0000\n✈️CAM KẾT 100% KHỞI HÀNH\n\u0000\u0000Lịch cuối năm đã lên – khách hỏi là có lịch để chốt!",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Thơ Thiên Thanh Travel",
+    "postedDate": "29/12/2026",
+    "postedTime": "09:22:15",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-29T02:22:15.841Z",
+    "expiresAt": "2027-02-07T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-11067079fe.jpg",
+      "assets/covers/tour-zalo-aada047e11.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/960px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/960px-Pamukkale%2C_Denizli_2026_68.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
+    "tourCode": "RR-108"
+  },
+  {
+    "id": "zalo-523c993202",
+    "rawTitle": "🌴 ĐẦU NĂM ĐỔI GIÓ – VI VU NHA TRANG, ĐÀ LẠT! 🌸",
+    "title": "Chùm 3 Tour Nha Trang – Đà Lạt (3N2Đ - 5N4Đ)",
+    "location": "Nha Trang",
+    "duration": "4N3Đ / 5N4Đ",
+    "departureDate": "03/01, 11/01 (+2 ngày)",
+    "dealType": "",
+    "transport": "🚌 Xe du lịch trọn gói (+1)",
+    "category": [
+      "domestic"
+    ],
+    "tag": "3 LỘ TRÌNH",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "6.090.000đ",
+    "hasMultipleOptions": true,
+    "optionCount": 3,
+    "options": [
+      {
+        "id": "opt-1",
+        "name": "1 Nha Trang – Đà Lạt • 4N3Đ",
+        "route": "🇻🇳 1. NHA TRANG – ĐÀ LẠT",
+        "location": "Nha Trang",
+        "category": [
+          "domestic"
+        ],
+        "duration": "4N3Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "7.490.000đ",
+        "schedule": "✅ 17/01 | 4N3Đ: 7.490.000đ • ✅ 11/01 | 5N4Đ: 8.090.000đ",
+        "details": [
+          "✅ 17/01 | 4N3Đ: 7.490.000đ",
+          "✅ 11/01 | 5N4Đ: 8.090.000đ"
+        ],
+        "image": "assets/covers/tour-zalo-523c993202.jpg"
+      },
+      {
+        "id": "opt-2",
+        "name": "2 Nha Trang • 4N3Đ",
+        "route": "🇻🇳 2. NHA TRANG – 4N3Đ",
+        "location": "Nha Trang",
+        "category": [
+          "domestic"
+        ],
+        "duration": "4N3Đ",
+        "transport": "✈️ Sun PhuQuoc Airways",
+        "price": "6.090.000đ",
+        "schedule": "✅ 03/01: 6.090.000đ • ✅ 17/01: 6.390.000đ",
+        "details": [
+          "✈️ Bay Sun Phú Quốc Airways",
+          "✅ 03/01: 6.090.000đ",
+          "✅ 17/01: 6.390.000đ"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg/960px-Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg"
+      },
+      {
+        "id": "opt-3",
+        "name": "3 Đà Lạt • 3N2Đ",
+        "route": "🇻🇳 3. ĐÀ LẠT – 3N2Đ",
+        "location": "Đà Lạt",
+        "category": [
+          "domestic"
+        ],
+        "duration": "3N2Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "7.490.000đ",
+        "schedule": "✅ 15/01: 7.490.000đ",
+        "details": [
+          "✅ 15/01: 7.490.000đ",
+          "Liên hệ: 0936 806 488 (zalo) - Rose Rong Ruổi"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg/960px-Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg"
+      }
+    ],
+    "image": "assets/covers/tour-zalo-523c993202.jpg",
+    "highlights": [
+      "Lộ trình: Nha Trang - Đà Lạt kết hợp hoặc riêng lẻ",
+      "Phương tiện: Vé máy bay khứ hồi",
+      "Dịch vụ: Khách sạn, tham quan trọn gói",
+      "Khởi hành: Các ngày 03, 11, 15, 17 tháng 01"
+    ],
+    "description": "Khám phá phố biển Nha Trang và thành phố ngàn hoa Đà Lạt. Trọn gói vé máy bay, khách sạn tiêu chuẩn, lịch trình linh hoạt khởi hành tháng 01.",
+    "fullText": "🌴 ĐẦU NĂM ĐỔI GIÓ – VI VU NHA TRANG, ĐÀ LẠT! 🌸\nMuốn đón năm mới bằng một chuyến đi thật chill? Biển xanh Nha Trang hay thành phố ngàn hoa Đà Lạt đều đang chờ bạn khám phá. Lên lịch ngay, chọn ngày đẹp và xách vali đi thôi! 🧳\n\n🔥 CÁC TOUR KHỞI HÀNH THÁNG 01\n🇻🇳 1. NHA TRANG – ĐÀ LẠT\n✅ 17/01 | 4N3Đ: 7.490.000đ\n✅ 11/01 | 5N4Đ: 8.090.000đ\n🇻🇳 2. NHA TRANG – 4N3Đ\n✈️ Bay Sun Phú Quốc Airways\n✅ 03/01: 6.090.000đ\n✅ 17/01: 6.390.000đ\n🇻🇳 3. ĐÀ LẠT – 3N2Đ\n✅ 15/01: 7.490.000đ\nLiên hệ: 0936 806 488 (zalo) - Rose Rong Ruổi",
+    "sourceGroup": "TOUR GIỜ CHÓT - THIÊN THANH TRAVEL",
+    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
+    "postedDate": "29/12/2026",
+    "postedTime": "09:22:15",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-29T02:22:15.841Z",
+    "expiresAt": "2027-01-17T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-523c993202.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg/960px-Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg/960px-Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Xuan_Huong_Lake_11.jpg/960px-Xuan_Huong_Lake_11.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg/960px-Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "tourCode": "RR-109"
+  },
+  {
     "id": "zalo-8f36fb6769",
     "rawTitle": "🧧 TẾT NÀY KHÔNG LO CƠM NƯỚC – XÁCH VALI LÊN VÀ ĐI DU XUÂN! 🧧",
     "title": "Tour Miền Tây – Côn Đảo – Tây Ninh – Sài Gòn (5N4Đ / 4N3Đ)",
@@ -2203,103 +2357,5 @@
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-072",
     "aiCover": true
-  },
-  {
-    "id": "zalo-af0a34578e",
-    "rawTitle": "🧧 CHÍNH THỨC CÔNG BỐ TOP 07 TOUR VÂN NAM HOT TẾT ÂM LỊCH 2027 – DU XUÂN ĐÓN LỘC CHỈ TỪ 4990K",
-    "title": "Chùm 7 Tour Vân Nam Tết Nguyên Đán (3N3Đ - 6N6Đ)",
-    "location": "Vân Nam",
-    "duration": "3N3Đ / 4N4Đ",
-    "departureDate": "Tết Nguyên Đán",
-    "dealType": "",
-    "transport": "🚌 Ô tô đường bộ",
-    "category": [
-      "china"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "4.990.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-af0a34578e.jpg",
-    "highlights": [
-      "Lộ trình đa dạng: Côn Minh, Lệ Giang, Đại Lý, Shangrila",
-      "Di chuyển bằng xe du lịch chất lượng cao từ Hà Nội",
-      "Dịch vụ trọn gói: Khách sạn, ăn uống, vé tham quan, Hán phục",
-      "Khởi hành: Mùng 2, 3, 4 Tết Đinh Mùi"
-    ],
-    "description": "Khám phá Vân Nam dịp Tết với 7 hành trình đường bộ từ Hà Nội. Trải nghiệm Yến tiệc cung đình, trượt tuyết và cáp treo núi tuyết trọn gói.",
-    "fullText": "🧧 CHÍNH THỨC CÔNG BỐ TOP 07 TOUR VÂN NAM HOT TẾT ÂM LỊCH 2027 – DU XUÂN ĐÓN LỘC CHỈ TỪ #4990K\n\n✨ Tết này, anh chị chỉ việc xách vali lên và đi – full dịch vụ trọn gói từ xe đưa đón, khách sạn, ăn uống đến vé tham quan.\n❄️ Thỏa sức săn tuyết, khám phá cổ trấn, thưởng Yến Tiệc Cung Đình.\n\n🌸 07 HÀNH TRÌNH DU XUÂN KHÔNG THỂ BỎ LỠ:\n\n▪️ Châu Hồng Hà | 3N3Đ – #4990K\n▪️ Kiệu Tử Sơn – Thạch Lâm – Côn Minh | 4N4Đ – #6890K\n▪️ Kiệu Tử Sơn – Côn Minh | 4N4Đ – #7890K\n▪️ Đại Hải Thảo Sơn – Hội Trạch – Côn Minh | 4N4Đ – #7890K\n▪️ Đại Lý – Văn Bút Thôn – Côn Minh | 4N4Đ – #8390K\n▪️ Ngọc Long – Đại Lý – Lệ Giang – Côn Minh | 5N5Đ – #11890K\n▪️ Đại Lý – Shangrila – Lệ Giang – Ngọc Long – Côn Minh | 6N6Đ – #13690K\n\n🎁 LÌ XÌ ĐẦU XUÂN – COMBO QUÀ TẶNG VÀ ƯU ĐÃI LÊN ĐẾN #3000K/KHÁCH\n✨ Yến Tiệc Cung Đình + Hán phục trị giá #1200K.\n✨ Vé cáp treo núi tuyết 04 chặng trị giá #1300K.\n✨ Trượt tuyết, tắm khoáng nóng, thưởng thức ẩm thực đặc sản cùng nhiều trải nghiệm nâng cấp hấp dẫn.\n\n📅 Lịch khởi hành Tết Đinh Mùi: M2, M3, M4\n🚌 Tour đường bộ – Đón tại Hà Nội.\n\n⚠️ Tour Tết HOT – Số lượng chỗ có hạn. Anh chị nhanh tay inbox em chốt tour ngay hôm nay để giữ lịch khởi hành đẹp và rinh trọn ưu đãi du xuân đầu năm nhé.",
-    "sourceGroup": "VÂN NAM TOUR",
-    "senderName": "Kiều Trang - Vân Nam Tour",
-    "postedDate": "25/12/2026",
-    "postedTime": "14:02",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-25T06:15:11.415Z",
-    "expiresAt": "2027-02-15T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-af0a34578e.jpg",
-      "assets/covers/tour-zalo-4476843357.jpg",
-      "assets/covers/tour-zalo-6804abf804.jpg",
-      "assets/covers/ai-china-ancient-snow.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lijiang_-_panoramio_%286%29.jpg/960px-Lijiang_-_panoramio_%286%29.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-067"
-  },
-  {
-    "id": "zalo-58d647a365",
-    "rawTitle": "🎆 CHỈ 6290K SĂN TUYẾT KIỆU TỬ ĐÓN TẾT DƯƠNG 2027 – RINH QUÀ TẶNG TRỊ GIÁ 3 TRIỆU ĐỒNG",
-    "title": "Tour Vân Nam: Kiệu Tử Tuyết Sơn – Yến Tiệc Cung Đình (4N4Đ)",
-    "location": "Kiệu Tử Sơn",
-    "duration": "4N4Đ",
-    "departureDate": "31/12/2026",
-    "dealType": "",
-    "transport": "🚌 Ô tô + 🚄 Tàu cao tốc",
-    "category": [
-      "china"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "6.290.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-58d647a365.jpg",
-    "highlights": [
-      "Lộ trình: Côn Minh – Kiệu Tử Tuyết Sơn – Hồ Điền Trì.",
-      "Di chuyển: Tàu cao tốc Charter hiện đại, đường bộ.",
-      "Dịch vụ: Tặng cáp treo, Yến tiệc cung đình, Hán phục, lẩu nấm.",
-      "Khởi hành: 31/12/2026."
-    ],
-    "description": "Săn tuyết Kiệu Tử Sơn và đón năm mới tại Côn Minh bằng tàu cao tốc. Trải nghiệm Yến tiệc cung đình, đại nhạc hội pháo hoa và cam kết không shopping.",
-    "fullText": "🎆 CHỈ #6290K SĂN TUYẾT KIỆU TỬ ĐÓN TẾT DƯƠNG 2027 – RINH QUÀ TẶNG TRỊ GIÁ 3 TRIỆU ĐỒNG\n\nVừa thỏa sức săn tuyết tại Kiệu Tử Sơn, vừa hóa thân thành quý tộc trong không gian Yến Tiệc Cung Đình, đặc biệt còn được hòa mình vào Đại nhạc hội pháo hoa hoành tráng chào đón năm mới 2027 tại hồ Điền Trì.\n\n📍 KIỆU TỬ TUYẾT SƠN – YẾN TIỆC CUNG ĐÌNH – CÔN MINH | 4N4Đ\n💰 Giá trọn gói chỉ: #6290K/khách\n📅 Khởi hành: 31/12/2026\n\n🚄 100% NO SHOPPING | TOUR ĐƯỜNG BỘ | TÀU CAO TỐC CHARTER\n\n🎁 TẶNG COMBO QUÀ TẶNG TRỊ GIÁ #3000K/KHÁCH:\n▪️ Tặng vé Đại nhạc hội pháo hoa 2027 trị giá #500K với hơn 90 phút trình diễn pháo hoa, 1.000 drone kết hợp âm nhạc sôi động cùng DJ & MC.\n▪️ Tặng Yến Tiệc Cung Đình + Hán phục trị giá #1200K.\n▪️ Tặng vé cáp treo khứ hồi 04 chặng tại núi tuyết Kiệu Tử trị giá #1300K.\n\n✨ CÙNG LOẠT ĐẶC QUYỀN TRẢI NGHIỆM:\n▪️ Độc quyền trải nghiệm khu vui chơi hải âu tại hồ Điền Trì.\n▪️ Nâng cấp 01 bữa lẩu nấm đặc sản.\n▪️ Trải nghiệm tàu cao tốc Charter hiện đại.\n▪️ Tặng bữa sáng ngày đầu tiên tại cửa khẩu Lào Cai.\n\n💙 Thêm một chuyến đi, trao một cơ hội. Mỗi khách hàng tham gia tour đã đóng góp 30.000đ vào quỹ thiện nguyện “Nâng Bước Em Đến Trường”.\n\n📩 Chỉ hơn 6 triệu cho hành trình săn tuyết và đón năm mới đầy trải nghiệm tại Vân Nam. Nhanh tay inbox chốt slot Charter 31/12 ngay hôm nay.",
-    "sourceGroup": "VÂN NAM TOUR",
-    "senderName": "Kiều Trang - Vân Nam Tour",
-    "postedDate": "25/12/2026",
-    "postedTime": "09:37",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-25T06:15:11.415Z",
-    "expiresAt": "2026-12-31T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-58d647a365.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-068"
   }
 ]

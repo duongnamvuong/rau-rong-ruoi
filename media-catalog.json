@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-29T02:13:42.294Z"
+    "updatedAt": "2026-12-29T02:23:34.923Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -169,6 +169,7 @@
     "Nha Trang": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-523c993202.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg/960px-Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg/960px-Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Xuan_Huong_Lake_11.jpg/960px-Xuan_Huong_Lake_11.jpg"
@@ -340,11 +341,11 @@
     "Thổ Nhĩ Kỳ": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-11067079fe.jpg",
         "assets/covers/tour-zalo-aada047e11.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/960px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/960px-Pamukkale%2C_Denizli_2026_68.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/960px-Pamukkale%2C_Denizli_2026_68.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
     },
