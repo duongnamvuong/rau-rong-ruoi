@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-28T08:11:24.738Z"
+    "updatedAt": "2026-12-29T01:24:03.522Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -187,6 +187,7 @@
     "Sapa": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-ad3c1fef19.jpg",
         "assets/covers/tour-zalo-c68af50816.jpg",
         "assets/covers/ai-vietnam-cloud-sea.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
@@ -242,11 +243,11 @@
     "Hạ Long": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-e9048785ca.jpg",
         "assets/covers/tour-zalo-40482b639d.jpg",
         "assets/covers/tour-zalo-d7e713c030.jpg",
         "assets/covers/tour-zalo-07b9fee917.jpg",
-        "assets/covers/tour-zalo-b71f37339e.jpg",
-        "assets/covers/tour-zalo-bac00f59f5.jpg"
+        "assets/covers/tour-zalo-b71f37339e.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
