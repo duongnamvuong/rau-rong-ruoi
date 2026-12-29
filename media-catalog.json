@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-29T02:48:22.172Z"
+    "updatedAt": "2026-12-29T03:30:35.837Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -188,11 +188,11 @@
     "Sapa": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-0504d74d6d.jpg",
         "assets/covers/tour-zalo-ad3c1fef19.jpg",
         "assets/covers/tour-zalo-c68af50816.jpg",
         "assets/covers/ai-vietnam-cloud-sea.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
     },
@@ -244,11 +244,11 @@
     "Hạ Long": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-591d0f302c.jpg",
+        "assets/covers/tour-zalo-1c8aeb9975.jpg",
         "assets/covers/tour-zalo-e9048785ca.jpg",
         "assets/covers/tour-zalo-40482b639d.jpg",
-        "assets/covers/tour-zalo-d7e713c030.jpg",
-        "assets/covers/tour-zalo-07b9fee917.jpg",
-        "assets/covers/tour-zalo-b71f37339e.jpg"
+        "assets/covers/tour-zalo-d7e713c030.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
