@@ -1,5 +1,54 @@
 [
   {
+    "id": "zalo-8f36fb6769",
+    "rawTitle": "🧧 TẾT NÀY KHÔNG LO CƠM NƯỚC – XÁCH VALI LÊN VÀ ĐI DU XUÂN! 🧧",
+    "title": "Tour Miền Tây – Côn Đảo – Tây Ninh – Sài Gòn (5N4Đ / 4N3Đ)",
+    "location": "Miền Tây",
+    "duration": "5N4Đ / 4N3Đ",
+    "departureDate": "10/02, 11/02",
+    "dealType": "",
+    "transport": "🚌 Xe du lịch trọn gói",
+    "category": [
+      "domestic"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "10.690.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-8f36fb6769.jpg",
+    "highlights": [
+      "Phương tiện: 🚌 Xe du lịch trọn gói • Thời gian: 5N4Đ / 4N3Đ",
+      "Mùng 1 sum họp gia đình, mùng 2 lên đường du xuân! Cầu bình an, đón tài lộc và tận hưởng kỳ nghỉ Tết trọn vẹn cùng người thân.",
+      "4 TOUR TẾT SIÊU HẤP DẪN - KHỞI HÀNH TỪ HÀ NỘI - BAY VNA",
+      "🇻🇳 HÀ NỘI – MIỀN TÂY – CÔN ĐẢO – TÂY NINH – SÀI GÒN 5N4Đ",
+      "✅ 07–11/02 (Mùng 2 Tết) 👉 12.690.000đ"
+    ],
+    "description": "Lộ trình Miền Tây – Côn Đảo – Tây Ninh – Sài Gòn — di chuyển: Xe du lịch trọn gói. Giá ưu đãi từ 10.690.000đ/khách.",
+    "fullText": "🧧 TẾT NÀY KHÔNG LO CƠM NƯỚC – XÁCH VALI LÊN VÀ ĐI DU XUÂN! 🧧\n🌸 Mùng 1 sum họp gia đình, mùng 2 lên đường du xuân! Cầu bình an, đón tài lộc và tận hưởng kỳ nghỉ Tết trọn vẹn cùng người thân.\n\n🔥 4 TOUR TẾT SIÊU HẤP DẪN - KHỞI HÀNH TỪ HÀ NỘI - BAY VNA\n\n🇻🇳 HÀ NỘI – MIỀN TÂY – CÔN ĐẢO – TÂY NINH – SÀI GÒN 5N4Đ\n✅ 07–11/02 (Mùng 2 Tết) 👉 12.690.000đ\n\n🇻🇳 HÀ NỘI – MIỀN TÂY – TÂY NINH – SÀI GÒN 5N4Đ\n✅ 07–11/02 (Mùng 2 Tết) 👉 11.690.000đ\n\n🇻🇳 HÀ NỘI – PHAN THIẾT 4N3Đ\n✅ 07–10/02 (Mùng 2 Tết) 👉 10.890.000đ\n\n🇻🇳 HÀ NỘI – PHAN THIẾT – TÂY NINH 4N3Đ\n✅ 07–10/02 (Mùng 2 Tết) 👉 10.690.000đ\n\n🎁 TOUR TRỌN GÓI – ĐI TẾT NHÀN TÊNH\n✅ Vé máy bay khứ hồi\n✅ Khách sạn tiện nghi\n✅ Các bữa ăn theo chương trình\n✅ Xe đưa đón, vé tham quan\n✅ Hướng dẫn viên nhiệt tình suốt tuyến\nLiên hệ: 0936 806 488 (zalo) - Rose Rong Ruổi",
+    "sourceGroup": "COMMIT THIÊN THANH TRAVEL",
+    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
+    "postedDate": "29/12/2026",
+    "postedTime": "09:12:15",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-29T02:12:15.828Z",
+    "expiresAt": "2027-02-11T16:59:59.999Z",
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-8f36fb6769.jpg",
+      "assets/covers/tour-zalo-df92a16bf3.jpg",
+      "assets/covers/tour-zalo-f6982567aa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/C%E1%BA%A7u_Cao_L%C3%A3nh.jpg/960px-C%E1%BA%A7u_Cao_L%C3%A3nh.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "tourCode": "RR-107"
+  },
+  {
     "id": "zalo-e229d4eb32",
     "rawTitle": "❄️ TOUR SĂN TUYẾT MAI HOA SƠN – CÔN MINH – LỤC BÀN THỦY 4N3Đ",
     "title": "Tour Săn Tuyết Mai Hoa Sơn – Côn Minh – Lục Bàn Thủy (4N3Đ)",
@@ -2252,54 +2301,5 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-068"
-  },
-  {
-    "id": "zalo-c76dce0cbe",
-    "rawTitle": "🎆 CHỐT TOUR NGAY HÔM NAY – GIỮ SUẤT THAM DỰ ĐẠI NHẠC HỘI PHÁO HOA HOT NHẤT TẾT DƯƠNG 2027",
-    "title": "Tour Côn Minh – Đại Lý đón Tết Dương lịch (4N4Đ)",
-    "location": "Đại Lý",
-    "duration": "4N4Đ",
-    "departureDate": "31/12/2026",
-    "dealType": "",
-    "transport": "🚄 Tàu cao tốc",
-    "category": [
-      "china"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "6.350.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-c76dce0cbe.jpg",
-    "highlights": [
-      "Lộ trình: Côn Minh – Đại Lý – Hồ Điền Trì",
-      "Di chuyển: Tàu cao tốc Trung Quốc",
-      "Dịch vụ: Yến tiệc cung đình, Hán phục, vé nhạc hội",
-      "Khởi hành: Duy nhất ngày 31/12/2026"
-    ],
-    "description": "Trải nghiệm tàu cao tốc đón năm mới tại Côn Minh với đại nhạc hội pháo hoa và yến tiệc cung đình đẳng cấp. Cam kết không mua sắm, dịch vụ trọn gói.",
-    "fullText": "🎆 CHỐT TOUR NGAY HÔM NAY – GIỮ SUẤT THAM DỰ ĐẠI NHẠC HỘI PHÁO HOA HOT NHẤT TẾT DƯƠNG 2027\n\nVừa vi vu vùng đất có gió Đại Lý, vừa hóa thân thành quý tộc trong không gian Yến Tiệc Cung Đình, đón năm mới với hơn 90 phút trình diễn pháo hoa, 1.000 drone cùng âm nhạc, DJ & MC tại hồ Điền Trì.\n\n🧧 ĐẠI LÝ – CÔN MINH – YẾN TIỆC CUNG ĐÌNH | 4N4Đ\n💰 Trọn gói chỉ #6350K/khách\n📅 Khởi hành duy nhất 31/12/2026\n\n🎁 RINH TRỌN COMBO QUÀ TẶNG TRỊ GIÁ #3000K/KHÁCH\n✨ Tặng vé Đại nhạc hội Pháo hoa 2027 trị giá #500K.\n✨ Tặng độc quyền Yến Tiệc Cung Đình + trải nghiệm mặc Hán phục trị giá #1600K.\n✨ Cùng nhiều quà tặng hấp dẫn khác.\n\n🚄 Trải nghiệm tàu cao tốc Trung Quốc.\n🚫 100% NO SHOPPING – Đón tại Hà Nội.\n\n⚠️ Số lượng vé Đại nhạc hội Pháo hoa có giới hạn. Anh chị nhanh tay inbox em chốt tour ngay hôm nay để giữ slot giá đẹp và nhận trọn ưu đãi đón Tết Dương 2027 nhé",
-    "sourceGroup": "VÂN NAM TOUR",
-    "senderName": "Kiều Trang - Vân Nam Tour",
-    "postedDate": "25/12/2026",
-    "postedTime": "13:15:11",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-25T06:15:11.415Z",
-    "expiresAt": "2026-12-31T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-c76dce0cbe.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Three_Pagodas_of_the_Chongsheng_Temple.jpg/960px-Three_Pagodas_of_the_Chongsheng_Temple.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_02.jpg/960px-%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_02.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-069"
   }
 ]
