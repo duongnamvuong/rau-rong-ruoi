@@ -1,5 +1,194 @@
 [
   {
+    "id": "zalo-e846bcb0b4",
+    "rawTitle": "🇭🇰  XUÂN 2027 – DU XUÂN HONG KONG DỊP TẾT NGUYÊN ĐÁN🌸",
+    "title": "Tour Du Xuân Hong Kong (4N3D) – Tết Nguyên Đán 2027",
+    "location": "Đà Lạt",
+    "duration": "4N3Đ",
+    "departureDate": "05/02, 07/02",
+    "dealType": "",
+    "transport": "✈️ Sun PhuQuoc Airways",
+    "category": [
+      "domestic"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "21.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-e846bcb0b4.jpg",
+    "highlights": [
+      "Lộ trình: Hà Nội – Hong Kong (4 ngày 3 đêm)",
+      "Phương tiện: Bay thẳng Sun PhuQuoc Airways",
+      "Dịch vụ: Trọn gói tham quan, visa và hướng dẫn viên",
+      "Khởi hành: 05/02 (29 Tết) và 07/02 (Mùng 2 Tết)"
+    ],
+    "description": "Khám phá Hong Kong dịp Tết với hành trình tinh gọn, bay thẳng cùng Sun PhuQuoc Airways. Trải nghiệm không khí đón xuân rực rỡ tại xứ Cảng Thơm.",
+    "fullText": "🇭🇰  XUÂN 2027 – DU XUÂN HONG KONG DỊP TẾT NGUYÊN ĐÁN🌸\n🚩 HÀ NỘI – HONG KONG | 4N3D\n📅 Khởi hành:\n📍 05/02 (29 Tết - Giao Thừa) 👉 21.990.000 VND\n📍 07/02 (M2 TẾT) 👉 22.990.000 VND\n✈️ Hãng hàng không: Sun PhuQuoc Airways\n🌸 Một hành trình tinh gọn nhưng trọn vẹn, mang đến sự thịnh vượng và cảm hứng mới mẻ cho năm 2027.\n🌍VIETTIMES TRAVEL\nChuyên Tour/Visa Hong Kong\n🌻Tel/Zalo: 0936 806 488 (Khánh Linh Viettimes)",
+    "sourceGroup": "SERIES HONG KONG - Khởi hành hàng tuần",
+    "senderName": "Khánh Linh Viettimes",
+    "postedDate": "29/12/2026",
+    "postedTime": "18:26:39",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-29T11:26:39.902Z",
+    "expiresAt": "2027-02-07T16:59:59.999Z",
+    "aiPolished": true,
+    "gallery": [
+      "assets/covers/tour-zalo-e846bcb0b4.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg/960px-Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg",
+      "assets/covers/tour-zalo-9bfc313210.jpg",
+      "assets/covers/tour-zalo-5a7856b13d.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Xuan_Huong_Lake_11.jpg/960px-Xuan_Huong_Lake_11.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
+    "tourCode": "RR-140",
+    "aiCover": true
+  },
+  {
+    "id": "zalo-71fde0d1bd",
+    "rawTitle": "🎉 CẬP NHẬT LỊCH TOUR HONG KONG TẾT ÂM LỊCH 2027 – CHỐT LỊCH ĐẸP, GIỮ GIÁ TỐT! 🇭🇰",
+    "title": "Tour Hong Kong Tết Âm Lịch – Tự do khám phá Disneyland (4N3Đ)",
+    "location": "Hạ Long",
+    "duration": "4N3Đ",
+    "departureDate": "22/01, 05/02 (+3 ngày)",
+    "dealType": "",
+    "transport": "✈️ Vietnam Airlines (+1)",
+    "category": [
+      "domestic"
+    ],
+    "tag": "2 LỘ TRÌNH",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "14.990.000đ",
+    "hasMultipleOptions": true,
+    "optionCount": 2,
+    "options": [
+      {
+        "id": "opt-1",
+        "name": "Vietnam Airlines • 4N3Đ",
+        "route": "THÁNG 01: 15 • 22/01 – 14.990K",
+        "location": "Hạ Long",
+        "category": [
+          "domestic"
+        ],
+        "duration": "4N3Đ",
+        "transport": "✈️ Vietnam Airlines",
+        "price": "14.990.000đ",
+        "schedule": "🏨 Nghỉ khách sạn 4⭐ • ✈️ LỊCH KHỞI HÀNH • 🌸 THÁNG 01: 15 • 22/01 – 14.990K",
+        "details": [
+          "🏨 Nghỉ khách sạn 4⭐",
+          "✈️ LỊCH KHỞI HÀNH",
+          "🌸 THÁNG 01: 15 • 22/01 – 14.990K"
+        ],
+        "image": "assets/covers/tour-zalo-71fde0d1bd.jpg"
+      },
+      {
+        "id": "opt-2",
+        "name": "Tháng 02 – Tết Âm Lịch • 4N3Đ",
+        "route": "THÁNG 02 – TẾT ÂM LỊCH:",
+        "location": "Hạ Long",
+        "category": [
+          "domestic"
+        ],
+        "duration": "4N3Đ",
+        "transport": "🚌 Xe du lịch trọn gói",
+        "price": "14.990.000đ",
+        "schedule": "05/02 (29 Tết) – 21.990K • 07/02 (Mùng 2 Tết) – 22.990K • 12 • 13 • 26/02 – 14.990K • 🌸 THÁNG 03: 05 • 07 • 11 • 12 • 13 • 20 • 24/03 – 14.990K",
+        "details": [
+          "05/02 (29 Tết) – 21.990K",
+          "07/02 (Mùng 2 Tết) – 22.990K",
+          "12 • 13 • 26/02 – 14.990K",
+          "🌸 THÁNG 03: 05 • 07 • 11 • 12 • 13 • 20 • 24/03 – 14.990K",
+          "📩 Inbox em tư vấn lịch trình và giữ chỗ!",
+          "🌍VIETTIMES TRAVEL"
+        ],
+        "image": "assets/covers/tour-zalo-d476a610da.jpg"
+      }
+    ],
+    "image": "assets/covers/tour-zalo-71fde0d1bd.jpg",
+    "highlights": [
+      "Lộ trình: Hong Kong – Disneyland – Phố thị sầm uất",
+      "Phương tiện: Vietnam Airlines, Cathay Pacific",
+      "Dịch vụ: Khách sạn 4 sao, tour tự do (Freeday)",
+      "Khởi hành: Tháng 1, 2 (Tết) và tháng 3/2027"
+    ],
+    "description": "Trải nghiệm Hong Kong dịp Tết với các hãng bay quốc gia, nghỉ khách sạn 4 sao tiêu chuẩn. Lịch trình linh hoạt, tự do khám phá Disneyland và phố thị.",
+    "fullText": "🎉 CẬP NHẬT LỊCH TOUR HONG KONG TẾT ÂM LỊCH 2027 – CHỐT LỊCH ĐẸP, GIỮ GIÁ TỐT! 🇭🇰\nTết này chưa biết đi đâu thì Hong Kong là một lựa chọn cực kỳ đáng cân nhắc! Vừa có Disneyland, vừa có phố xá lung linh, mua sắm, check-in thả ga.\n\n✈️ HONG KONG 4N3Đ – FREEDAY DISNEYLAND\n\n✈️ Vietnam Airlines | Cathay Pacific | Sun PhuQuoc Airways\n🏨 Nghỉ khách sạn 4⭐\n\n✈️ LỊCH KHỞI HÀNH\n🌸 THÁNG 01: 15 • 22/01 – 14.990K\n🧧  THÁNG 02 – TẾT ÂM LỊCH:\n05/02 (29 Tết) – 21.990K\n07/02 (Mùng 2 Tết) – 22.990K\n12 • 13 • 26/02 – 14.990K\n🌸 THÁNG 03: 05 • 07 • 11 • 12 • 13 • 20 • 24/03 – 14.990K\n\n📩 Inbox em tư vấn lịch trình và giữ chỗ!\n🌍VIETTIMES TRAVEL\nChuyên Tour/Visa Hong Kong\n☎️Tel/Zalo: 0936 806 488(Rose Rong Ruổi)",
+    "sourceGroup": "SERIES HONG KONG - Khởi hành hàng tuần",
+    "senderName": "Hiền Anh Viettimes",
+    "postedDate": "29/12/2026",
+    "postedTime": "18:26:39",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-29T11:26:39.902Z",
+    "expiresAt": "2027-03-24T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-71fde0d1bd.jpg",
+      "assets/covers/tour-zalo-d476a610da.jpg",
+      "assets/covers/tour-zalo-774542299a.jpg",
+      "assets/covers/tour-zalo-591d0f302c.jpg",
+      "assets/covers/tour-zalo-1c8aeb9975.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
+    "tourCode": "RR-141"
+  },
+  {
+    "id": "zalo-80e79836ea",
+    "rawTitle": "🇭🇰 HONG KONG THÁNG 1 – HAI HÀNH TRÌNH HẤP DẪN, GIÁ CHỈ TỪ 14.990K! ✈️",
+    "title": "Tour Hong Kong – Thâm Quyến – Quảng Châu (4N3Đ & 5N4Đ)",
+    "location": "Trung Quốc",
+    "duration": "4N3Đ / 5N4Đ",
+    "departureDate": "15/01/2027",
+    "dealType": "",
+    "transport": "🚌 Xe du lịch trọn gói",
+    "category": [
+      "china"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "14.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-80e79836ea.jpg",
+    "highlights": [
+      "Lộ trình: Hong Kong tự do hoặc cung đường Hong Kong – Thâm Quyến – Quảng Châu.",
+      "Phương tiện: Bay thẳng, dịch vụ trọn gói visa, khách sạn và tham quan.",
+      "Điểm nhấn: Vé Disneyland, trải nghiệm nhịp sống đô thị và ẩm thực quốc tế.",
+      "Khởi hành: 15/01/2027."
+    ],
+    "description": "Khám phá xứ Cảng Thơm và các đô thị hiện đại Trung Quốc qua hai hành trình bay thẳng, trải nghiệm trọn vẹn Disneyland và văn hóa đặc sắc.",
+    "fullText": "🇭🇰 HONG KONG THÁNG 1 – HAI HÀNH TRÌNH HẤP DẪN, GIÁ CHỈ TỪ 14.990K! ✈️\n\n✨ HONG KONG 4N3Đ – FREEDAY DISNEYLAND\n📅 Khởi hành: 15/01/2027\n💰 Chỉ từ 14.990.000đ/khách\n🏰 Dành trọn một ngày vui chơi tại Disneyland.\n📸 Khám phá những biểu tượng nổi tiếng và góc check-in đặc trưng của Hong Kong.\n🚋 Trải nghiệm nhịp sống sôi động của xứ Cảng Thơm.\n\n✨ HONG KONG – THÂM QUYẾN – QUẢNG CHÂU 5N4Đ\n📅 Khởi hành: 15/01/2027\n💰 Chỉ từ 18.990.000đ/khách\n🏙️ Khám phá Thâm Quyến – thành phố hiện đại với những công trình kiến trúc ấn tượng.\n🛍️ Ghé thăm Quảng Châu – thiên đường mua sắm và ẩm thực đặc sắc.\n🇭🇰 Kết hợp khám phá Hong Kong với những trải nghiệm mang đậm dấu ấn văn hóa và đô thị quốc tế.\n\n🌸 Hai hành trình – Hai trải nghiệm khác biệt – Một khởi đầu năm mới đầy cảm hứng!\n\nBạn đang phân vân chưa biết chọn hành trình nào? Inbox Viettimes Travel, mình sẽ gửi chương trình chi tiết và tư vấn lựa chọn phù hợp với nhu cầu của bạn nhé!\n📩 Lịch khởi hành 15/01 đang chờ những vị khách tiếp theo!\n━━━━━━━━━━━━━━━━━━\n🌍 VIETTIMES TRAVEL\nChuyên Tour / Visa Hong Kong\n☎️ Tel/Zalo: 0936 806 488 (Rose Rong Ruổi)",
+    "sourceGroup": "SERIES HONG KONG - Khởi hành hàng tuần",
+    "senderName": "Nguyễn Ánh Nhi",
+    "postedDate": "29/12/2026",
+    "postedTime": "18:26:39",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2026-12-29T11:26:39.902Z",
+    "expiresAt": "2027-01-15T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-80e79836ea.jpg",
+      "assets/covers/tour-zalo-af3149d6d7.jpg",
+      "assets/covers/tour-zalo-14980d8452.jpg",
+      "assets/covers/tour-zalo-17592822a3.jpg",
+      "assets/covers/tour-zalo-76f2e8b033.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "tourCode": "RR-142"
+  },
+  {
     "id": "zalo-ce55c36647",
     "rawTitle": "🔥 HANOTOURS | CHÙM TOUR QUỐC TẾ TẾT 2027 ✈️",
     "title": "Chùm Tour Quốc Tế Tết 2027: Hàn, Nhật, Trung, Âu, Úc, Mỹ",
@@ -2194,149 +2383,5 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-103"
-  },
-  {
-    "id": "zalo-e169074c8e",
-    "rawTitle": "🚌 ĐƯỜNG BỘ TỪ HÀ NỘI – ĐÓN TRẢ TẠI CỬA KHẨU",
-    "title": "Chùm Tour Trung Quốc Đường Bộ: Vân Nam, Quảng Tây, Quảng Đông (3N-6N)",
-    "location": "Nam Ninh",
-    "duration": "3N2Đ / 6N5Đ",
-    "departureDate": "29/12, 30/12 (+7 ngày)",
-    "dealType": "",
-    "transport": "🚄 Tàu cao tốc",
-    "category": [
-      "china"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "3.490.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-e169074c8e.jpg",
-    "highlights": [
-      "Lộ trình đa dạng: Vân Nam, Phượng Hoàng Cổ Trấn, Quảng Châu, Thâm Quyến.",
-      "Phương tiện: Ô tô suốt tuyến kết hợp tàu cao tốc hiện đại.",
-      "Dịch vụ: Khách sạn tiêu chuẩn, không điểm mua sắm, tiệc cung đình đặc sắc.",
-      "Khởi hành: Lịch dày đặc từ tháng 12 đến tháng 2, bao gồm dịp Tết Nguyên Đán."
-    ],
-    "description": "Khám phá Trung Quốc qua các cung đường bộ từ cửa khẩu. Dịch vụ chất lượng cao, cam kết không shopping, trải nghiệm tàu cao tốc và các điểm đến hot nhất.",
-    "fullText": "🚌 ĐƯỜNG BỘ TỪ HÀ NỘI – ĐÓN TRẢ TẠI CỬA KHẨU\n💰 COM LINH HOẠT – HOA HỒNG CAO\n🏮 NAM NINH – THÁI BÌNH CỔ TRẤN – TƯƠNG TƯ HỒ TRẤN | 3N2Đ\n🚌 Ô tô suốt tuyến | NO SHOP\n📅 Tết Dương lịch 31/12 & 01/01: 3.690K\n📅 Tháng 1: 08, 15, 22, 29: 3.490K\n🧧 Tết Âm lịch 07, 08/02 (M2, M3): 4.190K\n\n🏞 NAM NINH – LIỄU CHÂU – PHƯỢNG HOÀNG CỔ TRẤN – TRƯƠNG GIA GIỚI – THIÊN MÔN SƠN – PHÙ DUNG TRẤN | 6N5Đ\n🚌 Ô tô suốt tuyến\n🧧 Tết Âm lịch 07, 08, 09/02 (M2, M3, M4): 9.590K\n\n🌆 NAM NINH – QUẢNG CHÂU – THÂM QUYẾN – CHU HẢI | 4N3Đ\n🚌 Ô tô + Tàu cao tốc\n📅 Tết Dương lịch 31/12 & 01/01: 7.990K\n🧧 Tết Âm lịch 07, 08/02 (M2, M3): 8.990K\n📅 Khởi hành thứ 5 hàng tuần: 7.990K\n\n❄️ [NO SHOP] HÀ KHẨU – CÔN MINH – NÚI TUYẾT KIỆU TỬ – HỒ ĐIỀN TRÌ | 4N4Đ\n🚄 Ô tô + Tàu cao tốc\n📅 Tết Dương lịch 30/12: 7.690K\n📅 Tháng 1: 06, 13, 20, 27: 7.190K\n📅 Tháng 2: 17, 24: 7.190K\n🧧 Tết Âm lịch 08, 09, 10/02 (M3, M4, M5): 7.990K\n\n🏔 [NO SHOP] HÀ KHẨU – CÔN MINH – NÚI TUYẾT KIỆU TỬ | 4N4Đ\n🚄 Ô tô + Tàu cao tốc\n📅 Tết Dương lịch 30/12: 7.590K\n📅 Tháng 1: 06, 13, 20: 7.390K\n📅 Tháng 1: 27: 7.190K\n📅 Tháng 2: 17, 24: 7.190K\n🧧 Tết Âm lịch 06, 07, 08, 09, 10, 11/02: 8.390K\n\n🏯 [NO SHOP] HÀ KHẨU – CÔN MINH – ĐẠI LÝ – KHỔNG TƯỚC YẾN | 4N4Đ\n🚄 Ô tô + Tàu cao tốc\n📅 Tháng 1: 06, 13, 20: 6.990K\n📅 Tháng 2: 17, 24: 7.090K\n📅 Tết Dương lịch 30/12: 7.290K\n🧧 Tết Âm lịch 07, 08, 09, 10/02 (M2, M3, M4, M5): 7.990K\n\n🌸 [NO SHOP] HÀ KHẨU – ĐẠI LÝ – LỆ GIANG – CÔN MINH – YẾN TIỆC CUNG ĐÌNH | 5N5Đ\n🚄 Ô tô + Tàu cao tốc\n📅 Tết Dương lịch 29/12: 10.990K\n🧧 Tết Âm lịch 06/02 & 09/02: 11.790K\n___________❄️❄️❄️___________\n🎒Liên hệ tư vấn/Zalo/Whatsapp: 0936 806 488",
-    "sourceGroup": "SERIES HONG KONG - Khởi hành hàng tuần",
-    "senderName": "Trần Khiêm",
-    "postedDate": "28/12/2026",
-    "postedTime": "15:08:47",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-28T08:08:47.718Z",
-    "expiresAt": "2027-02-11T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-e169074c8e.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg/960px-Skyline_of_China-ASEAN_Business_Center_in_Qingxiu_District.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bangioc9tam.jpg/960px-Bangioc9tam.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-100"
-  },
-  {
-    "id": "zalo-226333f3a1",
-    "rawTitle": "🌸🔥 MÙ CANG CHẢI – MÙA HOA TỚ DÀY | SĂN SẮC HỒNG, ĐÓN FESTIVAL KHÈN MÔNG 🔥🌸",
-    "title": "Tour Mù Cang Chải: Mùa hoa Tớ Dày & Festival Khèn Mông (2N1Đ)",
-    "location": "Mù Cang Chải",
-    "duration": "2N1Đ",
-    "departureDate": "27/12, 01/01",
-    "dealType": "",
-    "transport": "🚌 Xe du lịch trọn gói",
-    "category": [
-      "domestic"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "1.190.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-226333f3a1.jpg",
-    "highlights": [
-      "Hành trình săn hoa Tớ Dày và tham gia Festival Khèn Mông",
-      "Xe du lịch đời mới, trọn gói ăn uống và vé tham quan",
-      "Lưu trú linh hoạt: Homestay bản địa hoặc Khách sạn",
-      "Khởi hành: Hàng tuần và dịp lễ Tết (26/12, 01/01)"
-    ],
-    "description": "Săn sắc hồng hoa Tớ Dày và hòa mình vào không khí Festival Khèn Mông đặc sắc. Tour trọn gói với tùy chọn lưu trú Homestay hoặc Khách sạn tiện nghi.",
-    "fullText": "🌸🔥 MÙ CANG CHẢI – MÙA HOA TỚ DÀY | SĂN SẮC HỒNG, ĐÓN FESTIVAL KHÈN MÔNG 🔥🌸\n✨FESTIVAL KHÈN MÔNG & LỄ HỘI HOA TỚ DÀY (25–27/12)\n💖 TOUR MÙ CANG CHẢI 2 NGÀY 1 ĐÊM\n💚 NGÀY KHỞI HÀNH THƯỜNG\n🏡 Ngủ Homestay: 1.190.000 VNĐ/khách\n🏨 Ngủ khách sạn: 1.290.000 VNĐ/khách\n❤️ LỄ HỘI & LỄ TẾT\n📅 Ngày khởi hành: 26/12 và 01/01/2027\n🏡 Ngủ Homestay: 1.190.000 VNĐ/khách\n🏨 Ngủ khách sạn: 1.340.000 VNĐ/khách\n___________❄️❄️❄️___________\n🎒Liên hệ tư vấn/Zalo/Whatsapp: 0936 806 488 – Trần Khiêm OPT\n👀Group chat CTV, Đại Lý: https://zalo.me/0936806488\n🌼TUYEN DAI LI, CTV TOAN QUOC🌼",
-    "sourceGroup": "SERIES HONG KONG - Khởi hành hàng tuần",
-    "senderName": "Trần Khiêm",
-    "postedDate": "28/12/2026",
-    "postedTime": "15:08:47",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-28T08:08:47.718Z",
-    "expiresAt": "2027-01-01T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-226333f3a1.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg",
-      "assets/covers/tour-zalo-7d29f109a2.jpg",
-      "assets/covers/tour-zalo-41dfe288f6.jpg",
-      "assets/covers/ai-vietnam-cloud-sea.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
-    "tourCode": "RR-101"
-  },
-  {
-    "id": "zalo-c68af50816",
-    "rawTitle": "TỔNG HỢP TOUR ĐÔNG – TÂY BẮC GIÁ TỐT",
-    "title": "Chùm Tour Khám Phá Đông – Tây Bắc (3N đến 7N)",
-    "location": "Sapa",
-    "duration": "5N4Đ / 4N4Đ",
-    "departureDate": "Linh hoạt",
-    "dealType": "",
-    "transport": "🚌 Xe du lịch trọn gói",
-    "category": [
-      "domestic"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "3.850.000đ",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-c68af50816.jpg",
-    "highlights": [
-      "Lộ trình: Sapa, Hà Giang, Cao Bằng, Điện Biên, Mộc Châu.",
-      "Phương tiện: Xe du lịch đời mới, đưa đón tận nơi.",
-      "Dịch vụ: Bao gồm xe, lưu trú, ăn uống và vé tham quan.",
-      "Lịch khởi hành: Liên tục hàng tuần, tư vấn 24/7."
-    ],
-    "description": "Hành trình chinh phục các cung đường hùng vĩ nhất miền Bắc. Dịch vụ trọn gói, lưu trú đa dạng từ tiêu chuẩn đến cao cấp, khởi hành linh hoạt hàng tuần.",
-    "fullText": "TỔNG HỢP TOUR ĐÔNG – TÂY BẮC GIÁ TỐT\n🏔️ ĐÔNG – TÂY BẮC\n✨ Sapa – Fansipan – Hà Giang 5N4Đ: 4.750K\n✨ Hà Giang – Sapa – Fansipan 5N4Đ: 4.850K\n✨ Sapa – Fansipan – Hà Giang 4N4Đ: 4.750K\n✨ Hà Giang – Sapa – Fansipan 4N4Đ: 4.750K\n✨ Sapa – Hà Giang – Cao Bằng – Bắc Kạn 7N6Đ: 7.700K\n✨ Hà Giang – Sapa – Lai Châu – Điện Biên – Sơn La – Hòa Bình 7N7Đ: 8.290K\n🍂 ĐÔNG BẮC\n✨ Hà Giang – Cao Bằng – Bắc Kạn 5N4Đ (KS cơ bản): 5.100K\n✨ Hà Giang – Cao Bằng – Bắc Kạn 5N4Đ (KS nâng cấp): 5.600K\n✨ Hà Giang – Cao Bằng 4N3Đ (KS cơ bản): 4.750K\n✨ Hà Giang – Cao Bằng 4N3Đ (2 đêm 3 sao): 5.200K\n🌾 TÂY BẮC\n✨ Sapa – Lai Châu – Điện Biên – Mộc Châu – Mai Châu 5N4Đ: 5.650K\n✨ Sapa – Lai Châu – Điện Biên – Mộc Châu – Mai Châu 4N4Đ: 5.250K\n✨ Sapa – Lai Châu – Điện Biên – Mộc Châu – Mai Châu 4N3Đ: 4.950K\n✨ Lai Châu – Điện Biên – Mộc Châu – Mai Châu 3N3Đ: 3.850K\n___________❄️❄️❄️___________\n🎒Liên hệ tư vấn/Zalo/Whatsapp: 0936 806 488 – Trần Khiêm OPT\n👀Group chat CTV, Đại Lý: https://zalo.me/0936806488",
-    "sourceGroup": "SERIES HONG KONG - Khởi hành hàng tuần",
-    "senderName": "Trần Khiêm",
-    "postedDate": "28/12/2026",
-    "postedTime": "15:08:47",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-28T08:08:47.718Z",
-    "expiresAt": "2027-01-04T08:08:47.718Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-c68af50816.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fansipan_Summit.jpg/960px-Fansipan_Summit.jpg",
-      "assets/covers/ai-vietnam-cloud-sea.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A",
-    "tourCode": "RR-102"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-29T11:07:24.020Z"
+    "updatedAt": "2026-12-29T11:31:02.259Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -140,11 +140,11 @@
     "Trung Quốc": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-80e79836ea.jpg",
         "assets/covers/tour-zalo-14980d8452.jpg",
         "assets/covers/tour-zalo-17592822a3.jpg",
         "assets/covers/tour-zalo-76f2e8b033.jpg",
-        "assets/covers/tour-zalo-af3149d6d7.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+        "assets/covers/tour-zalo-af3149d6d7.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -180,6 +180,7 @@
     "Đà Lạt": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-e846bcb0b4.jpg",
         "assets/covers/tour-zalo-9bfc313210.jpg",
         "assets/covers/tour-zalo-5a7856b13d.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Xuan_Huong_Lake_11.jpg/960px-Xuan_Huong_Lake_11.jpg",
@@ -246,11 +247,11 @@
     "Hạ Long": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-71fde0d1bd.jpg",
         "assets/covers/tour-zalo-d476a610da.jpg",
         "assets/covers/tour-zalo-774542299a.jpg",
         "assets/covers/tour-zalo-591d0f302c.jpg",
-        "assets/covers/tour-zalo-1c8aeb9975.jpg",
-        "assets/covers/tour-zalo-e9048785ca.jpg"
+        "assets/covers/tour-zalo-1c8aeb9975.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
