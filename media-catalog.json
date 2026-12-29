@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-29T03:30:35.837Z"
+    "updatedAt": "2026-12-29T11:07:24.020Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -17,11 +17,11 @@
     "Thượng Hải": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-e40673c0e7.jpg",
+        "assets/covers/tour-zalo-2bd568f4e9.jpg",
         "assets/covers/tour-zalo-0c73acb4c2.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Shanghai_skyline_from_the_bund.jpg/960px-Shanghai_skyline_from_the_bund.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1_wuzhen_aerial_2023.jpg/960px-1_wuzhen_aerial_2023.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Shanghai_skyline_from_the_bund.jpg/960px-Shanghai_skyline_from_the_bund.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -46,11 +46,11 @@
     "Cửu Trại Câu": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-de90b8f725.jpg",
+        "assets/covers/tour-zalo-daa32d6c10.jpg",
+        "assets/covers/tour-zalo-98a41cf9ec.jpg",
         "assets/covers/tour-zalo-b23c2ea1ff.jpg",
-        "assets/covers/tour-zalo-b5a028be12.jpg",
-        "assets/covers/tour-zalo-334b02abea.jpg",
-        "assets/covers/tour-zalo-7a9d173349.jpg",
-        "assets/covers/tour-zalo-446591571b.jpg"
+        "assets/covers/tour-zalo-b5a028be12.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -78,11 +78,11 @@
     "Đại Lý": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-e6c7b9786f.jpg",
+        "assets/covers/tour-zalo-ef3dade540.jpg",
         "assets/covers/tour-zalo-26ce64be64.jpg",
         "assets/covers/tour-zalo-c76dce0cbe.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Three_Pagodas_of_the_Chongsheng_Temple.jpg/960px-Three_Pagodas_of_the_Chongsheng_Temple.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg/960px-Erhai_lake%2C_Yunnan%2C_China.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -100,11 +100,11 @@
     "Côn Minh": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-65aa09b8ac.jpg",
         "assets/covers/tour-zalo-e229d4eb32.jpg",
         "assets/covers/tour-zalo-412d78db15.jpg",
         "assets/covers/tour-zalo-5cf279fd74.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -159,10 +159,11 @@
     "Đà Nẵng": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-e4e6e37b68.jpg",
+        "assets/covers/tour-zalo-18396e019c.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Golden_Bridge_Vietnam.jpg/960px-Golden_Bridge_Vietnam.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg/960px-Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/PhoCoHoiAn.jpg/960px-PhoCoHoiAn.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/C%E1%BA%A7u_R%E1%BB%93ng.jpg/960px-C%E1%BA%A7u_R%E1%BB%93ng.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/PhoCoHoiAn.jpg/960px-PhoCoHoiAn.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
@@ -179,6 +180,7 @@
     "Đà Lạt": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-9bfc313210.jpg",
         "assets/covers/tour-zalo-5a7856b13d.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Xuan_Huong_Lake_11.jpg/960px-Xuan_Huong_Lake_11.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg/960px-Da_Lat%2C_view_to_Xuan_Huong_lake_2.jpg"
@@ -199,11 +201,11 @@
     "Hà Giang": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-a5d0e08e14.jpg",
+        "assets/covers/tour-zalo-0be663fbd4.jpg",
         "assets/covers/tour-zalo-e1a6d2343f.jpg",
         "assets/covers/tour-zalo-faafccf930.jpg",
-        "assets/covers/tour-zalo-f86efab4d4.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg/960px-Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/960px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg"
+        "assets/covers/tour-zalo-f86efab4d4.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
     },
@@ -244,17 +246,18 @@
     "Hạ Long": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-d476a610da.jpg",
+        "assets/covers/tour-zalo-774542299a.jpg",
         "assets/covers/tour-zalo-591d0f302c.jpg",
         "assets/covers/tour-zalo-1c8aeb9975.jpg",
-        "assets/covers/tour-zalo-e9048785ca.jpg",
-        "assets/covers/tour-zalo-40482b639d.jpg",
-        "assets/covers/tour-zalo-d7e713c030.jpg"
+        "assets/covers/tour-zalo-e9048785ca.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
     "Ninh Bình": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-b3cdeb70b7.jpg",
         "assets/covers/tour-zalo-76e6437327.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/960px-Muaxuantamcoc.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tam_Coc_from_Summit_-_August_2023.jpg/960px-Tam_Coc_from_Summit_-_August_2023.jpg",
@@ -265,11 +268,11 @@
     "Miền Tây": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-ec30a77896.jpg",
+        "assets/covers/tour-zalo-48f1dd117b.jpg",
         "assets/covers/tour-zalo-8f36fb6769.jpg",
         "assets/covers/tour-zalo-df92a16bf3.jpg",
-        "assets/covers/tour-zalo-f6982567aa.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/C%E1%BA%A7u_Cao_L%C3%A3nh.jpg/960px-C%E1%BA%A7u_Cao_L%C3%A3nh.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg"
+        "assets/covers/tour-zalo-f6982567aa.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
@@ -299,11 +302,11 @@
     "Châu Âu": {
       "category": "europe",
       "images": [
+        "assets/covers/tour-zalo-4baabb1612.jpg",
         "assets/covers/tour-zalo-b817cbe19a.jpg",
         "assets/covers/tour-zalo-3330a8c516.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
     },
@@ -321,11 +324,11 @@
     "Hàn Quốc": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-ce55c36647.jpg",
+        "assets/covers/tour-zalo-9d8875353c.jpg",
+        "assets/covers/tour-zalo-755a4e3617.jpg",
         "assets/covers/tour-zalo-973a68cbd9.jpg",
-        "assets/covers/tour-zalo-95fb166928.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
-        "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/960px-NamsanTower_%28Cropped%29.jpeg"
+        "assets/covers/tour-zalo-95fb166928.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
     },
@@ -362,6 +365,7 @@
     "Singapore": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-863fa69e37.jpg",
         "assets/covers/tour-zalo-ad647b3823.jpg",
         "assets/covers/tour-zalo-b4ccc799aa.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/960px-Marina_Bay_Sands_%28I%29.jpg",
@@ -386,6 +390,13 @@
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
+    },
+    "TP.HCM": {
+      "category": "domestic",
+      "images": [
+        "assets/covers/tour-zalo-39ab99e553.jpg"
+      ],
+      "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     }
   }
 }
