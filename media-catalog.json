@@ -1,12 +1,13 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-29T13:36:06.402Z"
+    "updatedAt": "2026-12-30T05:13:46.571Z"
   },
   "destinations": {
     "Bắc Kinh": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-9798f6cc36.jpg",
         "assets/covers/tour-zalo-20453926ef.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg",
@@ -17,11 +18,11 @@
     "Thượng Hải": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-14e8474b2f.jpg",
         "assets/covers/tour-zalo-e40673c0e7.jpg",
         "assets/covers/tour-zalo-2bd568f4e9.jpg",
         "assets/covers/tour-zalo-0c73acb4c2.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Shanghai_skyline_from_the_bund.jpg/960px-Shanghai_skyline_from_the_bund.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -111,11 +112,11 @@
     "Vân Nam": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-ddac34f908.jpg",
         "assets/covers/tour-zalo-8c8bcd8e37.jpg",
         "assets/covers/tour-zalo-896ff0d8d6.jpg",
         "assets/covers/tour-zalo-af0a34578e.jpg",
-        "assets/covers/tour-zalo-4476843357.jpg",
-        "assets/covers/tour-zalo-6804abf804.jpg"
+        "assets/covers/tour-zalo-4476843357.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -151,6 +152,7 @@
     "Phú Quốc": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-95a20841ae.jpg",
         "assets/covers/tour-zalo-25dbfdcaf1.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Bai-sao-phu-quoc-tuonglamphotos.jpg/960px-Bai-sao-phu-quoc-tuonglamphotos.jpg"
       ],
@@ -191,11 +193,11 @@
     "Sapa": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-f0fce7174b.jpg",
         "assets/covers/tour-zalo-0504d74d6d.jpg",
         "assets/covers/tour-zalo-ad3c1fef19.jpg",
         "assets/covers/tour-zalo-c68af50816.jpg",
-        "assets/covers/ai-vietnam-cloud-sea.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sa_Pa.jpg/960px-Sa_Pa.jpg"
+        "assets/covers/ai-vietnam-cloud-sea.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
     },
@@ -295,6 +297,8 @@
     "Mộc Châu": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-2d7a7613a5.jpg",
+        "assets/covers/tour-zalo-afa3a18fae.jpg",
         "assets/covers/tour-zalo-0faf25bd0b.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/S%C6%A1n_La_Province.JPG/960px-S%C6%A1n_La_Province.JPG"
       ],
@@ -395,6 +399,7 @@
     "TP.HCM": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-ae12358809.jpg",
         "assets/covers/tour-zalo-39ab99e553.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
