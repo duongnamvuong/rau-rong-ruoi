@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-30T05:13:46.571Z"
+    "updatedAt": "2026-12-30T06:51:18.432Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -271,11 +271,11 @@
     "Miền Tây": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-0277df485b.jpg",
         "assets/covers/tour-zalo-ec30a77896.jpg",
         "assets/covers/tour-zalo-48f1dd117b.jpg",
         "assets/covers/tour-zalo-8f36fb6769.jpg",
-        "assets/covers/tour-zalo-df92a16bf3.jpg",
-        "assets/covers/tour-zalo-f6982567aa.jpg"
+        "assets/covers/tour-zalo-df92a16bf3.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
