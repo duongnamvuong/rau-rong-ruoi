@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-30T07:21:53.268Z"
+    "updatedAt": "2026-12-30T08:01:46.373Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -204,11 +204,11 @@
     "Hà Giang": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-c81cfa592f.jpg",
         "assets/covers/tour-zalo-a5d0e08e14.jpg",
         "assets/covers/tour-zalo-0be663fbd4.jpg",
         "assets/covers/tour-zalo-e1a6d2343f.jpg",
-        "assets/covers/tour-zalo-faafccf930.jpg",
-        "assets/covers/tour-zalo-f86efab4d4.jpg"
+        "assets/covers/tour-zalo-faafccf930.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A"
     },
