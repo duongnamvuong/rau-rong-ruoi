@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-30T06:51:18.432Z"
+    "updatedAt": "2026-12-30T07:21:53.268Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -79,11 +79,11 @@
     "Đại Lý": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-d38d6f09df.jpg",
         "assets/covers/tour-zalo-e6c7b9786f.jpg",
         "assets/covers/tour-zalo-ef3dade540.jpg",
         "assets/covers/tour-zalo-26ce64be64.jpg",
-        "assets/covers/tour-zalo-c76dce0cbe.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg"
+        "assets/covers/tour-zalo-c76dce0cbe.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
