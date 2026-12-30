@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-30T08:34:34.124Z"
+    "updatedAt": "2026-12-30T09:31:17.645Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -101,11 +101,11 @@
     "Côn Minh": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-2c9945ffcc.jpg",
         "assets/covers/tour-zalo-65aa09b8ac.jpg",
         "assets/covers/tour-zalo-e229d4eb32.jpg",
         "assets/covers/tour-zalo-412d78db15.jpg",
-        "assets/covers/tour-zalo-5cf279fd74.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg/960px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg"
+        "assets/covers/tour-zalo-5cf279fd74.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
