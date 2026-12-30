@@ -1,17 +1,17 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-30T08:01:46.373Z"
+    "updatedAt": "2026-12-30T08:34:34.124Z"
   },
   "destinations": {
     "Bắc Kinh": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-20d59dc1bd.jpg",
         "assets/covers/tour-zalo-9798f6cc36.jpg",
         "assets/covers/tour-zalo-20453926ef.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
