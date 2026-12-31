@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2026-12-30T09:31:17.645Z"
+    "updatedAt": "2026-12-31T10:55:55.340Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -18,11 +18,11 @@
     "Thượng Hải": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-5ee49e8b8f.jpg",
         "assets/covers/tour-zalo-14e8474b2f.jpg",
         "assets/covers/tour-zalo-e40673c0e7.jpg",
         "assets/covers/tour-zalo-2bd568f4e9.jpg",
-        "assets/covers/tour-zalo-0c73acb4c2.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Bund_2.jpg/960px-The_Bund_2.jpg"
+        "assets/covers/tour-zalo-0c73acb4c2.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -47,11 +47,11 @@
     "Cửu Trại Câu": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-eb57de4d5b.jpg",
         "assets/covers/tour-zalo-de90b8f725.jpg",
         "assets/covers/tour-zalo-daa32d6c10.jpg",
         "assets/covers/tour-zalo-98a41cf9ec.jpg",
-        "assets/covers/tour-zalo-b23c2ea1ff.jpg",
-        "assets/covers/tour-zalo-b5a028be12.jpg"
+        "assets/covers/tour-zalo-b23c2ea1ff.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -112,11 +112,11 @@
     "Vân Nam": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-b86bcfdf7c.jpg",
+        "assets/covers/tour-zalo-6028eb050c.jpg",
         "assets/covers/tour-zalo-ddac34f908.jpg",
         "assets/covers/tour-zalo-8c8bcd8e37.jpg",
-        "assets/covers/tour-zalo-896ff0d8d6.jpg",
-        "assets/covers/tour-zalo-af0a34578e.jpg",
-        "assets/covers/tour-zalo-4476843357.jpg"
+        "assets/covers/tour-zalo-896ff0d8d6.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -271,11 +271,11 @@
     "Miền Tây": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-1cf606f7b3.jpg",
         "assets/covers/tour-zalo-0277df485b.jpg",
         "assets/covers/tour-zalo-ec30a77896.jpg",
         "assets/covers/tour-zalo-48f1dd117b.jpg",
-        "assets/covers/tour-zalo-8f36fb6769.jpg",
-        "assets/covers/tour-zalo-df92a16bf3.jpg"
+        "assets/covers/tour-zalo-8f36fb6769.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
@@ -289,6 +289,7 @@
     "Quy Nhơn": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-6afa3be47f.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Skyline_of_Quy_Nhon.jpg/960px-Skyline_of_Quy_Nhon.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Mui_Dien.jpg/960px-Mui_Dien.jpg"
       ],
@@ -349,11 +350,11 @@
     "Thổ Nhĩ Kỳ": {
       "category": "international",
       "images": [
+        "assets/covers/tour-zalo-2625bfc993.jpg",
         "assets/covers/tour-zalo-11067079fe.jpg",
         "assets/covers/tour-zalo-aada047e11.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/960px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/960px-Pamukkale%2C_Denizli_2026_68.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
     },
