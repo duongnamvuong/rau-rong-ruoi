@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2027-01-01T11:22:01.523Z"
+    "updatedAt": "2027-01-01T16:03:38.987Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -90,11 +90,11 @@
     "Kiệu Tử Sơn": {
       "category": "china",
       "images": [
+        "assets/covers/tour-zalo-7721f40e1a.jpg",
         "assets/covers/tour-zalo-58d647a365.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg/960px-%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Snow_Slope_of_Haba_Mountain.JPG/960px-The_Snow_Slope_of_Haba_Mountain.JPG"
       ],
       "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU"
     },
@@ -271,11 +271,11 @@
     "Miền Tây": {
       "category": "domestic",
       "images": [
+        "assets/covers/tour-zalo-c1fff1669f.jpg",
         "assets/covers/tour-zalo-1cf606f7b3.jpg",
         "assets/covers/tour-zalo-0277df485b.jpg",
         "assets/covers/tour-zalo-ec30a77896.jpg",
-        "assets/covers/tour-zalo-48f1dd117b.jpg",
-        "assets/covers/tour-zalo-8f36fb6769.jpg"
+        "assets/covers/tour-zalo-48f1dd117b.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM"
     },
