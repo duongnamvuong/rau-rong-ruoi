@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Kho ảnh & video điểm đến du lịch thực tế dùng chung (tái sử dụng cho Web Bio & Bot Zalo)",
-    "updatedAt": "2027-01-02T02:03:19.366Z"
+    "updatedAt": "2027-01-02T03:33:14.748Z"
   },
   "destinations": {
     "Bắc Kinh": {
@@ -308,11 +308,11 @@
     "Châu Âu": {
       "category": "europe",
       "images": [
+        "assets/covers/tour-zalo-603994fe76.jpg",
         "assets/covers/tour-zalo-4baabb1612.jpg",
         "assets/covers/tour-zalo-b817cbe19a.jpg",
         "assets/covers/tour-zalo-3330a8c516.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg"
       ],
       "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w"
     },
