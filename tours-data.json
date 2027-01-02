@@ -1,5 +1,54 @@
 [
   {
+    "id": "zalo-65e058d5cb",
+    "rawTitle": "✈️ THÀNH ĐÔ – CỬU TRẠI CÂU – TRƯỢT TUYẾT GIA CÔ SƠN – ĐÔ GIANG YỂN",
+    "title": "Tour Thành Đô – Cửu Trại Câu – Gia Cô Sơn (6N5Đ)",
+    "location": "Cửu Trại Câu",
+    "duration": "6N5Đ",
+    "departureDate": "13/01/2027",
+    "dealType": "",
+    "transport": "✈️ Máy bay + 🚄 Tàu cao tốc",
+    "category": [
+      "china"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "18.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-65e058d5cb.jpg",
+    "highlights": [
+      "Lộ trình: Thành Đô – Cửu Trại Câu – Đô Giang Yển – Gia Cô Sơn.",
+      "Phương tiện: Bay thẳng Sichuan Airlines, tặng 2 chặng tàu cao tốc.",
+      "Dịch vụ: Trọn gói visa, bảo hiểm, tiệc lẩu Uyên Ương và tiệc dưỡng sinh.",
+      "Khởi hành: 13/01/2027."
+    ],
+    "description": "Khám phá thiên đường Cửu Trại Câu và trượt tuyết tại Gia Cô Sơn. Tour trọn gói, cam kết không shopping, khách sạn tiêu chuẩn và trải nghiệm ẩm thực đặc sắc.",
+    "fullText": "✈️ THÀNH ĐÔ – CỬU TRẠI CÂU – TRƯỢT TUYẾT GIA CÔ SƠN – ĐÔ GIANG YỂN\n🗓️ Khởi hành: 13/01/2027\n⏳ Thời gian: 6N5Đ\n✈️ Hàng không: Sichuan Airlines\n💰 Giá chỉ từ: 18.990.000 VNĐ/khách (Giá cũ: 20.990K)\n🚫 TOUR NO SHOPPING – Không ghé điểm mua sắm bắt buộc.\n📌 Lịch trình chi tiết: https://bom.so/tOmTLr \n\n🎁 NHỮNG TRẢI NGHIỆM ĐẶC SẮC:\n🐼 Tham quan khu bảo tồn Gấu trúc và Cửu Trại Câu – “Thiên đường hạ giới”.\n🍲 Tặng 01 bữa lẩu Uyên Ương.\n⛷️ Tặng trải nghiệm trượt tuyết 2 giờ tại Gia Cô Sơn.\n🚄 Tặng vé tàu cao tốc 2 chặng.\n🎉 Tham dự tiệc chào đón và tiệc dưỡng sinh kiểu Tạng.\n🧳 Hướng dẫn viên suốt tuyến giàu kinh nghiệm.\n🛡️ Tour trọn gói bao gồm visa và bảo hiểm du lịch.\n🌏Du lịch Otrip: Tầng 3 Century Tower - Kđt Times City - 458 Minh Khai - Hai Bà Trưng - Hà Nội",
+    "sourceGroup": "TOUR TRUNG QUỐC LIÊN MINH GROUP",
+    "senderName": "Hải Otrip",
+    "postedDate": "02/01/2027",
+    "postedTime": "08:58",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2027-01-02T02:02:36.523Z",
+    "expiresAt": "2027-01-13T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-65e058d5cb.jpg",
+      "assets/covers/tour-zalo-de90b8f725.jpg",
+      "assets/covers/tour-zalo-daa32d6c10.jpg",
+      "assets/covers/tour-zalo-e2877d536a.jpg",
+      "assets/covers/tour-zalo-eb57de4d5b.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "tourCode": "RR-170"
+  },
+  {
     "id": "zalo-c1fff1669f",
     "rawTitle": "💥 CHÙM TOUR MIỀN TÂY VÀ CÔN ĐẢO",
     "title": "Chùm 4 Tour Miền Tây – Côn Đảo – Sài Gòn (4N3Đ & 5N4Đ)",
@@ -2478,113 +2527,5 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
     "tourCode": "RR-124"
-  },
-  {
-    "id": "zalo-ec30a77896",
-    "rawTitle": "🌸🧧 TẾT NGUYÊN ĐÁN 2027 – DU XUÂN ĐÓN TẾT RỘN RÀNG, VI VU TRỌN VẸN 🧧🌸",
-    "title": "Chùm 4 Tour Du Xuân Miền Nam – Phan Thiết (4N3Đ & 5N4Đ)",
-    "location": "Miền Tây",
-    "duration": "5N4Đ / 4N3Đ",
-    "departureDate": "10/02, 11/02",
-    "dealType": "",
-    "transport": "✈️ Vietnam Airlines",
-    "category": [
-      "domestic"
-    ],
-    "tag": "3 LỘ TRÌNH",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "Liên hệ giá tốt",
-    "hasMultipleOptions": true,
-    "optionCount": 3,
-    "options": [
-      {
-        "id": "opt-1",
-        "name": "Tour Hà Nội – Miền Tây – Tây Ninh – Sài Gòn • 5N4Đ",
-        "route": "🇻🇳 TOUR HÀ NỘI - MIỀN TÂY - TÂY NINH - SÀI GÒN 5N4D",
-        "location": "Miền Tây",
-        "category": [
-          "domestic"
-        ],
-        "duration": "5N4Đ",
-        "transport": "✈️ Vietnam Airlines",
-        "price": "Liên hệ giá tốt",
-        "schedule": "✅ 07 - 11/02 (Mùng 2 Tết) 👉 11.690.000VNĐ",
-        "details": [
-          "✅ 07 - 11/02 (Mùng 2 Tết) 👉 11.690.000VNĐ"
-        ],
-        "image": "assets/covers/tour-zalo-ec30a77896.jpg"
-      },
-      {
-        "id": "opt-2",
-        "name": "Tour Hà Nội – Phan Thiết • 4N3Đ",
-        "route": "🇻🇳 TOUR HÀ NỘI - PHAN THIẾT 4N3D",
-        "location": "Nha Trang",
-        "category": [
-          "domestic"
-        ],
-        "duration": "4N3Đ",
-        "transport": "✈️ Vietnam Airlines",
-        "price": "Liên hệ giá tốt",
-        "schedule": "✅ 07 - 10/02 (Mùng 2 Tết) 👉 10.890.000VNĐ",
-        "details": [
-          "✅ 07 - 10/02 (Mùng 2 Tết) 👉 10.890.000VNĐ"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg/960px-Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg"
-      },
-      {
-        "id": "opt-3",
-        "name": "Tour Hà Nội – Phan Thiết – Tây Ninh • 4N3Đ",
-        "route": "🇻🇳 TOUR HÀ NỘI - PHAN THIẾT - TÂY NINH 4N3D",
-        "location": "Nha Trang",
-        "category": [
-          "domestic"
-        ],
-        "duration": "4N3Đ",
-        "transport": "✈️ Vietnam Airlines",
-        "price": "Liên hệ giá tốt",
-        "schedule": "✅ 07 - 10/02 (Mùng 2 Tết)  👉 10.690.000VNĐ • ✅ Khách sạn tiêu chuẩn",
-        "details": [
-          "✅ 07 - 10/02 (Mùng 2 Tết)  👉 10.690.000VNĐ",
-          "💥 TOUR TRỌN GÓI – ĐI TẾT NHÀN TÊNH",
-          "✅ Vé máy bay Vietnam Airlines",
-          "✅ Khách sạn tiêu chuẩn",
-          "✅ Xe đưa đón và tham quan suốt hành trình",
-          "✅ Các bữa ăn theo chương trình"
-        ],
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg/960px-Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg"
-      }
-    ],
-    "image": "assets/covers/tour-zalo-ec30a77896.jpg",
-    "highlights": [
-      "Lộ trình: Miền Tây - Côn Đảo - Tây Ninh - Sài Gòn - Phan Thiết",
-      "Phương tiện: Bay Vietnam Airlines khứ hồi, xe đưa đón đời mới",
-      "Dịch vụ: Khách sạn tiêu chuẩn, ăn uống và vé tham quan trọn gói",
-      "Khởi hành: Mùng 2 Tết (07/02/2027)"
-    ],
-    "description": "Khám phá Miền Tây, Côn Đảo hoặc Phan Thiết dịp Tết Nguyên Đán. Tour trọn gói bay Vietnam Airlines, khách sạn tiêu chuẩn, dịch vụ chỉn chu, đi là nhàn.",
-    "fullText": "🌸🧧 TẾT NGUYÊN ĐÁN 2027 – DU XUÂN ĐÓN TẾT RỘN RÀNG, VI VU TRỌN VẸN 🧧🌸\n✈️ Bay Vietnam Airlines\n\n🇻🇳 TOUR HÀ NỘI - MIỀN TÂY - CÔN ĐẢO - TÂY NINH - SÀI GÒN 5N4Đ\n✅ 07 - 11/02 (Mùng 2 Tết) 👉 12.690.000VNĐ\n===\n🇻🇳 TOUR HÀ NỘI - MIỀN TÂY - TÂY NINH - SÀI GÒN 5N4D\n✅ 07 - 11/02 (Mùng 2 Tết) 👉 11.690.000VNĐ\n===\n🇻🇳 TOUR HÀ NỘI - PHAN THIẾT 4N3D\n✅ 07 - 10/02 (Mùng 2 Tết) 👉 10.890.000VNĐ\n===\n🇻🇳 TOUR HÀ NỘI - PHAN THIẾT - TÂY NINH 4N3D\n✅ 07 - 10/02 (Mùng 2 Tết)  👉 10.690.000VNĐ\n💥 TOUR TRỌN GÓI – ĐI TẾT NHÀN TÊNH\n✅ Vé máy bay Vietnam Airlines\n✅ Khách sạn tiêu chuẩn\n✅ Xe đưa đón và tham quan suốt hành trình\n✅ Các bữa ăn theo chương trình\n✅ Vé tham quan các điểm\n✅ Hướng dẫn viên nhiệt tình, đồng hành suốt tuyến\n━━━━━━━━ 🌿🌿🌿 ━━━━━━━━\n✈️ Rose Rong Ruổi\n👩‍💼 Mai Rose Rong Ruổi",
-    "sourceGroup": "NỘI ĐỊA - CTV&ĐỐI TÁC - THIÊN THANH TRAVEL",
-    "senderName": "Mai Lan 梅兰 Thiên Thanh Travel",
-    "postedDate": "29/12/2026",
-    "postedTime": "14:57",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-29T10:46:10.830Z",
-    "expiresAt": "2027-02-11T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-ec30a77896.jpg",
-      "assets/covers/tour-zalo-48f1dd117b.jpg",
-      "assets/covers/tour-zalo-8f36fb6769.jpg",
-      "assets/covers/tour-zalo-df92a16bf3.jpg",
-      "assets/covers/tour-zalo-f6982567aa.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg/960px-Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg/960px-Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/6v2L2UGZJAM",
-    "tourCode": "RR-125"
   }
 ]
