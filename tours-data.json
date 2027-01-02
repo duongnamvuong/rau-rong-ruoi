@@ -1,5 +1,54 @@
 [
   {
+    "id": "zalo-0a55fa49e3",
+    "rawTitle": "HANOTOURS KÍNH MỜI HỢP TÁC CHƯƠNG TRÌNH THÀNH ĐÔ - CỬU TRẠI CÂU BAY THẲNG SUN PHÚ QUỐC",
+    "title": "Tour Thành Đô – Cửu Trại Câu (5N5Đ)",
+    "location": "Cửu Trại Câu",
+    "duration": "5N5Đ",
+    "departureDate": "28/01/2027",
+    "dealType": "",
+    "transport": "✈️ Sun PhuQuoc Airways",
+    "category": [
+      "china"
+    ],
+    "tag": "MỚI CẬP NHẬT",
+    "rating": "4.9",
+    "oldPrice": "",
+    "price": "11.990.000đ",
+    "hasMultipleOptions": false,
+    "optionCount": 0,
+    "options": [],
+    "image": "assets/covers/tour-zalo-0a55fa49e3.jpg",
+    "highlights": [
+      "Lộ trình: Thành Đô – Cửu Trại Câu",
+      "Phương tiện: Bay thẳng Sun PhuQuoc Airways",
+      "Dịch vụ: Trọn gói, tiêu chuẩn chất lượng",
+      "Khởi hành: Từ 28/01/2027"
+    ],
+    "description": "Khám phá thiên đường hạ giới Cửu Trại Câu với đường bay thẳng tiện lợi. Trải nghiệm dịch vụ trọn gói, giá tốt nhất thị trường.",
+    "fullText": "HANOTOURS KÍNH MỜI HỢP TÁC CHƯƠNG TRÌNH THÀNH ĐÔ - CỬU TRẠI CÂU BAY THẲNG SUN PHÚ QUỐC\n🏔️THÀNH ĐÔ – CỬU TRẠI CÂU\n🔥 Giá tour chỉ từ 11.990.000 VNĐ/khách\n📅 Chuyến bay đầu tiên: 28/01/2027\n⏰ Hành trình: 5 ngày 5 đêm\n✈️ Bay thẳng cùng Sun PhuQuoc Airways\n☎ Minh Hồng Hanotours: 0936 806 488\n🏢 The Golden Palm, 21 Lê Văn Lương, Thanh Xuân, Hà Nội",
+    "sourceGroup": "HANOTOURS - ĐẠI LÝ, CTV (NO SPAM)",
+    "senderName": "Minh Hồng Hanotours",
+    "postedDate": "02/01/2027",
+    "postedTime": "20:27:36",
+    "contactPhone": "0936 806 488",
+    "zaloUrl": "https://zalo.me/0936806488",
+    "status": "active",
+    "createdAt": "2027-01-02T13:27:36.969Z",
+    "expiresAt": "2027-01-28T16:59:59.999Z",
+    "aiPolished": true,
+    "aiCover": true,
+    "gallery": [
+      "assets/covers/tour-zalo-0a55fa49e3.jpg",
+      "assets/covers/tour-zalo-de90b8f725.jpg",
+      "assets/covers/tour-zalo-65e058d5cb.jpg",
+      "assets/covers/tour-zalo-e2877d536a.jpg",
+      "assets/covers/tour-zalo-eb57de4d5b.jpg"
+    ],
+    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
+    "tourCode": "RR-172"
+  },
+  {
     "id": "zalo-603994fe76",
     "rawTitle": "🇷🇺 NƯỚC NGA – XỨ SỞ BẠCH DƯƠNG ĐANG CHỜ BẠN KHÁM PHÁ! 🇷🇺",
     "title": "Tour Nga: Moscow – Saint Petersburg (9N8Đ)",
@@ -2478,54 +2527,5 @@
     ],
     "videoUrl": "https://www.youtube.com/embed/3SsK-cxlj_w",
     "tourCode": "RR-122"
-  },
-  {
-    "id": "zalo-ef3dade540",
-    "rawTitle": "Mai hanotours sẽ gửi ctr Famtrip vào ngày mai ạ",
-    "title": "Tour Famtrip Khảo sát dịch vụ (2 Ngày)",
-    "location": "Đại Lý",
-    "duration": "Lịch trình linh hoạt",
-    "departureDate": "14/02, 15/02",
-    "dealType": "",
-    "transport": "🚌 Xe du lịch trọn gói",
-    "category": [
-      "china"
-    ],
-    "tag": "MỚI CẬP NHẬT",
-    "rating": "4.9",
-    "oldPrice": "",
-    "price": "Liên hệ giá tốt",
-    "hasMultipleOptions": false,
-    "optionCount": 0,
-    "options": [],
-    "image": "assets/covers/tour-zalo-ef3dade540.jpg",
-    "highlights": [
-      "Lịch trình: Khảo sát thực tế",
-      "Phương tiện: Xe du lịch đời mới",
-      "Dịch vụ: Trọn gói theo đoàn",
-      "Khởi hành: 14/02 và 15/02"
-    ],
-    "description": "Chương trình Famtrip trải nghiệm dịch vụ du lịch chuyên nghiệp. Cơ hội khảo sát thực tế các điểm đến và tiện ích lưu trú cao cấp.",
-    "fullText": "Mai hanotours sẽ gửi ctr Famtrip vào ngày mai ạ\nDự 14.2 và 15.2",
-    "sourceGroup": "HANOTOURS - ĐẠI LÝ, CTV (NO SPAM)",
-    "senderName": "Nguyễn Ngân Hanotours",
-    "postedDate": "29/12/2026",
-    "postedTime": "19:48",
-    "contactPhone": "0936 806 488",
-    "zaloUrl": "https://zalo.me/0936806488",
-    "status": "active",
-    "createdAt": "2026-12-29T10:46:10.830Z",
-    "expiresAt": "2027-02-15T16:59:59.999Z",
-    "aiPolished": true,
-    "aiCover": true,
-    "gallery": [
-      "assets/covers/tour-zalo-ef3dade540.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Chongsheng_Temple_%2811050634113%29.jpg/960px-Chongsheng_Temple_%2811050634113%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Three_Pagodas_of_the_Chongsheng_Temple.jpg/960px-Three_Pagodas_of_the_Chongsheng_Temple.jpg",
-      "assets/covers/tour-zalo-26ce64be64.jpg",
-      "assets/covers/tour-zalo-c76dce0cbe.jpg"
-    ],
-    "videoUrl": "https://www.youtube.com/embed/7PIji8OubXU",
-    "tourCode": "RR-123"
   }
 ]
